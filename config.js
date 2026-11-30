@@ -113,7 +113,8 @@ window.PONTOS = {
   cpvv:    { nome: "CPVV (ES)",     lat: -20.3545, lon: -40.3340, tipo: "destino", precisao: "ajustado manualmente" },
   macae:   { nome: "Macaé (Imbetiba)", lat: -22.3889, lon: -41.7707, tipo: "destino", precisao: "ajustado manualmente (RJ/PMAC)" },
   // longe: true = destino fora do mapa (viagem de dias): aparece numa caixa no canto e fica fora da consulta de trânsito.
-  belem:   { nome: "Belém (PA)",    lat: -1.4506,  lon: -48.4682, tipo: "destino", longe: true, precisao: "aproximado (cidade)" },
+  // trajeto: true = quando há viagem programada, a caixa mostra também um mini-mapa com o trajeto origem → destino (pedido de Douglas, 30/11/2026: Niterói → Belém).
+  belem:   { nome: "Belém (PA)",    lat: -1.4506,  lon: -48.4682, tipo: "destino", longe: true, trajeto: true, precisao: "aproximado (cidade)" },
   itajai:  { nome: "Itajaí (SC)",   lat: -26.9047, lon: -48.6553, tipo: "destino", longe: true, precisao: "aproximado (cidade): ponto SC/ITAJAI da Lead Time" },
   caju:    { nome: "Caju (RJ)",     lat: -22.8803, lon: -43.2215, tipo: "destino", precisao: "aproximado (bairro): ponto RJ/CAJU da Lead Time; TRIUNFO não tem endereço lá" },
 };
