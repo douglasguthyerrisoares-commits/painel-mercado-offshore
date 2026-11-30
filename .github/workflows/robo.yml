@@ -1,0 +1,49 @@
+# Robô do Painel de Mercado Offshore: atualiza diesel do RJ (ANP) e notícias de greve de hora em hora.
+# Se o GitHub desligar este robô (60 dias sem atividade): aba Actions -> "Robô do painel" -> Enable workflow.
+name: Robô do painel
+
+on:
+  schedule:
+    - cron: "7 * * * *"   # de hora em hora, aos 7 min (UTC; o GitHub pode atrasar alguns minutos)
+  workflow_dispatch:        # botão "Run workflow" para rodar na hora
+
+permissions:
+  contents: write   # gravar dados/*.json
+  actions: write    # renovar o próprio agendamento
+
+concurrency:
+  group: robo
+  cancel-in-progress: false
+
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Instalar leitor de planilha
+        run: pip install openpyxl
+
+      - name: Buscar diesel e notícias
+        run: python robo/atualizar.py
+
+      - name: Gravar no repositório
+        run: |
+          git config user.name "robo-do-painel"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add dados/diesel.json dados/noticias.json
+          if git diff --cached --quiet; then echo "nada mudou"; else
+            git commit -m "robô: diesel/notícias $(date -u +%Y-%m-%dT%H:%MZ)"
+            git push
+          fi
+
+      # Proteção contra a regra dos 60 dias: reativa o agendamento a cada rodada.
+      - name: Renovar o agendamento
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow enable robo.yml --repo "$GITHUB_REPOSITORY" || true

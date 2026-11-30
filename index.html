@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Painel de Mercado Offshore — Logística OceanPact</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link rel="stylesheet" href="painel.css?v=28">
+</head>
+<body>
+<header>
+  <div class="esq">
+    <img class="logo" src="img/logo-oceanpact-cbo-branco.png" alt="OceanPact | CBO">
+  </div>
+  <div class="marca"><b>Painel de Mercado Offshore</b><span>Logística · PSS e Carga Programada</span></div>
+  <div class="dir">
+    <span id="sync" class="pill y">conectando…</span>
+    <div class="relogio"><div id="hora">--:--</div><div id="data" class="mut"></div></div>
+  </div>
+</header>
+
+<!-- Faixa de alertas: só aparece quando há gatilho (diesel, clima nas rotas, greve decidida, fonte fora do ar). Clicar abre o detalhe ou a notícia. -->
+<div id="alertas"></div>
+
+<aside id="mercado">
+  <h2>Mercado</h2>
+  <div class="grade2">
+    <div class="card" id="c-usd"><div class="rot">Dólar comercial</div><div class="val">—</div><div class="det"></div></div>
+    <div class="card" id="c-ptax"><div class="rot">Dólar PTAX (BC)</div><div class="val">—</div><div class="det"></div></div>
+    <div class="card" id="c-eur"><div class="rot">Euro comercial</div><div class="val">—</div><div class="det"></div></div>
+    <div class="card" id="c-brent"><div class="rot">Brent (US$/barril)</div><div class="val">—</div><div class="det"></div></div>
+  </div>
+  <div class="card" id="c-diesel"><div class="rot">Diesel S10 na bomba (média RJ)</div><div class="val">—</div><div class="det"></div><svg class="spark" viewBox="0 0 100 28" preserveAspectRatio="none"></svg></div>
+  <div class="card fixo" id="c-mar"><div class="rot">Vento e maré agora</div><div class="lista"><span class="mut">carregando…</span></div><div class="det"></div></div>
+  <div class="card fixo" id="c-greve"><div class="rot">Greve de caminhoneiros</div><div class="lista"><span class="mut">carregando…</span></div><div class="det"></div></div>
+</aside>
+
+<main>
+  <div id="mapa"></div>
+  <div class="legenda">
+    <span><i class="l ok"></i>rota com viagem programada</span>
+    <span><i class="l at"></i>com aviso</span>
+    <span><i class="l cr"></i>prazo apertado</span>
+    <span><i class="l in"></i>sem viagem agora</span>
+    <span><i class="l tr"></i>trecho com trânsito agora (TomTom)</span>
+  </div>
+  <div id="belem" class="belem" hidden></div>
+</main>
+
+<section id="viagens">
+  <h2>Viagens <span class="mut" id="v-jan"></span></h2>
+  <div id="lista"><div class="vazio mut">Entre com seu login para ver as viagens.</div></div>
+</section>
+
+<footer><div class="ticker"><div id="tick"></div></div></footer>
+
+<div id="gate">
+  <form id="login">
+    <h3>Painel de Mercado Offshore</h3>
+    <p class="mut">Use o mesmo login do Painel PSS / Carga Programada. Este painel só lê os lançamentos, não altera nada.</p>
+    <label>E-mail</label><input id="l-mail" type="email" autocomplete="username" required>
+    <label>Senha</label><input id="l-pass" type="password" autocomplete="current-password" required>
+    <div id="l-msg" class="erro"></div>
+    <button type="submit">Entrar</button>
+  </form>
+</div>
+
+<dialog id="det"><button class="fechar" aria-label="Fechar">✕</button><h3></h3><div class="corpo"></div></dialog>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.120.0/dist/umd/supabase.js"></script>
+<script src="config.js?v=28"></script>
+<script src="dados/rotas.js?v=28"></script>
+<script src="transito.js?v=28"></script>
+<script src="painel.js?v=28"></script>
+<script src="alertas.js?v=28"></script>
+</body>
+</html>

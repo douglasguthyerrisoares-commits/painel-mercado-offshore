@@ -1,0 +1,11 @@
+# Gerados no computador local (não vão para o GitHub)
+monitor/saude.json
+monitor/diesel-cache.json
+monitor/historico.log
+monitor/relatorio-ultimo.md
+__pycache__/
+*.pyc
+
+# Só para o modo notebook (ficam neste computador)
+PASSO-A-PASSO-NOTEBOOK.md
+iniciar-painel.bat
