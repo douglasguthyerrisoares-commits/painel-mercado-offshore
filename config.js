@@ -76,6 +76,17 @@ window.CONFIG = {
   // Notícias de greve (Google Notícias via servidor.py, rota /api/noticias).
   noticias: {
     intervaloMin: 30, mostrar: 4,
+    // Só entram notícias destes sites (nome do site como o Google Notícias mostra). Pedido de Douglas (30/11/2026):
+    // "não quero notícias de blog; fontes como G1 e informações vindas do sindicato".
+    // Para incluir ou tirar um site, edite esta lista.
+    fontes: new RegExp([
+      // imprensa
+      "^G1$", "O Globo", "Folha", "Estad[aã]o", "^UOL", "CNN Brasil", "Ag[eê]ncia Brasil", "Valor", "Exame",
+      "InfoMoney", "Poder360", "Metr[oó]poles", "^R7", "Band", "SBT", "Correio Braziliense", "^Veja", "GZH", "Jornal Nacional",
+      // entidades do setor e governo
+      "Confedera[cç][aã]o Nacional", "CNTTL", "CNTA", "Abrava", "^CNT\\b", "NTC", "Sindicato", "Federa[cç][aã]o", "Fetcesp", "Setcesp",
+      "ANTT", "gov\\.br", "Ag[eê]ncia (Senado|C[aâ]mara)",
+    ].join("|"), "i"),
     // Fora do Brasil não interessa para a operação.
     ignorar: /Bol[ií]via|Argentina|Chile|Peru|Paraguai|Col[oô]mbia|Uruguai|Europa|Fran[cç]a|Portugal|EUA|Estados Unidos/i,
   },

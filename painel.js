@@ -302,6 +302,25 @@ function render() {
 }
 setInterval(render, 60e3);
 
+/* ---------------- rolagem automática ----------------
+   Na TV ninguém rola a tela. Se o conteúdo de uma coluna não couber (TV menor, faixa de alertas aberta),
+   ela desce devagar até o fim, para alguns segundos e volta ao topo. Se couber, fica parada. */
+function rolagem(el) {
+  let fase = "topo", espera = Date.now() + 8000, pos = 0;
+  setInterval(() => {
+    const sobra = el.scrollHeight - el.clientHeight;
+    if (sobra <= 4) { el.scrollTop = 0; pos = 0; fase = "topo"; return; }
+    if (Date.now() < espera) return;
+    if (fase === "topo") fase = "descendo";
+    if (fase === "descendo") {
+      pos = Math.min(sobra, pos + 0.6); el.scrollTop = pos;   // ~24 px por segundo
+      if (pos >= sobra) { fase = "fim"; espera = Date.now() + 5000; }
+    } else if (fase === "fim") { pos = 0; el.scrollTop = 0; fase = "topo"; espera = Date.now() + 10000; }
+  }, 25);
+}
+rolagem($("#mercado"));
+rolagem($("#lista"));
+
 /* ---------------- ticker ---------------- */
 let avisosSistema = [];
 function aviso(t) { if (!avisosSistema.includes(t)) avisosSistema.push(t); }

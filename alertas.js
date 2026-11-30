@@ -207,7 +207,7 @@ async function noticias() {
     const velho = quando && Date.now() - quando > 3 * 3600e3
       ? `notícias sem atualizar desde ${ddmm(quando)} ${hhmm(quando)} (robô do GitHub parado?)` : null;
     // Só manchete que fala de greve/paralisação (a busca do Google traz também notícia de estrada em geral).
-    const itens = (j.itens || []).filter((i) => !N.ignorar.test(i.titulo) && GREVE.test(i.titulo));
+    const itens = (j.itens || []).filter((i) => !N.ignorar.test(i.titulo) && GREVE.test(i.titulo) && N.fontes.test(i.fonte || ""));
     const recentes = itens.filter((i) => i.data && Date.now() - new Date(i.data) < 3 * 864e5);
     const perto = recentes.filter((i) => PERTO.test(i.titulo));
     const nivel = perto.length ? "at" : recentes.length ? "ok" : "";
@@ -215,8 +215,8 @@ async function noticias() {
     const mostrar = [...perto, ...itens.filter((i) => !perto.includes(i))].slice(0, N.mostrar);
     $("#c-greve .lista").innerHTML = mostrar.map((i) => `
       <a class="nt ${PERTO.test(i.titulo) ? "perto" : ""}" href="${esc(i.link)}" target="_blank" rel="noopener">
-        <span class="mut">${i.data ? ddmm(new Date(i.data)) : ""} · ${esc(i.fonte)}</span>${esc(i.titulo)}</a>`).join("") || '<div class="mut">Nenhuma notícia nos últimos 14 dias.</div>';
-    $("#c-greve .det").textContent = `Google Notícias · greve/paralisação + caminhoneiros, CNTA, Abrava, CNTTL · ${hhmm(new Date())}`;
+        <span class="mut">${i.data ? ddmm(new Date(i.data)) : ""} · ${esc(i.fonte)}</span>${esc(i.titulo)}</a>`).join("") || '<div class="mut">Nenhuma notícia de imprensa ou entidade do setor nos últimos 14 dias.</div>';
+    $("#c-greve .det").textContent = `Google Notícias · só imprensa e entidades do setor (lista em config.js) · ${hhmm(new Date())}`;
     // Cards do cabeçalho: cada greve DECIDIDA dos últimos 3 dias vira o próprio card, com a manchete inteira.
     // Clicar abre a notícia no site de origem. Vermelho se cita RJ, ES ou alcance nacional; amarelo nas demais.
     // (Pedido de Douglas, 30/11/2026: "o mais importante é que nesses cards apareçam a notícia propriamente".)
@@ -228,7 +228,7 @@ async function noticias() {
       if (!i) { slot("greve" + k, null); continue; }
       const nv = PERTO.test(i.titulo) ? "cr" : "at";
       slot("greve" + k,
-        `<b>✊ ${esc(i.titulo)}</b><span>${i.data ? ddmm(new Date(i.data)) + " · " : ""}${esc(i.fonte)} · clique para abrir a notícia ↗</span>`,
+        `<b>✊ ${esc(i.titulo)}</b><span>${i.data ? ddmm(new Date(i.data)) + " · " : ""}${esc(i.fonte)} ↗</span>`,
         nv + " noticia", true, () => window.open(i.link, "_blank", "noopener"));
     }
     const resto = decididas.slice(MAX);

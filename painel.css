@@ -159,3 +159,8 @@ body{grid-template-rows:auto auto 1fr auto}
 #alertas{grid-column:1/-1;display:flex;gap:10px;flex-wrap:wrap;align-items:stretch}
 #alertas:empty{display:none}
 #alertas .alerta{flex:0 1 auto}
+
+/* TV menor (30/11/2026): a coluna da esquerda rola sozinha quando não cabe (painel.js, rolagem).
+   O card de greve passa a ter altura do conteúdo, para não sumir quando falta espaço. */
+#c-greve{flex:1 0 auto}
+#c-greve .lista{overflow:visible}
