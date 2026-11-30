@@ -1,0 +1,43 @@
+# Monitor dos painéis (Painel PSS + Painel de Mercado Offshore), de hora em hora, no GitHub.
+# Se algo quebrar, esta rodada termina com FALHA e o GitHub avisa Douglas por e-mail e no app GitHub Mobile.
+# O relatório (o que quebrou e o que fazer) aparece na página da rodada, em "Summary".
+# Pedido de Douglas (30/11/2026): aviso de hora em hora enquanto não for consertado.
+name: Monitor dos painéis
+
+on:
+  schedule:
+    - cron: "37 * * * *"   # de hora em hora, aos 37 min (UTC; o GitHub pode atrasar alguns minutos)
+  workflow_dispatch:         # botão "Run workflow" para conferir na hora
+
+permissions:
+  contents: read
+  actions: write    # renovar o próprio agendamento
+
+concurrency:
+  group: monitor
+  cancel-in-progress: false
+
+jobs:
+  conferir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      # Proteção contra a regra dos 60 dias: reativa o agendamento a cada rodada.
+      - name: Renovar o agendamento
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow enable monitor.yml --repo "$GITHUB_REPOSITORY" || true
+
+      - name: Conferir painéis e fontes
+        run: |
+          set +e
+          python monitor/monitor.py --site
+          codigo=$?
+          cat monitor/relatorio-ultimo.md >> "$GITHUB_STEP_SUMMARY"
+          exit $codigo

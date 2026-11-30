@@ -115,6 +115,17 @@ Disparos testados: amarelo a partir de R$ 7,63; vermelho a partir de R$ 7,92; ve
   - Fundão→Açu: 5h59 (+20 min, congestionamento na Ponte Rio–Niterói);
   - Niterói→Açu: 5h10 (+6 min).
 
+## Aviso de quebra por e-mail e celular (pedido de Douglas, 30/11/2026)
+
+- O arquivo `.github/workflows/monitor.yml` roda `monitor/monitor.py --site` no GitHub **de hora em hora** (aos 37 min).
+- Se algo quebrar, a rodada termina com **falha** e o GitHub avisa por **e-mail** e no app **GitHub Mobile**.
+  O aviso se repete a cada hora até o problema ser consertado (escolha de Douglas).
+- Para ver o que quebrou: abrir o aviso → a rodada → **Summary**. Lá está o relatório com a ação para cada item.
+- Para conferir na hora: aba **Actions** → "Monitor dos painéis" → **Run workflow**.
+- Se os avisos não chegarem: em github.com/settings/notifications, seção **Actions**, deixar e-mail e
+  celular ligados.
+- Limite: ele confere o site publicado e as fontes, **não a tela da TV**. Notebook desligado ou sem login aparece só no card cinza da TV.
+
 ## Procedimento: robô do GitHub desligado (registrado a pedido de Douglas, 30/11/2026)
 
 Vale para a versão publicada por link (GitHub Pages + GitHub Actions), em que um robô do GitHub busca
