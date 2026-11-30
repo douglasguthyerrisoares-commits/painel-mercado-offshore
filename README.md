@@ -4,6 +4,16 @@ Painel para TV com os números de mercado que importam para a logística offshor
 mapa das rotas do PSS e as viagens programadas lidas do **Painel PSS / Carga
 Programada** (mesmo projeto Supabase). **Custo: zero.** Todas as fontes são gratuitas.
 
+## Endereço oficial (desde 30/11/2026)
+
+**https://douglasguthyerrisoares-commits.github.io/painel-mercado-offshore/** — mesmo login do Painel PSS.
+
+- Publicado pelo GitHub Pages (repositório público `painel-mercado-offshore`; plano gratuito exige público).
+- O robô `.github/workflows/robo.yml` roda de hora em hora: grava `dados/noticias.json` (toda hora) e `dados/diesel.json` (a cada 6 h) e renova o próprio agendamento.
+- Para mudar o painel: editar aqui, `git pull` (o robô grava no repositório toda hora), `git commit` e `git push`. O site atualiza em 1–2 min.
+- Monitor de hora em hora: `python monitor/monitor.py --site` (tarefa agendada no app Claude do PC de Douglas).
+- O modo notebook com `servidor.py` continua funcionando como reserva (ver abaixo).
+
 ## Como abrir (teste local)
 
 ```powershell
