@@ -226,7 +226,7 @@ async function noticias() {
     for (let k = 0; k < MAX; k++) {
       const i = decididas[k];
       if (!i) { slot("greve" + k, null); continue; }
-      const nv = PERTO.test(i.titulo) ? "cr" : "at";
+      const nv = "cr"; // greve decidida sempre vermelha (pedido de Douglas, 30/11/2026), perto do RJ/ES ou não
       slot("greve" + k,
         `<b>✊ ${esc(i.titulo)}</b><span>${i.data ? ddmm(new Date(i.data)) + " · " : ""}${esc(i.fonte)} ↗</span>`,
         nv + " noticia", true, () => window.open(i.link, "_blank", "noopener"));
