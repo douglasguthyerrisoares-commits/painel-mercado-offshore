@@ -81,7 +81,7 @@ footer{grid-column:1/-1;background:var(--pn);border-radius:10px;overflow:hidden;
 
 /* ---------- Cards de alerta no cabeçalho (diesel, clima) ---------- */
 .esq{display:flex;align-items:center;gap:14px;justify-self:start;min-width:0}
-#alertas{display:flex;gap:10px;flex-wrap:wrap}
+#alertas{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
 .alerta{font:inherit;color:var(--tx);cursor:pointer;text-align:left;border:2px solid;border-radius:10px;padding:6px 14px;background:#0b2f3d;display:flex;flex-direction:column;line-height:1.2}
 .alerta b{font-size:clamp(14px,1.05vw,20px)}
 .alerta span{font-size:clamp(10px,.7vw,13px);color:var(--mut)}
@@ -157,7 +157,7 @@ footer{grid-column:1/-1;background:var(--pn);border-radius:10px;overflow:hidden;
 
 /* Faixa de alertas de ponta a ponta, abaixo do cabeçalho (30/11/2026). Vazia = some. */
 body{grid-template-rows:auto auto 1fr auto}
-#alertas{grid-column:1/-1;display:flex;gap:10px;flex-wrap:wrap;align-items:stretch}
+#alertas{grid-column:1/-1;display:flex;gap:10px;flex-wrap:wrap;align-items:stretch;justify-content:center}
 #alertas:empty{display:none}
 #alertas .alerta{flex:0 1 auto}
 
