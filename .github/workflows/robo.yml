@@ -1,4 +1,4 @@
-# Robô do Painel de Mercado Offshore: atualiza diesel do RJ (ANP) e notícias de greve de hora em hora.
+# Robô do Painel de Gerenciamento de riscos: atualiza diesel do RJ (ANP) e notícias de greve de hora em hora.
 # Se o GitHub desligar este robô (60 dias sem atividade): aba Actions -> "Robô do painel" -> Enable workflow.
 name: Robô do painel
 

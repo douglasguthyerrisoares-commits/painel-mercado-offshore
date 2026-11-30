@@ -1,4 +1,4 @@
-/* Painel de Mercado Offshore — Fase 2: trânsito em tempo real (TomTom, plano gratuito)
+/* Painel de Gerenciamento de riscos — Fase 2: trânsito em tempo real (TomTom, plano gratuito)
    Uma consulta por rota ATIVA (com viagem na estrada ou coleta próxima) a cada N minutos.
    A mesma consulta traz: tempo com trânsito agora, atraso sobre o fluxo livre e os trechos
    congestionados/interditados ao longo do caminho (sectionType=traffic).

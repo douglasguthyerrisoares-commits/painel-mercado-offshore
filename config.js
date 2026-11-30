@@ -1,5 +1,5 @@
 // =====================================================================
-// Painel de Mercado Offshore — configuração
+// Painel de Gerenciamento de riscos — configuração
 // Tudo o que muda sem mexer no código fica aqui.
 // =====================================================================
 

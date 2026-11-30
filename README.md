@@ -1,4 +1,4 @@
-# Painel de Mercado Offshore — Logística OceanPact
+# Painel de Gerenciamento de riscos — Logística OceanPact
 
 Painel para TV com os números de mercado que importam para a logística offshore, o
 mapa das rotas do PSS e as viagens programadas lidas do **Painel PSS / Carga

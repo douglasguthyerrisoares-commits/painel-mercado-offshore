@@ -1,4 +1,4 @@
-"""Servidor local do Painel de Mercado Offshore.
+"""Servidor local do Painel de Gerenciamento de riscos.
 
 Entrega os arquivos do painel (como o `python -m http.server`) e tem três rotas extras:
   /api/noticias  ->  Google Notícias (RSS): manchetes de greve/paralisação de caminhoneiros.

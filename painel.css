@@ -149,6 +149,7 @@ footer{grid-column:1/-1;background:var(--pn);border-radius:10px;overflow:hidden;
 .alerta.piscar.vd{animation:pisca-vd 1.2s ease-in-out infinite}
 #det.vd{border-color:var(--g)} #det.cz{border-color:#9fb4bd}
 #det .aviso.cz{border-left-color:#9fb4bd}
+#det .aviso.vd{border-left-color:var(--g)}
 
 /* Card de notícia (greve decidida): a manchete inteira, em até 2 linhas. */
 .alerta.noticia{max-width:min(460px,30vw)}

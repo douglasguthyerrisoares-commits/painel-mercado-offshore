@@ -1,4 +1,4 @@
-/* Painel de Mercado Offshore — cards de alerta (26/11/2026; ajustes 30/11/2026)
+/* Painel de Gerenciamento de riscos — cards de alerta (26/11/2026; ajustes 30/11/2026)
    1. Gatilho do diesel contra a base ANTT: alta +4% amarelo, +8% vermelho; queda −4% e −8% em verde.
       Só aparece quando passa do limite.
    2. Alerta de clima (INMET) — só aparece quando a área do aviso cruza uma rota do mapa.
@@ -278,11 +278,34 @@ function enviarSaude() {
   fetch("/api/saude", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(corpo) }).catch(() => {});
 }
 
+/* ============== 6. ÍNDICE DE ROUBO DE CARGA NO RJ (pedido de Douglas, 30/11/2026) ==============
+   Lê dados/roubo.json (ISP-RJ, divulgado todo mês). Valor do card = variação % do acumulado do ano contra o mesmo período do ano anterior.
+   Cor: queda = verde; alta até +8% = amarelo; acima de +8% = vermelho. Para atualizar: editar dados/roubo.json. */
+async function roubo() {
+  try {
+    const r = await fetch("dados/roubo.json?t=" + Date.now());
+    if (!r.ok) throw new Error(r.status);
+    const j = await r.json();
+    const v = j.acumulado.variacaoPct, m = j.mes;
+    const sinal = (x) => (x > 0 ? "+" : x < 0 ? "−" : "") + nf(Math.abs(x), 1) + "%";
+    const nivel = v < 0 ? "vd" : v <= 8 ? "at" : "cr";
+    slot("roubo", `<b>🚨 Roubo de carga RJ · ${sinal(v)}</b><span>${esc(j.referencia)} vs ${esc(j.acumulado.contra)} · ISP-RJ</span>`, nivel, false,
+      () => abrir("Índice de roubo de carga no RJ", `
+        <div class="aviso ${nivel === "vd" ? "vd" : nivel}"><b>${sinal(v)} no acumulado (${esc(j.referencia)})</b>
+          <p>${nf(j.acumulado.registros, 0)} roubos de carga no estado, contra ${esc(j.acumulado.contra)}.</p></div>
+        <div class="aviso cz"><b>${esc(m.rotulo)}: ${sinal(m.variacaoPct)}</b>
+          <p>${nf(m.registros, 0)} registros, contra ${esc(m.contra)}.</p></div>
+        <p class="mut">Fonte: ${esc(j.fonte)}, divulgado em ${esc(j.divulgado.split("-").reverse().join("/"))}.
+          <a href="${esc(j.url)}" target="_blank" rel="noopener">Matéria de origem</a></p>`, nivel));
+  } catch (e) { /* sem arquivo, sem card: não derruba o resto do painel */ }
+}
+
 /* ---------- ciclo ---------- */
 function iniciar() {
-  diesel(); clima(); marVento(); noticias();
+  diesel(); clima(); marVento(); noticias(); roubo();
   addEventListener("diesel", diesel); // o painel.js avisa quando chega semana nova da ANP
   setInterval(fontes, 60e3);
+  setInterval(roubo, 3600e3);
   setTimeout(enviarSaude, 30e3); setInterval(enviarSaude, 2 * 60e3);
   setInterval(clima, C.clima.intervaloMin * 60e3);
   setInterval(marVento, C.marVento.intervaloMin * 60e3);

@@ -1,4 +1,4 @@
-/* Painel de Mercado Offshore — Fase 1
+/* Painel de Gerenciamento de riscos — Fase 1
    Mercado (câmbio, PTAX, Brent, diesel) + mapa das rotas + viagens do Painel PSS.
    Somente LEITURA no Supabase: nenhum insert/update/delete existe neste arquivo. */
 (() => {

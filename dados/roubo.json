@@ -1,0 +1,10 @@
+{
+ "indicador": "Roubo de carga no Estado do RJ",
+ "fonte": "ISP-RJ (Instituto de Segurança Pública)",
+ "url": "https://diariodorio.com/seguranca/2026/11/17/mortes-violentas-caem-364-em-outubro-no-rio-mas-roubos-de-veiculos-acumulam-alta-em-2026.html",
+ "referencia": "jan–out/2026",
+ "divulgado": "2026-11-17",
+ "acumulado": { "registros": 2260, "variacaoPct": -3.5, "contra": "jan–out/2025" },
+ "mes": { "rotulo": "out/2026", "registros": 129, "variacaoPct": -28.7, "contra": "out/2025" },
+ "atualizado": "2026-11-30T16:00:00-03:00"
+}

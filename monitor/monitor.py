@@ -1,4 +1,4 @@
-"""Monitor do Painel PSS e do Painel de Mercado Offshore (roda de hora em hora).
+"""Monitor do Painel PSS e do Painel de Gerenciamento de riscos (roda de hora em hora).
 
 Dois modos:
   python monitor/monitor.py           -> painel no servidor.py deste computador (notebook da TV)
@@ -74,7 +74,7 @@ def idade_h(iso):
 
 if not LOCAL:
     st, _ = pegar(SITE)
-    checar("Site do Painel de Mercado Offshore (GitHub Pages)", st == 200, f"respondeu {st}",
+    checar("Site do Painel de Gerenciamento de riscos (GitHub Pages)", st == 200, f"respondeu {st}",
            "abrir o repositório no GitHub → Settings → Pages e ver se a publicação está ativa")
     st, corpo = pegar(SITE + "dados/noticias.json")
     try:
