@@ -18,7 +18,7 @@ const tempo = (ms) => (ms >= 48 * H ? `${Math.round(ms / (24 * H))} dias` : `${M
    "Fonte fora do ar" e o servidor.py recebe uma cópia (/api/saude) para o monitor de hora em hora. */
 const SAUDE = (window.SAUDE = {});
 window.FONTE = (id, nome, maxMin, ok, msg) => {
-  const f = (SAUDE[id] ||= { nome, maxMin, ok: null, erro: null, msg: "" });
+  const f = (SAUDE[id] ||= { nome, maxMin, ok: null, erro: null, msg: "", inicio: Date.now() });
   f.nome = nome; f.maxMin = maxMin;
   if (ok) { f.ok = Date.now(); f.erro = null; f.msg = ""; } else { f.erro = Date.now(); f.msg = String(msg || "sem resposta"); }
   dispatchEvent(new Event("saude"));

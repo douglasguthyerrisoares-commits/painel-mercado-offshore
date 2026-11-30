@@ -246,13 +246,20 @@ async function noticias() {
 }
 
 /* =================== 5. FONTE FORA DO AR ===================
-   Fonte com erro na última tentativa, ou sem sucesso há mais de 3 ciclos, vira card cinza.
+   Card cinza só quando a fonte passa 3 ciclos seguidos sem nenhum sucesso (maxMin de cada fonte:
+   PTAX 30 min x 3 = 1 h 30; vento e maré 3 x o intervalo dela). Erro isolado não acende nada:
+   o último dado bom continua na tela. Pedido de Douglas (30/11/2026).
+   Exceção, acende na hora: problema que não se resolve sozinho (sem login, chave TomTom recusada, limite do dia).
    Sem este card, uma fonte caída parece "sem alerta" (o card de clima, por exemplo, só some). */
+const NA_HORA = /sem login|chave TomTom recusada|limite de/;
 function problemas() {
   const agora = Date.now();
   return Object.entries(window.SAUDE || {}).map(([id, f]) => {
-    if (f.erro && (!f.ok || f.erro > f.ok)) return { id, ...f, motivo: f.msg };
-    if (f.ok && agora - f.ok > f.maxMin * 60e3) return { id, ...f, motivo: `sem atualizar desde ${hhmm(new Date(f.ok))}` };
+    const comErro = f.erro && (!f.ok || f.erro > f.ok);
+    if (comErro && NA_HORA.test(f.msg)) return { id, ...f, motivo: f.msg };
+    const desde = f.ok || f.inicio;
+    if (desde && agora - desde > f.maxMin * 60e3)
+      return { id, ...f, motivo: (f.ok ? `sem atualizar desde ${hhmm(new Date(f.ok))}` : `sem resposta desde ${hhmm(new Date(f.inicio))}`) + (comErro && f.msg ? ` (último erro: ${f.msg})` : "") };
     return null;
   }).filter(Boolean);
 }
