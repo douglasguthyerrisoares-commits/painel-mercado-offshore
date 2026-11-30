@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-30T20:36:27Z",
+ "atualizado": "2026-11-30T20:38:54Z",
  "busca": "(greve OR paralisação OR paralisacao) (caminhoneiros OR \"transportadores autônomos\" OR CNTA OR Abrava OR CNTTL OR \"Sindicato dos caminhoneiros\") when:14d",
  "itens": [
   {
@@ -171,6 +171,12 @@
    "data": "2026-11-24T17:22:00+00:00"
   },
   {
+   "titulo": "Greve dos caminhoneiros no RN",
+   "fonte": "G1",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTFBxM215bm55TmNnamxpdUdQd3FCQUJJTXY0UmQ3TjJGbnRyMndfZGZGUDBpTUNPei02cC05SWhaMDFkbnVnM1djZzBMamdGUkFkd0lIMTBJa3NlWHJzZDlNcl9aOFFkS1pac292SjI1LWxXZk1LY3NGTW9FcGFlTWdnR3psZzFlWlVTbGd1TFphSFhnZE1QSzNZOHNmNTV6ZHlrZmdnWGJscEVzMnFxTmVHMlZ6d9IBxAFBVV95cUxQdE5RcElrNEdIbkI5MTRtRi14bEE4eTVLaXFDNVBYYWRzMDFBX1Y3a0lNbkNieUh3dThqakhsclBMWW9KQWVPQ1JUXzc4WjBhUmNRWWVGYnVKVTJvY1dHLVFrSW9KQ19qY0VOMlEyOGFlSC0ybk9IRU54UFYwUHowRkFvU2lkVzVKTjR0QXhHSUtWS3N3eXc5SmRKa0RPY2pnVGVPeUlyQXB1eE9RR3c3cXM0QWQzTzBEQzNvallZNnh1T0s3?oc=5",
+   "data": "2026-11-24T16:39:18+00:00"
+  },
+  {
    "titulo": "Sem previsão de acordo, greve dos caminhoneiros segue no RN com protestos em empresas",
    "fonte": "G1",
    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOaEZfdGdRY3JnY1g2TDRUaDZPbGdnbkVVM1RaekxwYVJwNXdHZmU1bkFWUnNUTEo2c1Z1M3lxVTVMQ0tncDlwM2xxOFVUYk54M1IzNDRfaGgxYkN0UEpwa0ljWVdWWGFVYk1GdTFLSEFnNHpqZnpaMXVpRGNqM19IVFI3cURxMS1OR01NNFFCVk1kMW83WXBZbW1YZmxwelA5U1Jsc3hpOTVMWUxpNTRCWTROeURrZWNSaHFyZzFlTDU1eGROUmZRTVE2dndOOV9RN0RhZlNBeEk1R183N1RZcjZtdWQ2ZmFT0gH3AUFVX3lxTE0yUWNWbG5PNHZGYURDWFcyeWttMzJjUmZDRElUamphU0p5NDlHaWF3LVp2c0pwVXdZcTZ5NC1XbzFxTFFzWFFYZERQVFlwOW1TektCWXR4T2VONDNRalVZd1F4dW56YXFkNkZXR1NRNWFkcHk0Z1k2ZUpGRUtoY3FGSmtVZ1FGWkFPRHJjWUx0cE52UGc4TVNSTFo0YlV4MkFCS2FlS0dkd0hJUU41OFJjNVFGUnV1QTg1Q3BLdU9QcEwtOFVNdHNETXhzbnBSaWdTX1NqN0s1ZlI2dnF4UTlyVkFWSTUydXZ3RzV4S1lOeV9sQVZGV2M?oc=5",
@@ -217,6 +223,12 @@
    "fonte": "G1",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWFVMTnhIT1lwdWFwYkhYcjJfdGhiemkyUS1hb2FrRll5M2lhc2pVUVFuRllxMkhHZG5SMXBWYmhCTnU0cU9nbmZYSC1TTmlmM3lodmFuRFBRMGpFQS1jVHZXZDY3bVJ1REthdmFsMXFTanZrdU5FbEZBTW1FSUNkN2hUalhzbFdsdFlxZlRGREY4cTdQQ2t2SEFMR3ljUdIBrAFBVV95cUxOTnJoaHFicTZFNWdxcWI3TFJhcW5uUHBlVEVlQjBwUVVMdll3dVpMcmhsMlZqNFQ5ekRLZ2Exc2FKN2ZxMElFM3VTNThaZXBDNzE3ajl3X1BkYkoxVWl2Z2gyWjYtTWNJVVZUZEQ0N0M2TFZvb1RLLXdLS2JDRWM3ZzVqeXRuOVdSdkJXMFJlQUJUdEpYaF9Lb2lYQm9DVU9Od2tyVEs2SnBPNC1O?oc=5",
    "data": "2026-11-23T15:04:30+00:00"
+  },
+  {
+   "titulo": "Paralisação dos caminhoneiros no RN",
+   "fonte": "G1",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYW1jbGZDaXdTSWFDSjJoOHJVTWUwWHRYemdWTmFXNVpjRDhjcVdoanBmelNqM1lFazJjWGFNb3BUcldIcVMtMGJHY3VDdDNJdnlTdlZPYnFkQkZpYmpXSkxOYUpPQy1tUGRZNF9icThObElQdTdXaHdta0VJZHJ0S3piRVlReUFUbVZVUlFxQkp3YkNpTmpUY2dkcHpNSkJQdmdZakFrV2llanlMUTRzMGRWdkdTSXZ0RmfSAcgBQVVfeXFMTTBPTXR2VE84RGJBdFdJUTZYVXVtMFBIZkdDTlBmamdYcUhweGVyU3RqdzBDQ1RIX3E4aFo1VlZWUnNDVjdCMWJvNUY3VEtUNnBObUszZlAtcEFhOVdhWFltX2xBaXQ0ZGVsTGJfOVhjU3ctLWhSZUk1aC1Ya09hTXR5T01iVGh5TGdFeEFsSTM3MUhreGJyMGZlZDZWZkxmWnB6UktsM0wtNzJJSmxTMVJYQUJYUE5VQkFxMU5wSXJFb2RjTEV3VzQ?oc=5",
+   "data": "2026-11-23T14:13:51+00:00"
   },
   {
    "titulo": "Caminhoneiros iniciam greve por tempo indeterminado nesta segunda-feira no RN",
