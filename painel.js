@@ -134,7 +134,9 @@ for (const [k, p] of Object.entries(P)) {
     .bindTooltip(p.nome, { permanent: true, direction: k === "fundao" ? "left" : "right", className: "rotulo", offset: [k === "fundao" ? -8 : 8, 0] })
     .addTo(mapa);
 }
-const enquadrar = () => mapa.fitBounds(L.latLngBounds(Object.entries(P).filter(([, p]) => !p.longe).map(([, p]) => [p.lat, p.lon])).pad(0.12));
+// Trajeto para destino fora do mapa (Belém): com viagem programada, o mapa se afasta e enquadra a rota inteira.
+let longeAtivas = "", pontosLonge = [];
+const enquadrar = () => mapa.fitBounds(L.latLngBounds([...Object.entries(P).filter(([, p]) => !p.longe).map(([, p]) => [p.lat, p.lon]), ...pontosLonge]).pad(0.12));
 enquadrar();
 // A área do mapa muda de tamanho quando a faixa de alertas aparece ou some (não só quando a janela muda).
 // Sem recalcular, o mapa fica com o tamanho antigo: parte sem desenho e fora de enquadramento.
@@ -153,6 +155,22 @@ function desenharRotas(porRota) {
     L.polyline(r.coords, { color: cor, weight: u ? 6 : 2.5, opacity: u ? 0.95 : 0.55, dashArray: u ? null : "6 6" })
       .bindTooltip(`<b>${P[k.split("-")[0]].nome} → ${P[k.split("-")[1]].nome}</b><br>${r.km} km · ~${nf(r.horas, 1)} h sem trânsito${u ? `<br>${u.n} ${u.n > 1 ? "viagens" : "viagem"}` : ""}`, DICA)
       .addTo(camadaRotas);
+  }
+  // Destinos "longe" com trajeto ligado no config.js (Belém): desenha a rota inteira e afasta o mapa enquanto houver viagem.
+  const ativasLonge = Object.keys(porRota).filter((k) => longe(k) && P[k.split("-")[1]].trajeto && R[k]);
+  for (const k of ativasLonge) {
+    const u = porRota[k], r = R[k], [o, d] = k.split("-");
+    L.polyline(r.coords, { color: COR[u.nivel] || COR.ok, weight: 6, opacity: 0.95 })
+      .bindTooltip(`<b>${P[o].nome} → ${P[d].nome}</b><br>${r.km.toLocaleString("pt-BR")} km · ~${nf(r.horas, 1)} h sem trânsito<br>${u.n} ${u.n > 1 ? "viagens" : "viagem"}`, DICA)
+      .addTo(camadaRotas);
+    L.circleMarker([P[d].lat, P[d].lon], { radius: 7, color: "#fff", weight: 2, fillColor: "#f2b234", fillOpacity: 1 })
+      .bindTooltip(P[d].nome, { permanent: true, direction: "right", className: "rotulo", offset: [8, 0] })
+      .addTo(camadaRotas);
+  }
+  if (ativasLonge.join(",") !== longeAtivas) { // só reenquadra quando a lista de trajetos muda
+    longeAtivas = ativasLonge.join(",");
+    pontosLonge = ativasLonge.flatMap((k) => [...R[k].coords, [P[k.split("-")[1]].lat, P[k.split("-")[1]].lon]]);
+    enquadrar();
   }
   // Trechos com trânsito (TomTom) por cima das rotas ativas.
   const TR = (window.TRANSITO && window.TRANSITO.estado) || {};
@@ -182,37 +200,7 @@ function desenharRotas(porRota) {
     blocos.push(`<b>${esc(P[d].nome)}</b> · ${n} ${n > 1 ? "viagens programadas" : "viagem programada"}${cols.length ? ` · coleta ${cols.join(", ")}` : ""}<br><span class="mut">Destino fora do mapa · ${R[b[0]].km.toLocaleString("pt-BR")} km</span>`);
   }
   el.hidden = !blocos.length;
-  $("#belem-txt").innerHTML = blocos.join("<hr style=\"border:0;border-top:1px solid #1d5266;margin:6px 0\">");
-  // Trajeto no mini-mapa: toda rota para destino "longe" com trajeto ligado no config.js que tenha viagem programada agora.
-  desenharMini(Object.keys(porRota).filter((k) => longe(k) && P[k.split("-")[1]].trajeto && R[k]).map((k) => [k, porRota[k]]));
-}
-
-/* Mini-mapa do trajeto para destino fora do mapa (Belém). Fica dentro da caixa do canto e só aparece com viagem programada. */
-let mini, miniCamada;
-function desenharMini(ativas) {
-  const caixa = $("#belem-mini");
-  caixa.hidden = !ativas.length;
-  if (!ativas.length) return;
-  if (!mini) {
-    mini = L.map(caixa, { zoomControl: false, attributionControl: false, dragging: false, scrollWheelZoom: false, doubleClickZoom: false, boxZoom: false, keyboard: false, touchZoom: false });
-    L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", { maxZoom: 8 }).addTo(mini);
-    miniCamada = L.layerGroup().addTo(mini);
-  }
-  miniCamada.clearLayers();
-  const pts = [];
-  for (const [k, u] of ativas) {
-    const r = R[k], [o, d] = k.split("-");
-    L.polyline(r.coords, { color: COR[u.nivel] || COR.ok, weight: 4, opacity: 0.95 })
-      .bindTooltip(`<b>${P[o].nome} → ${P[d].nome}</b><br>${r.km.toLocaleString("pt-BR")} km · ~${nf(r.horas, 1)} h sem trânsito<br>${u.n} ${u.n > 1 ? "viagens" : "viagem"}`, DICA)
-      .addTo(miniCamada);
-    for (const [pt, esq] of [[P[o], true], [P[d], false]])
-      L.circleMarker([pt.lat, pt.lon], { radius: 5, color: "#fff", weight: 2, fillColor: pt === P[o] ? "#00a3d9" : "#f2b234", fillOpacity: 1 })
-        .bindTooltip(pt.nome, { permanent: true, direction: esq ? "left" : "right", className: "rotulo", offset: [esq ? -6 : 6, 0] })
-        .addTo(miniCamada);
-    pts.push(...r.coords);
-  }
-  mini.invalidateSize();
-  mini.fitBounds(L.latLngBounds(pts).pad(0.2));
+  el.innerHTML = blocos.join("<hr style=\"border:0;border-top:1px solid #1d5266;margin:6px 0\">");
 }
 desenharRotas({});
 
