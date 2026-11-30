@@ -144,7 +144,10 @@ checar("Supabase — tabela lancamentos", st == 200, f"respondeu {st}: {corpo[:1
 
 # 4. fontes externas, direto
 st, _ = pegar("https://economia.awesomeapi.com.br/json/last/USD-BRL")
-checar("Câmbio (AwesomeAPI)", st == 200, f"respondeu {st}")
+# No GitHub, a AwesomeAPI responde 429 (limite por IP: os servidores do GitHub são compartilhados).
+# O serviço está no ar; a TV consulta do próprio IP. Então 429 rodando no GitHub não conta como quebra.
+NO_GITHUB = bool(__import__("os").environ.get("GITHUB_ACTIONS"))
+checar("Câmbio (AwesomeAPI)", st == 200 or (NO_GITHUB and st == 429), f"respondeu {st}")
 st, _ = pegar("https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/Moedas?$top=1&$format=json")
 checar("PTAX (Banco Central)", st == 200, f"respondeu {st}")
 st, corpo = pegar(f"https://api.eia.gov/v2/petroleum/pri/spt/data/?api_key={EIA}&frequency=daily&data[0]=value&facets[series][]=RBRTE&length=1")
@@ -159,7 +162,8 @@ st, _ = pegar("https://api.open-meteo.com/v1/forecast?latitude=-22.88&longitude=
 checar("Vento e maré (Open-Meteo)", st == 200, f"respondeu {st}")
 
 # ---------- relatório ----------
-agora = datetime.now().strftime("%d/%m/%Y %H:%M")
+from datetime import timedelta
+agora = datetime.now(timezone(timedelta(hours=-3))).strftime("%d/%m/%Y %H:%M")  # horário de Brasília (no GitHub o relógio é UTC)
 linhas = [f"# Monitor dos painéis — {agora}", ""]
 if problemas:
     linhas += [f"**{len(problemas)} quebra(s):**", ""]
