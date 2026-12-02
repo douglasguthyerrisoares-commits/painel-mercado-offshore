@@ -1,0 +1,25 @@
+# Responde ao "Diagnóstico" que Douglas manda no app ntfy (pedido dele, 02/12/2026).
+# Quem dispara é o cron-job.org, a cada 5 min (o agendamento do próprio GitHub pula horários).
+# Sem pedido pendente, a rodada termina em poucos segundos. Só lê e responde; não conserta nada.
+name: Diagnóstico pelo celular
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: diagnostico
+  cancel-in-progress: false
+
+jobs:
+  responder:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - name: Responder pedido pendente
+        env:
+          NTFY_TOPICO: ${{ secrets.NTFY_TOPICO }}
+        run: python3 monitor/diagnostico_ntfy.py
