@@ -22,9 +22,9 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5   # 02/12/2026: v4 usa Node 20, descontinuado no GitHub
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6   # 02/12/2026: v5 usa Node 20, descontinuado no GitHub
         with:
           python-version: "3.12"
 
