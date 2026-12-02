@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-02T13:50:22Z",
+ "atualizado": "2026-12-02T14:20:26Z",
  "busca": "(greve OR paralisação OR paralisacao) (caminhoneiros OR \"transportadores autônomos\" OR CNTA OR Abrava OR CNTTL OR \"Sindicato dos caminhoneiros\") when:14d",
  "itens": [
   {
@@ -141,12 +141,6 @@
    "data": "2026-11-25T13:47:45+00:00"
   },
   {
-   "titulo": "Concessão da Rota dos Sertões prevê R$ 4,3 bilhões em investimentos e ponto de parada para caminhoneiros",
-   "fonte": "Tecnologística",
-   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOUGtfUUlURDVoNUstMjRVOGpTQ0NRSElLVXZ3VkFINFJLazNvQ3Q3WUhzUzdVVk5hdU1TdVJEM2Foa1djcHYyNkpwSk5WR2RKVThxTExXREdmd3JOcUpSN2VhQW9Zb01UZkVJZlBCQnJ3VmtmZ1VMWlJGNTlWNHhiekcyaUdoTEtFczdyZDl6NW1OcXh1a1RWZk01eUNJa1VrNlBPQnlDM3EydTB1OEhPRWVJQW5MaEpySGxlTEw1OVlGNVRUUWgzNl80X0ZBdlVCaWgtWDh3YVhNbHJRbzJTbTA0cHphRmw5TlV4LXVPYVFFcmFmeWlRMVl0ZGw?oc=5",
-   "data": "2026-11-25T13:33:08+00:00"
-  },
-  {
    "titulo": "Greve dos caminhoneiros segue sem acordo e chega ao 3º dia no Rio Grande do Norte; veja o que pede a categoria e os serviços afetados",
    "fonte": "ND Mais",
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPU3I4OHFwYTctTkk2cDVxdTJmMlFFWm90UGZ4M0F1eThXc1lJeF81LUJIX3JyVS1Id3lnWWxCUDBldXZPMTBGQThtQVhjR3VYcmlzX2RMcUpiT0ZZTWRocjJncV9HNU5ub2cxQk5vZ2MyVDFwenZ0WmZ2eUEtcWFHOHYwdFk?oc=5",
@@ -255,12 +249,6 @@
    "data": "2026-11-21T13:18:02+00:00"
   },
   {
-   "titulo": "Caminhoneiros do RN anunciam greve por tempo indeterminado a partir da próxima segunda",
-   "fonte": "Arquivo SA",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdHRMcTlkYkk1d0prR1RGRmFGajZGcWNmRFh1Q1dJVThtWnMzS1k4dFZzRGRyWklYb25ad1l0THhZanQwLWJ2cGNMQ0kwS1l0MFZ3X2dOR3lBdHJabm5nTjhxNEJGX0RST1o0QTdCMGRuNFFZYXZ6VHBya1Z1SUF4M095NVlJSU9IeC1HZGE3T3ZYenRXVXhMcDJ0dWo3S0JnMlp5RDRydmZjby1TU0JSZ3ln?oc=5",
-   "data": "2026-11-21T12:19:34+00:00"
-  },
-  {
    "titulo": "Caminhoneiros do RN anunciam greve por tempo indeterminado na segunda",
    "fonte": "Blog do Robson Pires",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPY2Q2Tm9DRWxuWWlINlJEZERGMjVQMDRjS2tKYUtzR1ZjRUlaQlFZOWd6bGM1UFRVUVgtWWtNeDU0VTViaGFmZm04MHdqY0s1MUowb2lpT0daU0twQVJQVHlMeC1ESkhvVllrVUFTMTVJZ0tHX3R5eGIwbTRyUWozOVNYVDcyUEFrQW54U2NFYjA2eVAtOUFveU5ocE1KN2w0Zmc?oc=5",
@@ -279,15 +267,15 @@
    "data": "2026-11-21T08:00:00+00:00"
   },
   {
-   "titulo": "Faltam caminhoneiros, e transportadoras têm até frota parada por falta de motoristas",
-   "fonte": "Brasil do Trecho",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNU3JJTlRObEZnMjRRV1d2cUdwN0RzWUJPYmpFSHd4eGhVcDFMQmRtMUh5VDJiRnF0bUNuSWRfSUFfSXZ2WEVoU2NRQlZvbVZfOG80bndfdDNVV2lZNFhXeHZBR251SnpXUWlvQTRXOFZPNHdCOVJ2VVhDaFEtNzZyMDA1WjJDa1M4MXlrWUlJejc?oc=5",
-   "data": "2026-11-21T08:00:00+00:00"
-  },
-  {
    "titulo": "Caminhoneiros do RN anunciam greve por tempo indeterminado a partir de segunda-feira (23)",
    "fonte": "Portal N10",
    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPeExRQ0t6REswdUNiYnRtVjM3eUJOWkdHcEdVM2ZIalFGTjdieDFoLUU3bTM3WVVkRUtoTjJwT1ExanN0MEFZMmdZajBNVUhfWEZwd242TldPbC0xWjV5aGRMdkF6Y2tzY28xN3MwbFUyU3B6RGdnaV9MQXZzWXJFQUpRRHZHdzZfa0VFMGtXOGdfRDlhckVwT0thS3lKYzlhdVZOUjZEUnN5MGRTbWU5ZnFMQVNMaXZLd0dUczd2RlhmejdOYkVB?oc=5",
+   "data": "2026-11-21T08:00:00+00:00"
+  },
+  {
+   "titulo": "Faltam caminhoneiros, e transportadoras têm até frota parada por falta de motoristas",
+   "fonte": "Brasil do Trecho",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNU3JJTlRObEZnMjRRV1d2cUdwN0RzWUJPYmpFSHd4eGhVcDFMQmRtMUh5VDJiRnF0bUNuSWRfSUFfSXZ2WEVoU2NRQlZvbVZfOG80bndfdDNVV2lZNFhXeHZBR251SnpXUWlvQTRXOFZPNHdCOVJ2VVhDaFEtNzZyMDA1WjJDa1M4MXlrWUlJejc?oc=5",
    "data": "2026-11-21T08:00:00+00:00"
   },
   {
