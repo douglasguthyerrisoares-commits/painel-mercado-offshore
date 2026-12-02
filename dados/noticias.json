@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-02T18:50:22Z",
+ "atualizado": "2026-12-02T19:20:22Z",
  "busca": "(greve OR paralisação OR paralisacao) (caminhoneiros OR \"transportadores autônomos\" OR CNTA OR Abrava OR CNTTL OR \"Sindicato dos caminhoneiros\") when:14d",
  "itens": [
   {
@@ -25,6 +25,12 @@
    "fonte": "Brasil do Trecho",
    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBoRjZXdmY1aDF6ajM3UDhiWEpWYXRyRkR5UlRGMHVwNXh5cjVaR0UzdnZfZE5TQkp5cFpmUXIwWDEyQjRyRzJZZHB6NmQ1eGlYeURLSjJzRkg4cUVZMkN6Zkl2MFM5ZlAwSWItMGF2MnZiaGRlNHZiTg?oc=5",
    "data": "2026-11-28T11:39:14+00:00"
+  },
+  {
+   "titulo": "Empresários do transporte enfrentam dificuldades para contratar caminhoneiros",
+   "fonte": "Brasil do Trecho",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdnRFTDltVWhyR21ZZy12ZWw2SUkxOExWUU9zMkNoSERVZTg4aGNua0QzcVd2OThfWng0cE1fWU9ncXVPbWkxd29hdk1LblBsQzZNUEkybjRBajdxdWU5UWpkcTBQb01pajFRVGhhTm0tcnA0T1JDRmFKczhFWVhBR1JpVWg1SlR2SEJvcC1uS1JNRDRCYWNF?oc=5",
+   "data": "2026-11-28T11:11:00+00:00"
   },
   {
    "titulo": "Caminhoneiros do RN anunciam greve a partir de segunda-feira (23)",
@@ -147,18 +153,6 @@
    "data": "2026-11-25T13:47:45+00:00"
   },
   {
-   "titulo": "Concessão da Rota dos Sertões prevê R$ 4,3 bilhões em investimentos e ponto de parada para caminhoneiros",
-   "fonte": "Tecnologística",
-   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOUGtfUUlURDVoNUstMjRVOGpTQ0NRSElLVXZ3VkFINFJLazNvQ3Q3WUhzUzdVVk5hdU1TdVJEM2Foa1djcHYyNkpwSk5WR2RKVThxTExXREdmd3JOcUpSN2VhQW9Zb01UZkVJZlBCQnJ3VmtmZ1VMWlJGNTlWNHhiekcyaUdoTEtFczdyZDl6NW1OcXh1a1RWZk01eUNJa1VrNlBPQnlDM3EydTB1OEhPRWVJQW5MaEpySGxlTEw1OVlGNVRUUWgzNl80X0ZBdlVCaWgtWDh3YVhNbHJRbzJTbTA0cHphRmw5TlV4LXVPYVFFcmFmeWlRMVl0ZGw?oc=5",
-   "data": "2026-11-25T13:33:08+00:00"
-  },
-  {
-   "titulo": "Greve dos caminhoneiros segue sem acordo e chega ao 3º dia no Rio Grande do Norte; veja o que pede a categoria e os serviços afetados",
-   "fonte": "ND Mais",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPU3I4OHFwYTctTkk2cDVxdTJmMlFFWm90UGZ4M0F1eThXc1lJeF81LUJIX3JyVS1Id3lnWWxCUDBldXZPMTBGQThtQVhjR3VYcmlzX2RMcUpiT0ZZTWRocjJncV9HNU5ub2cxQk5vZ2MyVDFwenZ0WmZ2eUEtcWFHOHYwdFk?oc=5",
-   "data": "2026-11-25T09:53:57+00:00"
-  },
-  {
    "titulo": "Greve dos caminhoneiros no RN continua e impasse sobre plano de saúde pode afetar transporte de cargas e combustíveis",
    "fonte": "Natal em Foco",
    "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNVzR5VTAyT0luVVZrN1V3R2dsemdQYlRERU80VV85VmVWMEREeDRaMUgxcUxsT1h6NGxxazM5TC1EUjdKV084anBQN0hrb1Z2RWhfbmNUeFJFTWVScFJyTmdaSTFhN1hTU0xYdGdBSXB2bkt2M2dMV0tPRHFvZnpkRTE5UzBUR2VVUmZBM2pROVlTNGFaSDVPaGstOW1nVVZpenRVTmpRMlVzLTBGazlBWmdTVmtkTEgwdlpSWS1iNmc2alpHMWs5WElfdHRUVkx2LVJlWG5CQkpFemV0NUt4MFRZS1dpb044aGV4Uk5PYw?oc=5",
@@ -195,6 +189,12 @@
    "data": "2026-11-24T13:44:28+00:00"
   },
   {
+   "titulo": "Greve dos caminhoneiros no RN por causa de mudança de convênio de saúde",
+   "fonte": "G1",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNM19uXzduU2pSOTFpbExkd05USnJOdzVWQmJ6a0pPeDdNSjFULWdfMHJNTFAyLWN3Rllfb3dpWkNWUUJ6UXpyQkd0M1J4NlptekJ4UDAzYVBGRVhONVRIUkpkU2tVdEdMVzFXT2szaUJ4S05QTjN2VXMteGNvcEkzbW93M3NDZThVY2dvc21sUm1hSHEyM041bzRHdW9rQzJQaHlFYWViUmJNcG1EMmoxbklkNUdlOTdqS2kzRGxWVFlnaGR3YTlfUEVHVWN6ZEhfRGJjZ2laLVBtaEplVzV6bUxUVE4wQ3BMTVFYcVRB0gH8AUFVX3lxTE5UMXZyM1U4dWpJLWRCUkUxYTNGMnNNaXl0MUd1WkFtQm1kOTBqMHNpbVJOMk5XdGZ2QXpUb3c2QUNVZGFDU0dzWEVRLXBRc1doTThfdU54c1kxLVhSUkxaQlEzQkZMR3JKRXo5dHgwa3c5WXdnNHo4SWduOG9uQXVwYlY1dERDcDE4M2t6ajRRLVE2dmdjZEVrYXJqaURsWlExRlNXY0JUWUxpOVpQV243N1NzalcxamFnbTZILVA5REVhVFBxRlFzamNZWllZN0VFazdxeDVqaC1VSmVvNUYwUjR4bnNUZGppanpjSUFEZm1BWk5DaUM0RHRteQ?oc=5",
+   "data": "2026-11-24T00:43:24+00:00"
+  },
+  {
    "titulo": "Caminhoneiros iniciam greve por tempo indeterminado nesta segunda-feira no RN",
    "fonte": "Portal da Abelhinha",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMEU2VDgxZlZ3VkdNaUNHY3JpNkV6ZFNvQi13RTZ6YWxQVHJaSnA2ZGgtbU5rVnNJOUlGUEEzaUdmcVBPNDFfT2psdU9PeVEzb2xnTGk5amk4aEJQVjBpeFFfZ2x0TURtWEFBYXVJZ3ZxamhmMzMxakJnRHZzblRhdFlGLW1zOElwMEU4SmlRaUh0SldOZEI3bzJMdTl0NGtRcjRVY3R0NndPekY3TUtwVA?oc=5",
@@ -217,12 +217,6 @@
    "fonte": "O Potiguar",
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcmhEdmF1V0F3bUNhaWc4R3ZEcjVSb21BV0wxUmt5cTlBYXN0TDF4cEtfWWd6eXlubTdWNFZUakE2SVNZbnN2SVRKQ0hYS3ZPXzRMRUlDaTl3TDFzX19wVFlpdVgwWHFFOXBYZHlMQjVJT0Y5TFJQNzRSdC1WYzBHUk8xbEVELWlWYnJSbDhfOC1hbjNKdTl1TmFZTm9IX1A4eC1QM1gxRDFld18wMGFYZnRzYzd3NGNMcHBua2lIRkI?oc=5",
    "data": "2026-11-23T11:04:07+00:00"
-  },
-  {
-   "titulo": "Caminhoneiros do RN iniciam greve por tempo indeterminado nesta segunda-feira",
-   "fonte": "Tribuna do Norte",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSGZabHd6R0xCMzVqa1VtQXBSRmFSQVhVS0ZGM0QzTktxZkVIaVBya0RWdUw5MDhtZ0Rqck96Z2NXOW9IQTFQeUtFcmlYTTJmU0VUUmVaMGxIUHpTNmhQYXFmbXMwVVVRdlIzZDF6dndGb2NSNFhud1AwVTk2Zm9RNEM4V1M5cUEzZk9xT2gzd2NDSk1fRXdZbGZBVVozUFZFTUJDRk43d01qTWU3UEVaN2hCTWRQWVFKcGd5THZZUG1nYl9fWERr?oc=5",
-   "data": "2026-11-23T09:23:21+00:00"
   },
   {
    "titulo": "Caminhoneiros entram em greve no RN contra mudança no plano de saúde da categoria",
@@ -285,15 +279,15 @@
    "data": "2026-11-21T08:00:00+00:00"
   },
   {
-   "titulo": "Faltam caminhoneiros, e transportadoras têm até frota parada por falta de motoristas",
-   "fonte": "Brasil do Trecho",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNU3JJTlRObEZnMjRRV1d2cUdwN0RzWUJPYmpFSHd4eGhVcDFMQmRtMUh5VDJiRnF0bUNuSWRfSUFfSXZ2WEVoU2NRQlZvbVZfOG80bndfdDNVV2lZNFhXeHZBR251SnpXUWlvQTRXOFZPNHdCOVJ2VVhDaFEtNzZyMDA1WjJDa1M4MXlrWUlJejc?oc=5",
-   "data": "2026-11-21T08:00:00+00:00"
-  },
-  {
    "titulo": "Caminhoneiros do RN anunciam greve por tempo indeterminado a partir de segunda-feira (23)",
    "fonte": "Portal N10",
    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPeExRQ0t6REswdUNiYnRtVjM3eUJOWkdHcEdVM2ZIalFGTjdieDFoLUU3bTM3WVVkRUtoTjJwT1ExanN0MEFZMmdZajBNVUhfWEZwd242TldPbC0xWjV5aGRMdkF6Y2tzY28xN3MwbFUyU3B6RGdnaV9MQXZzWXJFQUpRRHZHdzZfa0VFMGtXOGdfRDlhckVwT0thS3lKYzlhdVZOUjZEUnN5MGRTbWU5ZnFMQVNMaXZLd0dUczd2RlhmejdOYkVB?oc=5",
+   "data": "2026-11-21T08:00:00+00:00"
+  },
+  {
+   "titulo": "Faltam caminhoneiros, e transportadoras têm até frota parada por falta de motoristas",
+   "fonte": "Brasil do Trecho",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNU3JJTlRObEZnMjRRV1d2cUdwN0RzWUJPYmpFSHd4eGhVcDFMQmRtMUh5VDJiRnF0bUNuSWRfSUFfSXZ2WEVoU2NRQlZvbVZfOG80bndfdDNVV2lZNFhXeHZBR251SnpXUWlvQTRXOFZPNHdCOVJ2VVhDaFEtNzZyMDA1WjJDa1M4MXlrWUlJejc?oc=5",
    "data": "2026-11-21T08:00:00+00:00"
   },
   {
