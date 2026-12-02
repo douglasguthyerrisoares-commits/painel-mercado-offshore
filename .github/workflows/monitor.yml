@@ -41,3 +41,16 @@ jobs:
           codigo=$?
           cat monitor/relatorio-ultimo.md >> "$GITHUB_STEP_SUMMARY"
           exit $codigo
+
+      # Pedido de Douglas (02/12/2026): aviso no celular pelo app ntfy quando houver quebra.
+      # O nome do canal fica no segredo NTFY_TOPICO (o repositório é público); sem o segredo, este passo não faz nada.
+      - name: Avisar no celular (ntfy)
+        if: failure()
+        env:
+          TOPICO: ${{ secrets.NTFY_TOPICO }}
+        run: |
+          [ -z "$TOPICO" ] && exit 0
+          quebras=$(grep '^- \*\*' monitor/relatorio-ultimo.md | sed 's/\*\*//g' | cut -c1-160 | head -5)
+          curl -s -H "Title: Painel: quebra detectada" -H "Priority: high" -H "Tags: warning" \
+            -H "Click: https://github.com/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}" \
+            -d "${quebras:-O monitor falhou; abra a rodada no GitHub.}" "https://ntfy.sh/$TOPICO"
