@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-03T00:20:21Z",
+ "atualizado": "2026-12-03T00:50:22Z",
  "busca": "(greve OR paralisação OR paralisacao) (caminhoneiros OR \"transportadores autônomos\" OR CNTA OR Abrava OR CNTTL OR \"Sindicato dos caminhoneiros\") when:14d",
  "itens": [
   {
@@ -31,12 +31,6 @@
    "fonte": "Brasil do Trecho",
    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBoRjZXdmY1aDF6ajM3UDhiWEpWYXRyRkR5UlRGMHVwNXh5cjVaR0UzdnZfZE5TQkp5cFpmUXIwWDEyQjRyRzJZZHB6NmQ1eGlYeURLSjJzRkg4cUVZMkN6Zkl2MFM5ZlAwSWItMGF2MnZiaGRlNHZiTg?oc=5",
    "data": "2026-11-28T11:39:14+00:00"
-  },
-  {
-   "titulo": "Pesquisa revela que 23% dos caminhoneiros brasileiros pensam em abandonar a profissão",
-   "fonte": "Brasil do Trecho",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9BSnRGbDVPd2ZkTURzZHFxa0ota0VqWnJLakhjb3hidktJUkstYnhBV0lwT3FFdzZWLWNFLUlDTUJlRFI1UC01NzROLWxqaERGVWktUkdSTUU1TTZzTmdnQnFNNkNMTk9uMU1mUmY1LUdWcnpxZ25BdkJHaEo?oc=5",
-   "data": "2026-11-28T09:49:38+00:00"
   },
   {
    "titulo": "Caminhoneiros do RN anunciam greve a partir de segunda-feira (23)",
@@ -135,6 +129,12 @@
    "data": "2026-11-25T15:45:17+00:00"
   },
   {
+   "titulo": "Caminhoneiros suspendem greve no RN e aguardam audiência nesta quinta-feira",
+   "fonte": "Portal 96FM",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcU1KMU56dmVyY1VqUHNqdXJVaTVsMERMTjBOblU1dGdCT0FFcVZ1XzRmbzdHak5ybFd6aVdpa2NOX1pOWldQeWVPOEhTcWw0a3pxczE4bFRiQjQ3Z0RvMkRiSmVWRllhYzhOUVVpeTRfMk1wMm1OXzBmVjRlNGh6Z0RFc0pBTDBfTEQ2dkVpR3kyb3puaHpXSEVUT1ZhVVljOElKYUVnckpjVWpoak8tcFA1Q1Q?oc=5",
+   "data": "2026-11-25T15:26:07+00:00"
+  },
+  {
    "titulo": "Caminhoneiros do RN suspendem greve após notificação judicial para audiência",
    "fonte": "Grande Ponto",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNc1BtNWIyZ056ZFp6bUVDcE5JSE9CbVFRRTJPdS14ODdlM0E4TC12T3FiX3ZKQWlTWkZtZkp2d0NOY09XZUFCemNzYkVtRHVaX2RFOVlWVWdWZEdHLUZWVlF6eFZPS1RfVE4tcjB3Nzg3YTBIdXpUay1NdldjY0xDVTVCUEh4UURReVpRVkJaZkdBVktNRmlBeWpNaW5DdmJHaUV4WWFZTXNPa1VmbW5zZnJUM3lNZw?oc=5",
@@ -187,6 +187,12 @@
    "fonte": "Estradas",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNm5xcUFuWXBrVV9jdXViZkpDVDB0SThVc184eXhCSjYwdG82TUlieENJLVl5cDZCVXNTVVQ5NkdaazJFcXdTX0g0bmpBYUJ3UmtqenNIRURKb1FqRGpORG9pVW5OVXFmWGM0Q2pQTENZUEIyRnZlT1diNl9hYnNlb253cGxubnNMNWRtVVRlb0dOZFNrVFlVVVFxOTJha1A5RzlXdEdaSk04X2t2RDFMTg?oc=5",
    "data": "2026-11-24T13:44:28+00:00"
+  },
+  {
+   "titulo": "Greve dos caminhoneiros no RN por causa de mudança de convênio de saúde",
+   "fonte": "G1",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNM19uXzduU2pSOTFpbExkd05USnJOdzVWQmJ6a0pPeDdNSjFULWdfMHJNTFAyLWN3Rllfb3dpWkNWUUJ6UXpyQkd0M1J4NlptekJ4UDAzYVBGRVhONVRIUkpkU2tVdEdMVzFXT2szaUJ4S05QTjN2VXMteGNvcEkzbW93M3NDZThVY2dvc21sUm1hSHEyM041bzRHdW9rQzJQaHlFYWViUmJNcG1EMmoxbklkNUdlOTdqS2kzRGxWVFlnaGR3YTlfUEVHVWN6ZEhfRGJjZ2laLVBtaEplVzV6bUxUVE4wQ3BMTVFYcVRB0gH8AUFVX3lxTE5UMXZyM1U4dWpJLWRCUkUxYTNGMnNNaXl0MUd1WkFtQm1kOTBqMHNpbVJOMk5XdGZ2QXpUb3c2QUNVZGFDU0dzWEVRLXBRc1doTThfdU54c1kxLVhSUkxaQlEzQkZMR3JKRXo5dHgwa3c5WXdnNHo4SWduOG9uQXVwYlY1dERDcDE4M2t6ajRRLVE2dmdjZEVrYXJqaURsWlExRlNXY0JUWUxpOVpQV243N1NzalcxamFnbTZILVA5REVhVFBxRlFzamNZWllZN0VFazdxeDVqaC1VSmVvNUYwUjR4bnNUZGppanpjSUFEZm1BWk5DaUM0RHRteQ?oc=5",
+   "data": "2026-11-24T00:43:24+00:00"
   },
   {
    "titulo": "Caminhoneiros iniciam greve por tempo indeterminado nesta segunda-feira no RN",
@@ -249,6 +255,12 @@
    "data": "2026-11-21T13:18:02+00:00"
   },
   {
+   "titulo": "Caminhoneiros do RN anunciam greve por tempo indeterminado a partir da próxima segunda",
+   "fonte": "Arquivo SA",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdHRMcTlkYkk1d0prR1RGRmFGajZGcWNmRFh1Q1dJVThtWnMzS1k4dFZzRGRyWklYb25ad1l0THhZanQwLWJ2cGNMQ0kwS1l0MFZ3X2dOR3lBdHJabm5nTjhxNEJGX0RST1o0QTdCMGRuNFFZYXZ6VHBya1Z1SUF4M095NVlJSU9IeC1HZGE3T3ZYenRXVXhMcDJ0dWo3S0JnMlp5RDRydmZjby1TU0JSZ3ln?oc=5",
+   "data": "2026-11-21T12:19:34+00:00"
+  },
+  {
    "titulo": "Caminhoneiros do RN anunciam greve por tempo indeterminado na segunda",
    "fonte": "Blog do Robson Pires",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPY2Q2Tm9DRWxuWWlINlJEZERGMjVQMDRjS2tKYUtzR1ZjRUlaQlFZOWd6bGM1UFRVUVgtWWtNeDU0VTViaGFmZm04MHdqY0s1MUowb2lpT0daU0twQVJQVHlMeC1ESkhvVllrVUFTMTVJZ0tHX3R5eGIwbTRyUWozOVNYVDcyUEFrQW54U2NFYjA2eVAtOUFveU5ocE1KN2w0Zmc?oc=5",
@@ -285,6 +297,12 @@
    "data": "2026-11-21T01:27:57+00:00"
   },
   {
+   "titulo": "Caminhoneiros do RN anunciam greve por tempo indeterminado a partir da próxima segunda (23)",
+   "fonte": "Blog do Gustavo Negreiros",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOeG5ZOTFDemxSV0w5dGZ4b3JiOEhEX0E4RnRJUmo3VkxSQXlkdWItamRSa21iYU1xd1AtVFFTdEEtTDZNYTNldHg5MUpTNE1PdE5yMlR2dEZBMkpCU2RreGhFQmh3UUdxb3JhSHE4Wjk2b19Ra3VuS3R2OWdTT3FpSmpyUnFkSDJ2eGVGQ2U4YVlZYktTWFNpTUg4ODB3Vkw1dnJpS29DbnFBOHpZU3cyUWlIS2FNQTRhbk1xcE9IT2NpcWVUbFNvWWU5czMyQjhMc3BxZWVR?oc=5",
+   "data": "2026-11-20T21:17:10+00:00"
+  },
+  {
    "titulo": "Caminhoneiros do RN anunciam greve por tempo indeterminado a partir da próxima segunda",
    "fonte": "Tribuna do Norte",
    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNX3dJT0ktbGVzWHJsZC1TQmN5eUJtSVA5TTZDU0hHYUZwZnFVUUZ5WUJpTjJucG1KczVPVTVfQV9LVE5xYklJbnliOXgwYjI5dHhKZzlacW9UZWN6bUJyVEZ3MzdOOHpXTUgzMjBzTVRYN1pzWXFaM3N1YXE3T0d5Z0o5ZmF0WVF4UUhXcFFodmZTSVNZVkFGZHl5YkNGc0NVSUtSb0VhbjU0T1ZSNFJpYU1SYm1IMWNjMWFDQ1hzaVN4bGF1b3NOUGR0ZWJaYmxDQlVV?oc=5",
@@ -315,12 +333,6 @@
    "data": "2026-11-20T08:00:00+00:00"
   },
   {
-   "titulo": "Caminhoneiros autônomos representam apenas 3,76% dos contratos do Move Brasil",
-   "fonte": "Brasil do Trecho",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE81YVZaakJUZ011XzZBVjRnZlpfVEJQQjJrWm9hMi1OaW1VMjMxbVc5TUtPanI0Tk5aU2pDVUhtWExTN19fM2FCRWk0WG14azlmSWxrT3pDNjJPbXJVWXJuTVotM1BTeEduQmo0b1p2UkNqOTZDa0NTVEVWdHVCUQ?oc=5",
-   "data": "2026-11-19T12:54:00+00:00"
-  },
-  {
    "titulo": "Fim do subsídio ao diesel pode provocar nova greve dos caminhoneiros, como em 2018",
    "fonte": "Estradas",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNWN6a1ctTFlwWGdUUkNCMDVOdjE3OFNWLTZCbm5DS1J5S3Y5Uy1zWkVsR2VTV3JpMWJjMmVEbXRPbl8yRklEeXRhSzRIajdvaldwUjBMOFpIVmxhMlA3eHdZSlh3WGdBUmdqY1BZS0dYbThvcDhTazQ5b0RPclhqMnVoT2hraHVLWTBHR25zcmZuMVRISXdsZng0cnlsaFltRTRNcHJIUUh5QQ?oc=5",
@@ -330,12 +342,6 @@
    "titulo": "Nova greve dos caminhoneiros? Fim do subsídio pode ser estopim",
    "fonte": "iG Economia",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMTNKdVBlOWdTUGx1clpkVk9DbWRfeTdScDkwdFdLWnQyU1Y0aGR4czVhTjh6d1hrUzF1RHoycHZfalBDSkg1OGM0aHRSM1preXhfeUNJVmtvVXVoZnFrWFNjeEJMakh0RmtVUV9naG53OWpEZTktb053T3J0cS1iNnBsVTZzZkZTSjZEWjRhYldvTTRoUWsxVTgxQThCNDROaHNVMm5qYTTSAa4BQVVfeXFMTXhodEhMQmtUQkd1aHRQNUM4bnpPVWdfVWlBOFBxS0ZkSTNqNGpLS29KcS1LQnd1bkFSYWE3cDlnbzlTdm9XaE1CX1VnMEUxMkc3ZWpwVDlsQ2pVZTJCeXUwZVlVSTB2Q1llN1ltamVqRUk2MHNUTWI5MFVNa19yM05yeTlFbzE2Y0kxTjVxVlhvTkd0NURfMFdxbFQ5UGgyRGs2d0RPbmlfNEE1aEJn?oc=5",
-   "data": "2026-11-19T08:00:00+00:00"
-  },
-  {
-   "titulo": "Caminhoneiros estão há 8 dias esperando carga no Pará e relatam falta de frete: “Não tem para onde correr”",
-   "fonte": "Brasil do Trecho",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOS0ZsRHVPcGE3T2JhcGpaQmRQd1NjdktkRlBHaTRfV25aUjFtRktXaC12dXRSaTBwdUJiNUpmMmt3d3ZockVtSTZVdEphR0FtLXZYa21rbjBxZDQ2enJtTUR4Tk1nNGc4RmVKSTVBX1pkQ0l6enBUY2w1ZXFSem9MY3dwdw?oc=5",
    "data": "2026-11-19T08:00:00+00:00"
   },
   {
