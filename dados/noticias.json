@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-03T09:22:43Z",
+ "atualizado": "2026-12-03T09:50:25Z",
  "busca": "(greve OR paralisação OR paralisacao) (caminhoneiros OR \"transportadores autônomos\" OR CNTA OR Abrava OR CNTTL OR \"Sindicato dos caminhoneiros\") when:14d",
  "itens": [
   {
@@ -99,12 +99,6 @@
    "data": "2026-11-25T15:45:17+00:00"
   },
   {
-   "titulo": "Caminhoneiros suspendem greve no RN e aguardam audiência nesta quinta-feira",
-   "fonte": "Portal 96FM",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcU1KMU56dmVyY1VqUHNqdXJVaTVsMERMTjBOblU1dGdCT0FFcVZ1XzRmbzdHak5ybFd6aVdpa2NOX1pOWldQeWVPOEhTcWw0a3pxczE4bFRiQjQ3Z0RvMkRiSmVWRllhYzhOUVVpeTRfMk1wMm1OXzBmVjRlNGh6Z0RFc0pBTDBfTEQ2dkVpR3kyb3puaHpXSEVUT1ZhVVljOElKYUVnckpjVWpoak8tcFA1Q1Q?oc=5",
-   "data": "2026-11-25T15:26:07+00:00"
-  },
-  {
    "titulo": "Caminhoneiros suspendem greve no RN e aguardam audiência no TRT",
    "fonte": "Ponta Negra News",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPYV9DVFlfcDEwWlBWNGVxV082TWFYV0FUaVJSbXBldS1RTHUzYTJ3MHBoclFhMkJjbFRLdjVOZWFGSW9xZy1YazQwNHJHYWpMUS1vMnE5cWRhc3NEcmk1X1A0V2ZqRzVDUjlXc2oxOGtkU2JheWNOTW55eVp4OFdGck82Tjg5M2Z4YmViaGRyX0_SAZYBQVVfeXFMUHd6Mk1jSEpQbDUxaXNZRkdIaGY0VmdadnJtbEQyaWVpTHlUaU9jaExnalIxb2RnT2JKNElfQ3J4b1FUak9iYUdkQjNfZHRDU0RRQ1RqcFFNLXd6RW1wVjcwdDl1RnVUNXFZemtGU2R1U1BkT3Y2SktYZ0dzN1lYMi1VR1BDNlBLOGZqOGh6THRDek0wbHln?oc=5",
@@ -171,6 +165,12 @@
    "data": "2026-11-23T12:40:48+00:00"
   },
   {
+   "titulo": "Transporte Caminhoneiros iniciam paralisação por tempo indeterminado no Rio Grande do Norte",
+   "fonte": "NOVO Notícias",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNOUhKOHRBLWpMYWt0bnBSWlgxTGczZFNTUVRtdFdUelc0SzlLc3o2LU1kYVMwWDBjczJTSE5xMHkxM0JNZHU0N3cweU82Ny1jV1hxOHlRWG5mTXRzMkpDbDZqSjNWMU9SMUloZDMwUWxxSWg3M1lNSnZNRFRRZlJQWlliQ1lBbnJFS3M0UXdyN3p1ZDlXN0dGWjNtQnc4dmdsYng4SDdDOFdJYWkzWWc?oc=5",
+   "data": "2026-11-23T11:37:00+00:00"
+  },
+  {
    "titulo": "Caminhoneiros do RN iniciam greve por tempo indeterminado nesta segunda-feira; entenda o motivo",
    "fonte": "O Potiguar",
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcmhEdmF1V0F3bUNhaWc4R3ZEcjVSb21BV0wxUmt5cTlBYXN0TDF4cEtfWWd6eXlubTdWNFZUakE2SVNZbnN2SVRKQ0hYS3ZPXzRMRUlDaTl3TDFzX19wVFlpdVgwWHFFOXBYZHlMQjVJT0Y5TFJQNzRSdC1WYzBHUk8xbEVELWlWYnJSbDhfOC1hbjNKdTl1TmFZTm9IX1A4eC1QM1gxRDFld18wMGFYZnRzYzd3NGNMcHBua2lIRkI?oc=5",
@@ -180,12 +180,6 @@
    "titulo": "Caminhoneiros entram em greve no RN contra mudança no plano de saúde da categoria",
    "fonte": "G1",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWFVMTnhIT1lwdWFwYkhYcjJfdGhiemkyUS1hb2FrRll5M2lhc2pVUVFuRllxMkhHZG5SMXBWYmhCTnU0cU9nbmZYSC1TTmlmM3lodmFuRFBRMGpFQS1jVHZXZDY3bVJ1REthdmFsMXFTanZrdU5FbEZBTW1FSUNkN2hUalhzbFdsdFlxZlRGREY4cTdQQ2t2SEFMR3ljUdIBrAFBVV95cUxOTnJoaHFicTZFNWdxcWI3TFJhcW5uUHBlVEVlQjBwUVVMdll3dVpMcmhsMlZqNFQ5ekRLZ2Exc2FKN2ZxMElFM3VTNThaZXBDNzE3ajl3X1BkYkoxVWl2Z2gyWjYtTWNJVVZUZEQ0N0M2TFZvb1RLLXdLS2JDRWM3ZzVqeXRuOVdSdkJXMFJlQUJUdEpYaF9Lb2lYQm9DVU9Od2tyVEs2SnBPNC1O?oc=5",
-   "data": "2026-11-23T08:00:00+00:00"
-  },
-  {
-   "titulo": "Transporte Caminhoneiros iniciam paralisação por tempo indeterminado no Rio Grande do Norte",
-   "fonte": "NOVO Notícias",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNOUhKOHRBLWpMYWt0bnBSWlgxTGczZFNTUVRtdFdUelc0SzlLc3o2LU1kYVMwWDBjczJTSE5xMHkxM0JNZHU0N3cweU82Ny1jV1hxOHlRWG5mTXRzMkpDbDZqSjNWMU9SMUloZDMwUWxxSWg3M1lNSnZNRFRRZlJQWlliQ1lBbnJFS3M0UXdyN3p1ZDlXN0dGWjNtQnc4dmdsYng4SDdDOFdJYWkzWWc?oc=5",
    "data": "2026-11-23T08:00:00+00:00"
   },
   {
