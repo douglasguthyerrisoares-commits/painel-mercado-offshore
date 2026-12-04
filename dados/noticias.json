@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-04T22:20:33Z",
+ "atualizado": "2026-12-04T22:50:19Z",
  "busca": "(greve OR paralisação OR paralisacao) (caminhoneiros OR \"transportadores autônomos\" OR CNTA OR Abrava OR CNTTL OR \"Sindicato dos caminhoneiros\") when:14d",
  "itens": [
   {
@@ -97,12 +97,6 @@
    "fonte": "Brasil do Trecho",
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE40RXJJYW1tRmxCYXRNYXdISE1pbkI5TUhwU3Z5RjBIRUFBUUtJZFFfSkd6TmVvVGZ3VlVGN3pQeHlZdkNXbkpLVTZ5YWJwczNoR1FzbDc5Mk03OF9IeUFxTlVQZC00bTlySkhHX2RBaTdRcUVnLUhWUXZRTGU?oc=5",
    "data": "2026-11-27T14:12:22+00:00"
-  },
-  {
-   "titulo": "Caminhoneiros trocam o Brasil pela Europa em busca de salários melhores e valorização",
-   "fonte": "Brasil do Trecho",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBoTWJOYmhNMTdTeE0ydWVhQkRnN0FueXRyZWJ4WTc4SWhLNF9waVBYVWZKY3ZDZHFkNjBQNFp6Z0Q4b2Y5VVdWU3hCLTdoejhBcFI4WnNEUTJLOG1fRlpLQWoyM29ldHVFM2ZlWUprc1Q2VE43OExFQ2I4bmw2dw?oc=5",
-   "data": "2026-11-27T11:22:57+00:00"
   },
   {
    "titulo": "Caminhoneiros e patrões não chagam a acordo; greve segue suspensa por decisão judicial",
@@ -285,6 +279,12 @@
    "data": "2026-11-23T08:00:00+00:00"
   },
   {
+   "titulo": "Caminhoneiros: travamento do CIOT e multas contra frete abaixo do Piso Mínimo entram em vigor no país",
+   "fonte": "Confederação Nacional Dos Trabalhadores Em Transportes e Logística",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQ181SHlmZF9XMEo1SWFTM2xpSElnVUFrc0FaWlROT0NBWk5SWlJxX0tUU1lfRW8zSkt3dFZQSldKcVlkU1U4bnV1VWdaTlNpMG0tQlRLaVdyZ0ViVlNyQUs1QnY5RFE3U001ZUxKV01BU0ZnTUw3X2NpMGNIOUd4OEtoU3MxZTJnWHhHa0U4cFFESXk5WTNlbDlFQUN0bGNEeldwWmtONE5NbXVBMUNVWHNaVHJxNHo1am15aC1heXIyVjZBWExSbW9Kc0F1TFg3?oc=5",
+   "data": "2026-11-23T08:00:00+00:00"
+  },
+  {
    "titulo": "Greve dos caminhoneiros no RN por causa de mudança de convênio de saúde",
    "fonte": "G1",
    "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNM19uXzduU2pSOTFpbExkd05USnJOdzVWQmJ6a0pPeDdNSjFULWdfMHJNTFAyLWN3Rllfb3dpWkNWUUJ6UXpyQkd0M1J4NlptekJ4UDAzYVBGRVhONVRIUkpkU2tVdEdMVzFXT2szaUJ4S05QTjN2VXMteGNvcEkzbW93M3NDZThVY2dvc21sUm1hSHEyM041bzRHdW9rQzJQaHlFYWViUmJNcG1EMmoxbklkNUdlOTdqS2kzRGxWVFlnaGR3YTlfUEVHVWN6ZEhfRGJjZ2laLVBtaEplVzV6bUxUVE4wQ3BMTVFYcVRB0gH8AUFVX3lxTE5UMXZyM1U4dWpJLWRCUkUxYTNGMnNNaXl0MUd1WkFtQm1kOTBqMHNpbVJOMk5XdGZ2QXpUb3c2QUNVZGFDU0dzWEVRLXBRc1doTThfdU54c1kxLVhSUkxaQlEzQkZMR3JKRXo5dHgwa3c5WXdnNHo4SWduOG9uQXVwYlY1dERDcDE4M2t6ajRRLVE2dmdjZEVrYXJqaURsWlExRlNXY0JUWUxpOVpQV243N1NzalcxamFnbTZILVA5REVhVFBxRlFzamNZWllZN0VFazdxeDVqaC1VSmVvNUYwUjR4bnNUZGppanpjSUFEZm1BWk5DaUM0RHRteQ?oc=5",
@@ -345,15 +345,15 @@
    "data": "2026-11-21T08:00:00+00:00"
   },
   {
-   "titulo": "Faltam caminhoneiros, e transportadoras têm até frota parada por falta de motoristas",
-   "fonte": "Brasil do Trecho",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNU3JJTlRObEZnMjRRV1d2cUdwN0RzWUJPYmpFSHd4eGhVcDFMQmRtMUh5VDJiRnF0bUNuSWRfSUFfSXZ2WEVoU2NRQlZvbVZfOG80bndfdDNVV2lZNFhXeHZBR251SnpXUWlvQTRXOFZPNHdCOVJ2VVhDaFEtNzZyMDA1WjJDa1M4MXlrWUlJejc?oc=5",
-   "data": "2026-11-21T08:00:00+00:00"
-  },
-  {
    "titulo": "Caminhoneiros do RN anunciam greve por tempo indeterminado a partir de segunda-feira (23)",
    "fonte": "Portal N10",
    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPeExRQ0t6REswdUNiYnRtVjM3eUJOWkdHcEdVM2ZIalFGTjdieDFoLUU3bTM3WVVkRUtoTjJwT1ExanN0MEFZMmdZajBNVUhfWEZwd242TldPbC0xWjV5aGRMdkF6Y2tzY28xN3MwbFUyU3B6RGdnaV9MQXZzWXJFQUpRRHZHdzZfa0VFMGtXOGdfRDlhckVwT0thS3lKYzlhdVZOUjZEUnN5MGRTbWU5ZnFMQVNMaXZLd0dUczd2RlhmejdOYkVB?oc=5",
+   "data": "2026-11-21T08:00:00+00:00"
+  },
+  {
+   "titulo": "Faltam caminhoneiros, e transportadoras têm até frota parada por falta de motoristas",
+   "fonte": "Brasil do Trecho",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNU3JJTlRObEZnMjRRV1d2cUdwN0RzWUJPYmpFSHd4eGhVcDFMQmRtMUh5VDJiRnF0bUNuSWRfSUFfSXZ2WEVoU2NRQlZvbVZfOG80bndfdDNVV2lZNFhXeHZBR251SnpXUWlvQTRXOFZPNHdCOVJ2VVhDaFEtNzZyMDA1WjJDa1M4MXlrWUlJejc?oc=5",
    "data": "2026-11-21T08:00:00+00:00"
   },
   {
