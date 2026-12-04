@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-04T06:59:56Z",
+ "atualizado": "2026-12-04T07:20:20Z",
  "busca": "(greve OR paralisação OR paralisacao) (caminhoneiros OR \"transportadores autônomos\" OR CNTA OR Abrava OR CNTTL OR \"Sindicato dos caminhoneiros\") when:14d",
  "itens": [
   {
@@ -31,12 +31,6 @@
    "fonte": "Brasil do Trecho",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1qOTRMczlHdDYtS1dYMWtlSThySFBjZHVwbmQwMkVZcU1zUWFxSFUybjlLQ0NXSWFEY0I1TmZqX0hNY0dLMEVCSWhNR1RmTDJsQ191S2ZzajJnRmtmc0wxR1RqMWVSaGJGeVdXdTZqTkQ3MmNwaEE?oc=5",
    "data": "2026-12-02T09:07:41+00:00"
-  },
-  {
-   "titulo": "Dezembro começa com paralisações de motoristas de ônibus em três regiões do Brasil",
-   "fonte": "Brasil do Trecho",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSkREZUt6WUdmSHpDMjhhOGh1Z2RWdnRUY3dRZFE5OF9ydnZtRkl6OHFIZzNYR0trdEVURGtFdFF0emtPS1lNdmxJU1VKTklRRG1WdnprWXJ6dG4zdGc4SU4yLWdjWjFYdmFOU3UtVjJDdlBySm8yclJiYWpiZk5JbTlHZw?oc=5",
-   "data": "2026-12-02T09:07:39+00:00"
   },
   {
    "titulo": "ANTT autoriza obra de parada gratuita para caminhoneiros na BR-101 em Linhares",
@@ -129,10 +123,10 @@
    "data": "2026-11-26T08:00:00+00:00"
   },
   {
-   "titulo": "Greve dos caminhoneiros do RN é suspensa e pode voltar no dia 27",
-   "fonte": "Diário Causa Operária",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUldDcW8xbHlnajFqRUtfdWllSDUzcThkNm5xalcyTzFTY3BNd3ZTaXpNMnhSQ2FnOGVCb041bGYyVGxaeFpVZjZ1QktPNHY0a1RrUnBUQUJCVHNrWW16ZWJWWFEyYk9wTDJYdnJONkdfNElIMzkzV3ZZTUcxUk5YR0JsZjRITW1FdFBIcFNRYTE1eGZ0UEM3OVlEaHZTQU5s?oc=5",
-   "data": "2026-11-26T03:00:44+00:00"
+   "titulo": "Caminhoneiros suspendem greve no RN",
+   "fonte": "G1",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQV84MlF4Z29CUmJjUVN6WXNrTTUwejNxMFcyTkdXaHRDVWdaY0RRcDV0Y2JHejJFcUdMb2k5REZYblVjMjZjV25adldFUGgyZ3dITFFjWmswUUZvYm9UeWI5UTd3Q0MwRmRLWDVaNU1YWk5HS0hEeEJTNXkzanN0ZlYtUWlhM1UzMnIzSjk5OGxuMDFVRlk5R2RkdlAzTldHUzAwZXV5c3hYRVFmNk5HbjlwWkNUbkhMQl8yZnZn0gHMAUFVX3lxTE1fOHl3NEpqelAydVk1ampzNmFzUlhFNFY1M1hJdkFUbXZhU29tRmt5X2lTNUE1UHg2UkZ6UVFGakVIRGYyckJXc01ia1VVeE12MVVvcUFTS1RId0otc1lGU2hLYWVxd1E1d2tVVjQxZEt3bjlGcGEybFNEbHFzM0hKZTlMM3JfODJJSUNseURpYktDN21ld3RlYU03QlNGVXFQdkVCUXBJUEtDclhFTzhhZnZSVlo5Q0dkRUR3akxXTjJ4VDF2WUh6eF9iVA?oc=5",
+   "data": "2026-11-26T00:20:14+00:00"
   },
   {
    "titulo": "Justiça do Trabalho proíbe bloqueios na greve dos caminhoneiros no RN; categoria suspendeu paralisação",
@@ -147,12 +141,6 @@
    "data": "2026-11-25T17:21:00+00:00"
   },
   {
-   "titulo": "Caminhoneiros suspendem greve no RN",
-   "fonte": "G1",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOa01WOHh0RFNpTkdDSFhQem1fblhVWXZOU0pqYkNJWE8zRXljTlpKUThvNFN4T1ZTRFVsZVRxdkRZbFFoVGM1Z1ZLenFiUHloMjNvMWcwV0pHNmxlSFd1UkkyVnlQZEw4MUphRzNwcXhvVkRWT0x5WUs4ejhLaFNQVEp4cTNfdzY1UHpoWDFWQURGNmNsamxTQlc0b25hU0xWNDFTeW56Vlg1bUFFcVMyaWZZTUt4WXhwRUdGY1NR0gHMAUFVX3lxTFBUaWZnZGVYdnBGUFdxNnRRcGNfUFVIWEtGUFJoQXJ5ekg4WEphdmpBVXAtYnBzeU9MVUdCSjAyNHdzajRUVkMxS3R3TDhmMmNSOXhIMXZvMzAzU3NVRTZuUEY2RHQ0dWV3cDFXQ0gwaWQ1VHNYMTg0QTBud2ZiNzVQOWM2SURXbEpwa2hITTZ3X1ZhcERyS0ZKaWZEOTJlTzVqTmFYejhqUFp4cm5VV1QxaDlLdS1TcUM3dTY5YkJ4V2pQUlVJUXdZejF1Vw?oc=5",
-   "data": "2026-11-25T16:49:41+00:00"
-  },
-  {
    "titulo": "Caminhoneiros suspendem greve no RN até audiência de conciliação",
    "fonte": "Agora RN",
    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1aaEtJUDhhYkhoZDZ3SjVYSXM4VlRRRmI5RklNX3BUMXBOdDZPb0ZKT1plS2FYdkxuYXFEQzBDVHJZSzFnenJCelAyTkFrUlM3NEhiQ0ZETDZYY19mZWZMS2RxRGc4SE5PQkl5SkJtRmh3X3RjdlI4Zw?oc=5",
@@ -163,6 +151,12 @@
    "fonte": "Grande Ponto",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNc1BtNWIyZ056ZFp6bUVDcE5JSE9CbVFRRTJPdS14ODdlM0E4TC12T3FiX3ZKQWlTWkZtZkp2d0NOY09XZUFCemNzYkVtRHVaX2RFOVlWVWdWZEdHLUZWVlF6eFZPS1RfVE4tcjB3Nzg3YTBIdXpUay1NdldjY0xDVTVCUEh4UURReVpRVkJaZkdBVktNRmlBeWpNaW5DdmJHaUV4WWFZTXNPa1VmbW5zZnJUM3lNZw?oc=5",
    "data": "2026-11-25T15:18:00+00:00"
+  },
+  {
+   "titulo": "Greve dos caminhoneiros no RN continua",
+   "fonte": "G1",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUDVZVjNnUzJoSmVoQ053MmhYZnA2RURyQ2lhdWxTRy1ucjZtSzMyRzRaOEU1MXFQVlppVW44MUVGUll1LTl5cVhRd0NWaTRMd0JjdWp0dTk5aUY4bGgwVjFKam5uX2NKYUtYcy1EOWhhSEl3ajFaQjEya0xybGRvRFBsQVQ4VHp1OFZtclJ0VWNZaEdvdm9OZjY3T1FNZTU4WWtacjUyMWU1Q2ZQUkkwb0dxMzAwb24wQkw4RkFn0gHMAUFVX3lxTE5pZkk4dUFaX0pxbHNkMTd5SjFzWXMtY293SDMzWlo2YVZPVGVTMVhTcXFpVzJZWVhqcDBPbjQzbTllWDVqVHliNHR6VDU2ZjhkZzdQWTYwR3ZlblZObGpOTFdOU2l3Ujdzd2dHRGRnR29hVVVwQW5KbUp2bnoxMk9tcnhxVTc5Sk83ZjF3U1FfN0dvYUdRdWNrVWVxR0tWX3RNVV9OTU9ZdlFuSnppYWhEMTJRaG42ZXh0SEVMaEFOc3Fjc3VPMDRzRk1TYg?oc=5",
+   "data": "2026-11-25T14:42:57+00:00"
   },
   {
    "titulo": "Caminhoneiros suspendem greve no RN e aguardam audiência no TRT",
@@ -187,12 +181,6 @@
    "fonte": "Brasil do Trecho",
    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE51TXRtV090amVCbnk0YjR4dWVnUDkzU0o4ZThHR0RzNDFHM3VrcERhYlhwdmtJYmNjbDlmZVJDRTlkSmotdUM2bEZrdHk0Y3k3RzM2Q2NQY2xhN2xwSjh3MklzWUdULUd4X0t5eUdmNA?oc=5",
    "data": "2026-11-25T09:27:19+00:00"
-  },
-  {
-   "titulo": "Greve dos caminhoneiros no RN continua",
-   "fonte": "G1",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUDVZVjNnUzJoSmVoQ053MmhYZnA2RURyQ2lhdWxTRy1ucjZtSzMyRzRaOEU1MXFQVlppVW44MUVGUll1LTl5cVhRd0NWaTRMd0JjdWp0dTk5aUY4bGgwVjFKam5uX2NKYUtYcy1EOWhhSEl3ajFaQjEya0xybGRvRFBsQVQ4VHp1OFZtclJ0VWNZaEdvdm9OZjY3T1FNZTU4WWtacjUyMWU1Q2ZQUkkwb0dxMzAwb24wQkw4RkFn0gHMAUFVX3lxTE5pZkk4dUFaX0pxbHNkMTd5SjFzWXMtY293SDMzWlo2YVZPVGVTMVhTcXFpVzJZWVhqcDBPbjQzbTllWDVqVHliNHR6VDU2ZjhkZzdQWTYwR3ZlblZObGpOTFdOU2l3Ujdzd2dHRGRnR29hVVVwQW5KbUp2bnoxMk9tcnhxVTc5Sk83ZjF3U1FfN0dvYUdRdWNrVWVxR0tWX3RNVV9OTU9ZdlFuSnppYWhEMTJRaG42ZXh0SEVMaEFOc3Fjc3VPMDRzRk1TYg?oc=5",
-   "data": "2026-11-25T08:00:00+00:00"
   },
   {
    "titulo": "Greve dos caminhoneiros segue sem acordo e chega ao 3º dia no Rio Grande do Norte; veja o que pede a categoria e os serviços afetados",
