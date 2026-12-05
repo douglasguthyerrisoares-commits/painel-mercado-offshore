@@ -1,7 +1,25 @@
 {
- "atualizado": "2026-12-05T14:50:19Z",
+ "atualizado": "2026-12-05T15:20:23Z",
  "busca": "(greve OR paralisação OR paralisacao) (caminhoneiros OR \"transportadores autônomos\" OR CNTA OR Abrava OR CNTTL OR \"Sindicato dos caminhoneiros\") when:14d",
  "itens": [
+  {
+   "titulo": "Com cinco meses de atraso, obra na Ponte Ernesto Dornelles, na BR-470/RS, é finalizada",
+   "fonte": "Estradas",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTGNyNldnWW9EMWxfZ2VrcmpuQ3RvZnRobGVLUjZMTjdUTDR4cFpZUmNORUdMYk50NTNZWFdYWWNDVlc5VHN2Wi1iNW9nWEZTUVVzQkw5b2NKcDN2dHBSZWRqdzRNZlNIbGozVUFwTHlOSTNXS2ZnbEVkcElyVXBmZUNReWVaVl81YU5QX1NSWk9aME42ekh5YUJRdmRTNUZrTklSazhOVXdfcTdS?oc=5",
+   "data": "2026-12-05T14:58:07+00:00"
+  },
+  {
+   "titulo": "Fim da escala 6×1: veja o que muda para caminhoneiros e motoristas de ônibus",
+   "fonte": "Estradas",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWDI3ZmZfOTB2TUdFRV9ESk5JMnZMeFNjYUdRUXVhLTdBdjFNaXVHYjdkOGtiLWhnSVBodGFVNWVIQUpjY3N6RkZjZHFqclp4N2x4SUVjeFFmZkMxTmx4NWpycFZaOHJIa1FHc044RE5VMmViZE1MZzNlVUFYeVhydmkxTjFnUHoyaUthRXdqR1lWbUFrX2htanJ1Z0RmTzEwYmc?oc=5",
+   "data": "2026-12-05T14:46:08+00:00"
+  },
+  {
+   "titulo": "Trechos da duplicação do Contorno Norte de Caxias do Sul na ERS-122 são liberados ao tráfego",
+   "fonte": "Estradas",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMlB0SFRjWkFRSkVGc1JSaWhmMGw2VElQRVBRV3Z2SWQ2MFFsbmd0UFVhRmJoZWRvQnBtcDhkUExtZDZEeVp4VFFRSzk0QXZmRFJnWHRBdEt2WEQ2NHFSOUNMcTI2YmJ5d25OMnNpZEdtR245aVF3ZXB3ZU9pdEJTbzIzZzh6VFU5dGZiZWJSTVNIODhGTWd1OGdCWERIUTNfNGFEdFdKbmt2ZDhFeXlzYXhsV2JWemFC?oc=5",
+   "data": "2026-12-05T14:28:47+00:00"
+  },
   {
    "titulo": "Caminhoneiros poderão administrar a própria proteção veicular sem intermediários, prevê projeto de lei",
    "fonte": "Brasil do Trecho",
@@ -25,12 +43,6 @@
    "fonte": "Confederação Nacional Dos Trabalhadores Em Transportes e Logística",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcV9OQzh1VVM1TThJN2lHWDBfQVg4dTNUQkdWeEp4dU80M05WY2hIZUsyMFJGcTV6R1JHMGRldXFXUDBJUWk2cGt3ZXBTcmlVZHJRRVQzZTBlblBkaE1mNkpPd1RkeVg4VjFVeEI3LUhtX2ZzRnlLNTNHVjM5OHVybUdzRGhVX1BhcDBuOUlMUWtXbnAxODFnQ2E5emxWaHhBdnhsMkJB?oc=5",
    "data": "2026-12-03T22:08:45+00:00"
-  },
-  {
-   "titulo": "Com suspeita de desvio de R$ 11 milhões, metalúrgica propõe quitar salários atrasados só em maio em SC",
-   "fonte": "ND Mais",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOeW5JUXVZRkhMdmNQS2pEUE1OS3o1WmdBLXZPWGhZQzdNU1hJNEpYbk5yRlhXeVZ3WE9jNUdMUXo3REpyaXZzbTdsY2ItY0R5TkI5elJ0QUxOZHV3VkJySEZCV1lfamlUUHJqb0dqTEtpbVpFVHhTclhrTEJBamxJQ2JHM0VxLWxoZ0tqVVI3TDF3SGc2RWRZVHFUV19DWUtrQ1gxYWltNzI2YU9jcmFma3g3RndUQVpxQjZGaks1RTZwc0liUUtQZy0wbmgxeUhuZHdaNnoxSHp4QTBT?oc=5",
-   "data": "2026-12-03T19:54:04+00:00"
   },
   {
    "titulo": "Caminhoneiro faz desabafo após perder colega de profissão em acidente na BR-020",
@@ -91,12 +103,6 @@
    "fonte": "ES Fala",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNa2MxT1puYl9hMkpUaF9EME9xT0V5cW9FV0dSTGxSRVV0UzhXcjdoa2NEWlpNdDRfcVk4bGhDcTR2ZFF0d2tHYVhfdEtncVotXy1KZGNaZXZtS2dwdDBES1hnMHVxM2tvZy0xbWN2ODlfMDg1aWR1aUk4ZTlWa3RoMVRKZ1E5dm1xUW9VRmloZ1lYZjFkYk4zS2ZRc3U4SVVHSUV1SVczRGk3cDg?oc=5",
    "data": "2026-11-29T20:59:21+00:00"
-  },
-  {
-   "titulo": "Pedágio eletrônico entra em operação em Colinas(SP), na Rod. Brigadeiro Faria Lima",
-   "fonte": "Estradas",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORUpMektFa2ZaSHFwRURLNVJPRXN1bENJSEttdkZKS2kxbmNGQmhfNmxjMVQ0WElOblpja1ZVcEswVURMWk9XVWZkTEttcWJCM0VYWWpwOWdfSE5ia1FCc1pkRDhORWw0aldlMS1nYWRUU3g0bTlxM0c1N1NXMTV3MkREZlg3UGFHd1dWbVJTMXlQbkVFTEo4dlE5eTM0dDMtMHYxTEtn?oc=5",
-   "data": "2026-11-29T03:05:28+00:00"
   },
   {
    "titulo": "5x2 JÁ: Rodoviários de Sorocaba e Votorantim aprovam greve pelo cumprimento da lei",
@@ -277,12 +283,6 @@
    "fonte": "Estradas",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNm5xcUFuWXBrVV9jdXViZkpDVDB0SThVc184eXhCSjYwdG82TUlieENJLVl5cDZCVXNTVVQ5NkdaazJFcXdTX0g0bmpBYUJ3UmtqenNIRURKb1FqRGpORG9pVW5OVXFmWGM0Q2pQTENZUEIyRnZlT1diNl9hYnNlb253cGxubnNMNWRtVVRlb0dOZFNrVFlVVVFxOTJha1A5RzlXdEdaSk04X2t2RDFMTg?oc=5",
    "data": "2026-11-24T08:00:00+00:00"
-  },
-  {
-   "titulo": "Raposo-Castello recebe serviços de conservação e instalação de pórticos até domingo (29)",
-   "fonte": "Estradas",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaTlTbk9ka1JSNTZvMi1mdVJzVmljZkJEaGZXNGIyZzJKWmU1WV94VGEwWkptN2VkWXFuT2ozMHl1bWhNTHNCTl8yaEJONXZtaGdKaXdaT3AtaFhtOXVSOThVX0RyWGl6X1d3VW1TVzdQbWRFVUl1THQ2eWVxQjBnMFlVUXpzZURrRnZ2ZC1yM3VuOGJKR2xlZ1lyd2VwYVFpdTFKYl9LYzhuM3c0OElVZg?oc=5",
-   "data": "2026-11-24T01:16:53+00:00"
   },
   {
    "titulo": "BR-101 terá dois novos Pontos de Parada e Descanso para caminhoneiros no Espírito Santo",
