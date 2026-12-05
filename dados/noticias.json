@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-05T11:20:19Z",
+ "atualizado": "2026-12-05T11:46:12Z",
  "busca": "(greve OR paralisação OR paralisacao) (caminhoneiros OR \"transportadores autônomos\" OR CNTA OR Abrava OR CNTTL OR \"Sindicato dos caminhoneiros\") when:14d",
  "itens": [
   {
@@ -87,6 +87,12 @@
    "data": "2026-11-29T20:59:21+00:00"
   },
   {
+   "titulo": "Pedágio eletrônico entra em operação em Colinas(SP), na Rod. Brigadeiro Faria Lima",
+   "fonte": "Estradas",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORUpMektFa2ZaSHFwRURLNVJPRXN1bENJSEttdkZKS2kxbmNGQmhfNmxjMVQ0WElOblpja1ZVcEswVURMWk9XVWZkTEttcWJCM0VYWWpwOWdfSE5ia1FCc1pkRDhORWw0aldlMS1nYWRUU3g0bTlxM0c1N1NXMTV3MkREZlg3UGFHd1dWbVJTMXlQbkVFTEo4dlE5eTM0dDMtMHYxTEtn?oc=5",
+   "data": "2026-11-29T03:05:28+00:00"
+  },
+  {
    "titulo": "5x2 JÁ: Rodoviários de Sorocaba e Votorantim aprovam greve pelo cumprimento da lei",
    "fonte": "Confederação Nacional Dos Trabalhadores Em Transportes e Logística",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZjdYQWxyUGJEd1N5NkJhb3FSNk56OFlPSC0zdVU1UUxSWnhRMlU4WWdFa20za19TWmhXLWd2bndIY1VSaF91aW90Ul9xd1lNWWxlU00wcHhYZ3VYeHNjSWVYX09OWEFPMTNJZzJwYjlEUFpudk9QUGd4SjAyV1BUWnZPNDhtM3RtMWtkQ05OckU0d1BwVVJOVDY5LU9ST3NHOUVMSkN0eUg0LVNXN2FHLW1XcFlXSFk?oc=5",
@@ -145,12 +151,6 @@
    "fonte": "www.correiodamanha.com.br",
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQT1BzSUtFa1U3allYbEU2MlI4QmZzelcxZVV0d01KQ3VfZ1pQdlp1U0pJdG5vczBTd1paNUNENzFhamtxNFhYNHh4cno4WVQzcFBNRkY1b0x0U0tLeDZKVHlySHFHODZMQ2tNWFlMSmNLRnR3TFRuV1ZvVDhiTXVvRDUxbG5BLUZQTXBHMHJDLXV0elNGbVlQRnYwQmVXV0h1bG81dGd0a1JXeTYyazdiTHRYendLSnFDOGp6cUV3?oc=5",
    "data": "2026-11-26T19:31:00+00:00"
-  },
-  {
-   "titulo": "BR-040 terá ponto de descanso para caminhoneiros em Minas; veja onde",
-   "fonte": "Rádio Itatiaia",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPa0ZwMlNKdkpYeGV1SEVpYWJ3UGdpcU5hbGVSUEJfbGI3UmhwVHlRZW1WWjhxZDdSVTBySVRWbkdobUNZY3hIRmJNakVHZ0YxdWdSY3JVazRqYk4yWVhmLWx6S3ZkaG5jbkx3TFFyd21jVkxabDdONVhXT1FHUFcybUVxNXB1RW4zd29SQ2V0SS1qdndLTU5BZzQzWFoxT3FRc3lLelBYeTA4bDk0LUpKd0Nma0U?oc=5",
-   "data": "2026-11-26T16:43:56+00:00"
   },
   {
    "titulo": "Operação reforça patrulhamento em pontos de parada de caminhoneiros na região de Jaguariúna",
@@ -318,12 +318,6 @@
    "titulo": "Transporte Caminhoneiros iniciam paralisação por tempo indeterminado no Rio Grande do Norte",
    "fonte": "NOVO Notícias",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNOUhKOHRBLWpMYWt0bnBSWlgxTGczZFNTUVRtdFdUelc0SzlLc3o2LU1kYVMwWDBjczJTSE5xMHkxM0JNZHU0N3cweU82Ny1jV1hxOHlRWG5mTXRzMkpDbDZqSjNWMU9SMUloZDMwUWxxSWg3M1lNSnZNRFRRZlJQWlliQ1lBbnJFS3M0UXdyN3p1ZDlXN0dGWjNtQnc4dmdsYng4SDdDOFdJYWkzWWc?oc=5",
-   "data": "2026-11-23T08:00:00+00:00"
-  },
-  {
-   "titulo": "Caminhoneiros: travamento do CIOT e multas contra frete abaixo do Piso Mínimo entram em vigor no país",
-   "fonte": "Confederação Nacional Dos Trabalhadores Em Transportes e Logística",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQ181SHlmZF9XMEo1SWFTM2xpSElnVUFrc0FaWlROT0NBWk5SWlJxX0tUU1lfRW8zSkt3dFZQSldKcVlkU1U4bnV1VWdaTlNpMG0tQlRLaVdyZ0ViVlNyQUs1QnY5RFE3U001ZUxKV01BU0ZnTUw3X2NpMGNIOUd4OEtoU3MxZTJnWHhHa0U4cFFESXk5WTNlbDlFQUN0bGNEeldwWmtONE5NbXVBMUNVWHNaVHJxNHo1am15aC1heXIyVjZBWExSbW9Kc0F1TFg3?oc=5",
    "data": "2026-11-23T08:00:00+00:00"
   },
   {
