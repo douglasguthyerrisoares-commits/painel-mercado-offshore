@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-05T23:20:21Z",
+ "atualizado": "2026-12-05T23:50:20Z",
  "busca": "(greve OR paralisação OR paralisacao) (caminhoneiros OR \"transportadores autônomos\" OR CNTA OR Abrava OR CNTTL OR \"Sindicato dos caminhoneiros\") when:14d",
  "itens": [
   {
@@ -7,12 +7,6 @@
    "fonte": "Estradas",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWDI3ZmZfOTB2TUdFRV9ESk5JMnZMeFNjYUdRUXVhLTdBdjFNaXVHYjdkOGtiLWhnSVBodGFVNWVIQUpjY3N6RkZjZHFqclp4N2x4SUVjeFFmZkMxTmx4NWpycFZaOHJIa1FHc044RE5VMmViZE1MZzNlVUFYeVhydmkxTjFnUHoyaUthRXdqR1lWbUFrX2htanJ1Z0RmTzEwYmc?oc=5",
    "data": "2026-12-05T14:46:08+00:00"
-  },
-  {
-   "titulo": "Trechos da duplicação do Contorno Norte de Caxias do Sul na ERS-122 são liberados ao tráfego",
-   "fonte": "Estradas",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMlB0SFRjWkFRSkVGc1JSaWhmMGw2VElQRVBRV3Z2SWQ2MFFsbmd0UFVhRmJoZWRvQnBtcDhkUExtZDZEeVp4VFFRSzk0QXZmRFJnWHRBdEt2WEQ2NHFSOUNMcTI2YmJ5d25OMnNpZEdtR245aVF3ZXB3ZU9pdEJTbzIzZzh6VFU5dGZiZWJSTVNIODhGTWd1OGdCWERIUTNfNGFEdFdKbmt2ZDhFeXlzYXhsV2JWemFC?oc=5",
-   "data": "2026-12-05T14:28:47+00:00"
   },
   {
    "titulo": "Caminhoneiros poderão administrar a própria proteção veicular sem intermediários, prevê projeto de lei",
@@ -37,12 +31,6 @@
    "fonte": "Confederação Nacional Dos Trabalhadores Em Transportes e Logística",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcV9OQzh1VVM1TThJN2lHWDBfQVg4dTNUQkdWeEp4dU80M05WY2hIZUsyMFJGcTV6R1JHMGRldXFXUDBJUWk2cGt3ZXBTcmlVZHJRRVQzZTBlblBkaE1mNkpPd1RkeVg4VjFVeEI3LUhtX2ZzRnlLNTNHVjM5OHVybUdzRGhVX1BhcDBuOUlMUWtXbnAxODFnQ2E5emxWaHhBdnhsMkJB?oc=5",
    "data": "2026-12-03T22:08:45+00:00"
-  },
-  {
-   "titulo": "Com suspeita de desvio de R$ 11 milhões, metalúrgica propõe quitar salários atrasados só em maio em SC",
-   "fonte": "ND Mais",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOeW5JUXVZRkhMdmNQS2pEUE1OS3o1WmdBLXZPWGhZQzdNU1hJNEpYbk5yRlhXeVZ3WE9jNUdMUXo3REpyaXZzbTdsY2ItY0R5TkI5elJ0QUxOZHV3VkJySEZCV1lfamlUUHJqb0dqTEtpbVpFVHhTclhrTEJBamxJQ2JHM0VxLWxoZ0tqVVI3TDF3SGc2RWRZVHFUV19DWUtrQ1gxYWltNzI2YU9jcmFma3g3RndUQVpxQjZGaks1RTZwc0liUUtQZy0wbmgxeUhuZHdaNnoxSHp4QTBT?oc=5",
-   "data": "2026-12-03T19:54:04+00:00"
   },
   {
    "titulo": "Bloqueio do Contorno Norte da Tamoios permanece, mas será liberado nesta quinta (3), à noite",
@@ -261,12 +249,6 @@
    "data": "2026-11-25T08:00:00+00:00"
   },
   {
-   "titulo": "Segundo dia da greve dos caminhoneiros no RN",
-   "fonte": "G1",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOS1ltUS1LME5ZTGJ5Q3dnTEgyYzhzbWZPRko4ckpWeTFrdGw3Ny1VWVRwaUE4UEhtWWRwU21XMnlBaTJ1N0xNQ1lQdGkwRTRJN25pQ0k0Yks1d3VKYmlBTThFbW1hMU1sSzdvYWltNXZNOTFRZG5UcnQ3amtqamFqTVZfMTVvNV9XMEpLTjdSekltelZRZl82T1dCcGItUldTM1RCT2xTRWJPNTA0MWhLTzF6dHJ6cHhoUUg4cVVEcERDS25aOHlfWUN30gHYAUFVX3lxTE9uZWNId1Iyc3FjRnRRZVFnRGlJWXRVcWpESjJENGpYTV9wcVFNTGNGeWdYWl9FRVhvcGdXd2tPZ2g3M2x1c1dJcUVlV1lWdGplSUc2LVJiQV9CTmJ4Tk9hMnF6WkQxNEp1R1BVWDQyNks3QTVwLTgtUUstdTdLalI1bzFScXFnVlZyZVBsRDYzSkY5Ym1pMzFBVWVOMXhqV0k0eVNvRWRaRzF6RmdGcURGWnhXYVhkTDdUTV9mem5Gb2x5QkgzWkkyU242bnl2VVZGcV9zUHVGcg?oc=5",
-   "data": "2026-11-25T00:40:34+00:00"
-  },
-  {
    "titulo": "Paralisação de caminhoneiros continua no RN e afeta transporte de combustíveis",
    "fonte": "Grande Ponto",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNX1A5OHZWQ2o5X0ZXMGdLTDlQZEhyNmtiS0o0aW41WDF3TFl0eW1sTlNlWHU5YWNGVGtqbjlWY3FoN19SZ1kxX0NYVmJEbFNlTTVlZjBhRjF3bjVYVmlWOEJFcHM1eGRQUEJiMEJkVFI0eTdsNFpvZWdrOWFOckNFOUhyZ1NRRWlLaENIY1RUbldoamprSDNPbE5hT2R3NXhaenlyNy1MR0dZMkFCdDVxRGxfSQ?oc=5",
@@ -276,6 +258,12 @@
    "titulo": "Sem previsão de acordo, greve dos caminhoneiros segue no RN com protestos em empresas",
    "fonte": "G1",
    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOaEZfdGdRY3JnY1g2TDRUaDZPbGdnbkVVM1RaekxwYVJwNXdHZmU1bkFWUnNUTEo2c1Z1M3lxVTVMQ0tncDlwM2xxOFVUYk54M1IzNDRfaGgxYkN0UEpwa0ljWVdWWGFVYk1GdTFLSEFnNHpqZnpaMXVpRGNqM19IVFI3cURxMS1OR01NNFFCVk1kMW83WXBZbW1YZmxwelA5U1Jsc3hpOTVMWUxpNTRCWTROeURrZWNSaHFyZzFlTDU1eGROUmZRTVE2dndOOV9RN0RhZlNBeEk1R183N1RZcjZtdWQ2ZmFT0gH3AUFVX3lxTE0yUWNWbG5PNHZGYURDWFcyeWttMzJjUmZDRElUamphU0p5NDlHaWF3LVp2c0pwVXdZcTZ5NC1XbzFxTFFzWFFYZERQVFlwOW1TektCWXR4T2VONDNRalVZd1F4dW56YXFkNkZXR1NRNWFkcHk0Z1k2ZUpGRUtoY3FGSmtVZ1FGWkFPRHJjWUx0cE52UGc4TVNSTFo0YlV4MkFCS2FlS0dkd0hJUU41OFJjNVFGUnV1QTg1Q3BLdU9QcEwtOFVNdHNETXhzbnBSaWdTX1NqN0s1ZlI2dnF4UTlyVkFWSTUydXZ3RzV4S1lOeV9sQVZGV2M?oc=5",
+   "data": "2026-11-24T08:00:00+00:00"
+  },
+  {
+   "titulo": "Segundo dia da greve dos caminhoneiros no RN",
+   "fonte": "G1",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOS1ltUS1LME5ZTGJ5Q3dnTEgyYzhzbWZPRko4ckpWeTFrdGw3Ny1VWVRwaUE4UEhtWWRwU21XMnlBaTJ1N0xNQ1lQdGkwRTRJN25pQ0k0Yks1d3VKYmlBTThFbW1hMU1sSzdvYWltNXZNOTFRZG5UcnQ3amtqamFqTVZfMTVvNV9XMEpLTjdSekltelZRZl82T1dCcGItUldTM1RCT2xTRWJPNTA0MWhLTzF6dHJ6cHhoUUg4cVVEcERDS25aOHlfWUN30gHYAUFVX3lxTE9uZWNId1Iyc3FjRnRRZVFnRGlJWXRVcWpESjJENGpYTV9wcVFNTGNGeWdYWl9FRVhvcGdXd2tPZ2g3M2x1c1dJcUVlV1lWdGplSUc2LVJiQV9CTmJ4Tk9hMnF6WkQxNEp1R1BVWDQyNks3QTVwLTgtUUstdTdLalI1bzFScXFnVlZyZVBsRDYzSkY5Ym1pMzFBVWVOMXhqV0k0eVNvRWRaRzF6RmdGcURGWnhXYVhkTDdUTV9mem5Gb2x5QkgzWkkyU242bnl2VVZGcV9zUHVGcg?oc=5",
    "data": "2026-11-24T08:00:00+00:00"
   },
   {
@@ -346,9 +334,9 @@
   },
   {
    "titulo": "Caminhoneiros anunciam greve no RN a partir desta segunda-feira (23); paralisação pode afetar transporte de cargas",
-   "fonte": "CN Policia",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOMlV1TE4yZThMSFZNb0lzR3JSVnZKLTVXMnFKcnBsMm5WUG1QcVhNbjFtTVcwY0tmdkFqWF9mZ0pwU2JBX1BRTkZNMVNxZjd2bDhMeW82Ri12QWllaWEyUVE1Qld3Qzk2TDhNTF9TeUIwOXBadzMtVk4xcDVMVWFhNkIyZFMyRWwxbl9ROHZzX0RyVDBrXzZYR3lJUnZxMVZyeTkxZUZveGRuR2RmTjBTdFFfZTdnblJRMVNJc2h6RmotaEY5S3ZlQzJvTThiM3FJN2tpWg?oc=5",
-   "data": "2026-11-23T01:52:39+00:00"
+   "fonte": "Ponta Negra News",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQZlZHV2IzMVJGYWVFX1JwN1I5OTlqaG4xX210RmlxQlNlM3pMRjJkVG8tTjdIZ0hHcFU3Qlg4QWY3WkQzbS1LNHRDVmlWUFpmS1Ntck9sVFhVeGVfeTdlMm5xa2tUeGpZQWdwZjE4c3MxZG5heldWb3luazNSckJpZGc1QVdLa0pNVmEwS1VrQnEyREZRM0RpOGlxbzUtUXR4czRkVktxQXNKVVJLMmxVTndtTTFWMlVoVlZybVFfZ2hVbmxyeW5mcDdOYnVsQUYwMHpJWmNkM244dFA2T3VhMzlqV0pxM3ND0gHuAUFVX3lxTE9qQWpfU3Y0NE9nUWFtYkNvTUFhZ0g0RldaWUlDWVVqc1d4RUhpdHZ4b0FhRjdtSWVJMEM3SXo4aW5UVU90QVd2ZHBkZGxraEZOQ21YV0hBZ2hiOXp6N29UcENBRDRDa1NWOHQ3VS1pc0RIcGkxSFlXY1VNS1VDeG9pSldKdWJYNDBKQVRvYm9fbUMyUTZKYWVOMFN3V2Q2VjBEZ2pTQVBJU0hqTEhtcWRfckpBZUs5aXBrSmVISUxtS25tLUZNZUtyV3hjdG1KVTBqZzJ6bTl1dEo4a1NfNzl4WVh4ckJ1ODdVeGxBZ2c?oc=5",
+   "data": "2026-11-22T21:21:17+00:00"
   },
   {
    "titulo": "Motorista fica ferido após carro cair de ponte na BR-060/GO, em Anápolis",
@@ -360,6 +348,12 @@
    "titulo": "Caminhoneiros do RN anunciam greve por tempo indeterminado a partir de segunda-feira (23)",
    "fonte": "Portal 96FM",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOanc4SXZDRjNYeE51TkdXbUxMUGVBZjVYNFVYdTM3RlQzalVoNTRxZmg0Q3RzMkVfalNHUXpZWlVrTXVyVWhIUXFxU1hKdXliLWVjVlN6ZW8xY1RaQ2Z2ZVNJa1lobTRtOUhSUzl6V21DZjdqSXdpNzBwM2wwbWRyQk5QVm5oVUdPbjZyZk5jcEg1ejg5azMzWlFTcHJZeUlZeU1yYVdjTS1TX2YyeDFnLTVLS3VLMzg?oc=5",
+   "data": "2026-11-22T08:00:00+00:00"
+  },
+  {
+   "titulo": "Caminhoneiros anunciam greve no RN a partir desta segunda-feira (23); paralisação pode afetar transporte de cargas",
+   "fonte": "CN Policia",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOMlV1TE4yZThMSFZNb0lzR3JSVnZKLTVXMnFKcnBsMm5WUG1QcVhNbjFtTVcwY0tmdkFqWF9mZ0pwU2JBX1BRTkZNMVNxZjd2bDhMeW82Ri12QWllaWEyUVE1Qld3Qzk2TDhNTF9TeUIwOXBadzMtVk4xcDVMVWFhNkIyZFMyRWwxbl9ROHZzX0RyVDBrXzZYR3lJUnZxMVZyeTkxZUZveGRuR2RmTjBTdFFfZTdnblJRMVNJc2h6RmotaEY5S3ZlQzJvTThiM3FJN2tpWg?oc=5",
    "data": "2026-11-22T08:00:00+00:00"
   }
  ]
