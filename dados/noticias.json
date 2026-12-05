@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-05T19:20:20Z",
+ "atualizado": "2026-12-05T19:50:19Z",
  "busca": "(greve OR paralisação OR paralisacao) (caminhoneiros OR \"transportadores autônomos\" OR CNTA OR Abrava OR CNTTL OR \"Sindicato dos caminhoneiros\") when:14d",
  "itens": [
   {
@@ -43,6 +43,12 @@
    "fonte": "Confederação Nacional Dos Trabalhadores Em Transportes e Logística",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcV9OQzh1VVM1TThJN2lHWDBfQVg4dTNUQkdWeEp4dU80M05WY2hIZUsyMFJGcTV6R1JHMGRldXFXUDBJUWk2cGt3ZXBTcmlVZHJRRVQzZTBlblBkaE1mNkpPd1RkeVg4VjFVeEI3LUhtX2ZzRnlLNTNHVjM5OHVybUdzRGhVX1BhcDBuOUlMUWtXbnAxODFnQ2E5emxWaHhBdnhsMkJB?oc=5",
    "data": "2026-12-03T22:08:45+00:00"
+  },
+  {
+   "titulo": "Bloqueio do Contorno Norte da Tamoios permanece, mas será liberado nesta quinta (3), à noite",
+   "fonte": "Estradas",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMWxLUnVnVTVJNW0tYWdNdjhCcnk5bGZPT1ZndWgwSXB3b1o3QXMyb2pDZ0lJZzZZRW1iVm8tZWFyQTZYWWFPNG9mc1NvZ0NPOU1JbW9UVS1tVUo2dktYVlJ2R01BTk1vWkg0TF83ckItek83MDJ0LVh6UVJIaGZKSUN2LXVkYU9NWGVKTU5TMXg4bEZwMUNBQkpXTkFHSFNZSVlRM2hIYnRfOTlibDRFQklEaw?oc=5",
+   "data": "2026-12-03T16:14:28+00:00"
   },
   {
    "titulo": "Greve dos rodoviários de Brasília chega ao fim e ônibus voltam a circular nesta quinta-feira",
@@ -135,12 +141,6 @@
    "data": "2026-11-27T14:05:57+00:00"
   },
   {
-   "titulo": "Caminhoneiros e patrões não chagam a acordo; greve segue suspensa por decisão judicial",
-   "fonte": "G1",
-   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQZDlaQ0xhYUhHX3p6NXVxM2JzdVg1WHBETUt4dXY0R0V6SERHcTh2TUtXY29YX2g0OVRPLUsyTHlaUm04RVpxUExiZFhGRVNDUDhkNFplM18tQ20wUkFyb2tybWVjQmtTLVRfREFmX1ZJcWpiSFRCS1c1ZzZneGRnMHMzZWJYMG1HSThWMnh3QmsxUmZLRUEwZnRyOXVTWVpUY0tPTUFlYm93QzhUM3Y4RUhpQ1JXbzRDMUhkUjFjcWNUZ1JMNlFGVWtFU2ZYb05fLVZJTXp0cjA0dXB5YVpKSGhsRDVncHJlajZldnkwSkJPbGhMeUdiYkItVUlqNGZj0gGPAkFVX3lxTE82N0hKZHdrRjFwZk13c3lxT3RzbGlpU0QxY3M0bjY1d2xTcXpCWFd0M19NLTlobWh3QjltdHhGZXVoNWZlZHk3dzFBWFQzcmExSzdmYU1kR0ZvN1ptMnBtUS1CbUg5RE8xeVlsak9VVTdaMm9QMGpRRVNSUUYtM2kyZW9makcteFFyOHZDSjFwcGdqMlExS2VBcXY0UUdqLXR5SFRld3E1dlJYdEs2bXgyYWtfUXFEd3BxRHRXS052RW14dXphWnJOWEJMVEx3cUVKOGc2aFZkekg2amZwNXExSUtZdmNwNURUUGdTbndGd0U4dFhkZG9PNzRQa1NKTnE0VTJ4OC1RcGhKQ29ZMVk?oc=5",
-   "data": "2026-11-27T01:23:07+00:00"
-  },
-  {
    "titulo": "Greve dos caminhoneiros no RN continua após audiência sem acordo no TRT",
    "fonte": "Blog do Jasão",
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdkNVYVJmdUZlZ1IxXy0yeTNsSFlabGEtaTFpeVZPTVd3YzRSbnJvRlVkYW1keTBFdjJmNXYxdGQxanZKTHBFOXJ3ajhBdmVvVUNjVUktQ0JIUHEydjl5Q2N3OEFwdjRyTUJuZWwydml3QnB4dTk5dUF4ZEduMFp4RFRtd1RZdUtOcmc?oc=5",
@@ -174,6 +174,12 @@
    "titulo": "Governo prorroga subsídio de R$ 2,12 ao diesel por mais 30 dias",
    "fonte": "Agência Brasil",
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORlg1NEsyOUhJOVdIUWhkUWh5RFhjdGVfcndyTl9Wa1hhNkYwbm9GdHliSUhLc3Nac0Q4T1JUalRSbmZXcDZYcTlUY3hEM1JCYzl5VWhaeEl3cjg5eTJmZktLcUF6U1hBUXVCWEFxMEhyNVFndkVDUXNfaTY2dlVwMzhKUmh2ZG9xSGJGRWJoMnlpUE1sU081NEF5WUxad0k0a3JxdHpUSzhZOWY1eWphR3BWQnM5TXpyVHhv?oc=5",
+   "data": "2026-11-26T08:00:00+00:00"
+  },
+  {
+   "titulo": "Caminhoneiros e patrões não chagam a acordo; greve segue suspensa por decisão judicial",
+   "fonte": "G1",
+   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQZDlaQ0xhYUhHX3p6NXVxM2JzdVg1WHBETUt4dXY0R0V6SERHcTh2TUtXY29YX2g0OVRPLUsyTHlaUm04RVpxUExiZFhGRVNDUDhkNFplM18tQ20wUkFyb2tybWVjQmtTLVRfREFmX1ZJcWpiSFRCS1c1ZzZneGRnMHMzZWJYMG1HSThWMnh3QmsxUmZLRUEwZnRyOXVTWVpUY0tPTUFlYm93QzhUM3Y4RUhpQ1JXbzRDMUhkUjFjcWNUZ1JMNlFGVWtFU2ZYb05fLVZJTXp0cjA0dXB5YVpKSGhsRDVncHJlajZldnkwSkJPbGhMeUdiYkItVUlqNGZj0gGPAkFVX3lxTE82N0hKZHdrRjFwZk13c3lxT3RzbGlpU0QxY3M0bjY1d2xTcXpCWFd0M19NLTlobWh3QjltdHhGZXVoNWZlZHk3dzFBWFQzcmExSzdmYU1kR0ZvN1ptMnBtUS1CbUg5RE8xeVlsak9VVTdaMm9QMGpRRVNSUUYtM2kyZW9makcteFFyOHZDSjFwcGdqMlExS2VBcXY0UUdqLXR5SFRld3E1dlJYdEs2bXgyYWtfUXFEd3BxRHRXS052RW14dXphWnJOWEJMVEx3cUVKOGc2aFZkekg2amZwNXExSUtZdmNwNURUUGdTbndGd0U4dFhkZG9PNzRQa1NKTnE0VTJ4OC1RcGhKQ29ZMVk?oc=5",
    "data": "2026-11-26T08:00:00+00:00"
   },
   {
