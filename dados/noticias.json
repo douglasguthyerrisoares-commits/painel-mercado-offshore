@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-05T05:20:20Z",
+ "atualizado": "2026-12-05T05:50:24Z",
  "busca": "(greve OR paralisação OR paralisacao) (caminhoneiros OR \"transportadores autônomos\" OR CNTA OR Abrava OR CNTTL OR \"Sindicato dos caminhoneiros\") when:14d",
  "itens": [
   {
@@ -57,6 +57,12 @@
    "data": "2026-11-30T21:39:41+00:00"
   },
   {
+   "titulo": "Motoristas ameaçam greve geral e passageiros podem ficar sem ônibus nesta semana",
+   "fonte": "Portal Tempo Novo",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPN1g1Z1I1c0xJcTQ1Y0F6SkhaQVZOQ2xjanJpSDdOclgyOG40MGJXV1lubUFxWHczYm5yTC1jRnRDd2VtQTdDcWRrNmtlSHo4V0tPYXpVdjFtX19KZC01dk81OWJJNlRvSExBRWdUZlVoeTBsRlh3YjlUNFF2X0JYa2xmdVRzNGlMVFRVanJEcWRhYl9ybWNhQTJITndKQQ?oc=5",
+   "data": "2026-11-30T19:05:00+00:00"
+  },
+  {
    "titulo": "Passageiros relatam falta de ônibus na Grande Vitória e motorista cita proposta de reajuste de 1%",
    "fonte": "Brasil do Trecho",
    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPbnMxVUoyVTY2VVhsNG5QLU51Vzg1WmpSdEZfemk1Qzc1emJCNG5vcFJOVWlZbzlRMzY1VXV3SVlSUmViZW1WYnRMRnBPSEd5cE5tT2VBZEVCRjhaTjY0MTBUVFhJd2M3akltVEZQQWFfNmV1bk1pc0I4cDRmRW1ZcF9qSzdheHN1OTcwaXNKa00zNWFrMlViTXFuNC1RV3FCdG9kNGc3YjJkMEN0aFlWd0ZEOFcyQUx1a2lCVm5oSmExV1BkWmZteDZxbElYOW53?oc=5",
@@ -79,12 +85,6 @@
    "fonte": "Confederação Nacional Dos Trabalhadores Em Transportes e Logística",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZjdYQWxyUGJEd1N5NkJhb3FSNk56OFlPSC0zdVU1UUxSWnhRMlU4WWdFa20za19TWmhXLWd2bndIY1VSaF91aW90Ul9xd1lNWWxlU00wcHhYZ3VYeHNjSWVYX09OWEFPMTNJZzJwYjlEUFpudk9QUGd4SjAyV1BUWnZPNDhtM3RtMWtkQ05OckU0d1BwVVJOVDY5LU9ST3NHOUVMSkN0eUg0LVNXN2FHLW1XcFlXSFk?oc=5",
    "data": "2026-11-28T15:58:19+00:00"
-  },
-  {
-   "titulo": "Pesquisa revela que 23% dos caminhoneiros brasileiros pensam em abandonar a profissão",
-   "fonte": "Brasil do Trecho",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9BSnRGbDVPd2ZkTURzZHFxa0ota0VqWnJLakhjb3hidktJUkstYnhBV0lwT3FFdzZWLWNFLUlDTUJlRFI1UC01NzROLWxqaERGVWktUkdSTUU1TTZzTmdnQnFNNkNMTk9uMU1mUmY1LUdWcnpxZ25BdkJHaEo?oc=5",
-   "data": "2026-11-28T09:49:38+00:00"
   },
   {
    "titulo": "Caminhoneiros do RN anunciam greve a partir de segunda-feira (23)",
@@ -133,6 +133,12 @@
    "fonte": "Ponta Negra News",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNR3g1a01yYkJhWGM5UHFnbGFFWVl6VFhpOWJKamZLVlYzNi1mSlpyaVgzOG1FQS12NFI1R21DckY2WnlGUWNpTnZZeFZ0Y2k1R2c2UHAxaWtQQ1BfUmtiejd0cDdiTE1JZU45R1E1US1XS0RJcF9rZ3pDaHVDb242R01TU3JOTU9PNzRhREhzSkVWZ9IBlwFBVV95cUxQbHRWUkVWUlZZcHBhUFJvbkNjRnJoeHNFcHZxRU92SUhlODd4bVRKWUJ5a3JCOVZfZTlNalltczBfZXlCNzQ4RDFHQUZleTh0Z3ZkUWtkRjdYSV9zYWRCRVV5UGxDRkN4VXYtaVZ6dVVGUHQ0eGtpY21yWWNmeVFqMGhhaWNiZEowSjVYTndUeERZclA1STlN?oc=5",
    "data": "2026-11-26T20:32:56+00:00"
+  },
+  {
+   "titulo": "Apoio ao diesel é estendido diante da alta do petróleo",
+   "fonte": "www.correiodamanha.com.br",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQT1BzSUtFa1U3allYbEU2MlI4QmZzelcxZVV0d01KQ3VfZ1pQdlp1U0pJdG5vczBTd1paNUNENzFhamtxNFhYNHh4cno4WVQzcFBNRkY1b0x0U0tLeDZKVHlySHFHODZMQ2tNWFlMSmNLRnR3TFRuV1ZvVDhiTXVvRDUxbG5BLUZQTXBHMHJDLXV0elNGbVlQRnYwQmVXV0h1bG81dGd0a1JXeTYyazdiTHRYendLSnFDOGp6cUV3?oc=5",
+   "data": "2026-11-26T19:31:00+00:00"
   },
   {
    "titulo": "Operação reforça patrulhamento em pontos de parada de caminhoneiros na região de Jaguariúna",
