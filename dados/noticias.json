@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-05T08:20:23Z",
+ "atualizado": "2026-12-05T08:50:20Z",
  "busca": "(greve OR paralisação OR paralisacao) (caminhoneiros OR \"transportadores autônomos\" OR CNTA OR Abrava OR CNTTL OR \"Sindicato dos caminhoneiros\") when:14d",
  "itens": [
   {
@@ -267,6 +267,12 @@
    "data": "2026-11-24T08:00:00+00:00"
   },
   {
+   "titulo": "Raposo-Castello recebe serviços de conservação e instalação de pórticos até domingo (29)",
+   "fonte": "Estradas",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaTlTbk9ka1JSNTZvMi1mdVJzVmljZkJEaGZXNGIyZzJKWmU1WV94VGEwWkptN2VkWXFuT2ozMHl1bWhNTHNCTl8yaEJONXZtaGdKaXdaT3AtaFhtOXVSOThVX0RyWGl6X1d3VW1TVzdQbWRFVUl1THQ2eWVxQjBnMFlVUXpzZURrRnZ2ZC1yM3VuOGJKR2xlZ1lyd2VwYVFpdTFKYl9LYzhuM3c0OElVZg?oc=5",
+   "data": "2026-11-24T01:16:53+00:00"
+  },
+  {
    "titulo": "BR-101 terá dois novos Pontos de Parada e Descanso para caminhoneiros no Espírito Santo",
    "fonte": "www.gov.br",
    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOVmpJdHJYbUdXS2plaWhWaV9aRUhPSTVIZmlXQndQZExyM2pQOVRSU3FkWEpwQkphNmtOM3laQk1ZdEFkenFwaDNfaFF5N01wRnhzdUxNam9vRnZ5UVBNOV9tcVU4ZGRSc0ZJSkhadUtQWE1DWmlHVnl2Rm5oXzA0MzExRHR1LUdVVGhvaXZ0S0JLZWJIZ3ZScGdaOFktT1BucS1QaGlpWXFaYXJVWE1RVHNzMXNYV3d0ZnpWMFRnNUV1WGJ0M3FLUzRIVGJ5cW5MR3BlOEVrbDhXUzJhb1NPcjVR?oc=5",
@@ -312,12 +318,6 @@
    "titulo": "Greve dos caminhoneiros no RN por causa de mudança de convênio de saúde",
    "fonte": "G1",
    "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNM19uXzduU2pSOTFpbExkd05USnJOdzVWQmJ6a0pPeDdNSjFULWdfMHJNTFAyLWN3Rllfb3dpWkNWUUJ6UXpyQkd0M1J4NlptekJ4UDAzYVBGRVhONVRIUkpkU2tVdEdMVzFXT2szaUJ4S05QTjN2VXMteGNvcEkzbW93M3NDZThVY2dvc21sUm1hSHEyM041bzRHdW9rQzJQaHlFYWViUmJNcG1EMmoxbklkNUdlOTdqS2kzRGxWVFlnaGR3YTlfUEVHVWN6ZEhfRGJjZ2laLVBtaEplVzV6bUxUVE4wQ3BMTVFYcVRB0gH8AUFVX3lxTE5UMXZyM1U4dWpJLWRCUkUxYTNGMnNNaXl0MUd1WkFtQm1kOTBqMHNpbVJOMk5XdGZ2QXpUb3c2QUNVZGFDU0dzWEVRLXBRc1doTThfdU54c1kxLVhSUkxaQlEzQkZMR3JKRXo5dHgwa3c5WXdnNHo4SWduOG9uQXVwYlY1dERDcDE4M2t6ajRRLVE2dmdjZEVrYXJqaURsWlExRlNXY0JUWUxpOVpQV243N1NzalcxamFnbTZILVA5REVhVFBxRlFzamNZWllZN0VFazdxeDVqaC1VSmVvNUYwUjR4bnNUZGppanpjSUFEZm1BWk5DaUM0RHRteQ?oc=5",
-   "data": "2026-11-23T08:00:00+00:00"
-  },
-  {
-   "titulo": "Greve de caminhoneiros no RN",
-   "fonte": "G1",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcEpkUElDNGxzblBrZHJlaXZBYW1mRHpBXy03Vy13N0ZMTDIwVVh3RzVBeTJYX1RoWm1DbmUzNGtmMGpockhhN2pFNXNsZ0FDUEZwS0tnUGExMDlsbFBWSDZWWkhpVWRMUWpISS1HeGxCSHJibHNCQmJZb3YtQTFMV3h5N2RaZk9lVS16TmpOc3k5LWRMUXFpbGdveFdONGFUQVNvZmNMUmtjQlZDMFpEUnJvUnfSAcMBQVVfeXFMUC1OQ2FVMjY0S2NvYjc5X2I2SHRYbXY4N2IwNWJ6VndESktNTlNnaXlDM2pZWWdqWE85UE1JUzBBNUJCOWlwYW9IRDFZT29hNjVVTDRuNzVJR01rTGZlVy04emxQdWxuUkg1cjREWEVrRmtSQnpzUUhPYWpidG9CZVJaOEQwel9WTHkxTFJCdndDMzVKUlcxdXlPWDk4dm1HN0N0ajVjR3ZVdVVVUEhDWmZET3M5NkltYUtyMTJ0WkUtOEdj?oc=5",
    "data": "2026-11-23T08:00:00+00:00"
   },
   {
