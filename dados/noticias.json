@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-06T10:20:22Z",
+ "atualizado": "2026-12-06T10:50:27Z",
  "busca": "(greve OR paralisação OR paralisacao) (caminhoneiros OR \"transportadores autônomos\" OR CNTA OR Abrava OR CNTTL OR \"Sindicato dos caminhoneiros\") when:14d",
  "itens": [
   {
@@ -7,6 +7,12 @@
    "fonte": "Estradas",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWGswei05V0hIX01rRllmQVYzd2NOR09TS2xBdV84R3FfR2psUzBadXhLUTJrd3htUGkyNFo3NzhCMjdEM2Zic2hZZHNUNm91Q2lNM2xHX0FWaDBMS0tZZ2JiOXpaNlh4QXItanpGY3dUQUZVZEJMekJhT1FGTy1KeVN6dktyRmZkX3JtZ0FDVGFvMlhtaXJFZDU4NnZBUEU?oc=5",
    "data": "2026-12-06T03:47:17+00:00"
+  },
+  {
+   "titulo": "BR-158/RS terá interdição parcial, entre Santa Maria e Itaara, neste sábado (5)",
+   "fonte": "Estradas",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQU5Pd2NNaHFuNEJ3eXFaZlVyVVJYTHJ6ZV9rbmdhTDM0eGxBZXZLZ0huTGhRc2l5QTkyS1oyMzhhMVhmZ3gzcTVDaWtrbXhQdVJrLWh0c0hXVFgzRk51aVVZandlQU5GZE42UU5NRExvcWI2VFhNbzRVX3Z6RDVaRUJ2ZDhGYUFpaUpmeWQwS3YxR3RQWm1iS0pEZ3ZSUjA4SHc?oc=5",
+   "data": "2026-12-05T15:47:28+00:00"
   },
   {
    "titulo": "Com cinco meses de atraso, obra na Ponte Ernesto Dornelles, na BR-470/RS, é finalizada",
@@ -39,6 +45,12 @@
    "data": "2026-12-05T10:28:37+00:00"
   },
   {
+   "titulo": "Desvio de tráfego será implantado na BR-101/SC, em Paulo Lopes",
+   "fonte": "Estradas",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcy0zaTg5SkpXVjFxVGlEaEwyaDYwZ0I4STROeUZTY0FWQjJ6UmdBS0oyeHRlUmRSdFN1WkN5VUkxYzVTMnVfbkJrUTVZUl9lLUxpZjNVcGh0NUYzSjU4ZlNkTHhvRDV2R21MN2p6bmdHTHVQMUdsMnVZUUVYNFMxZlpfQXBXY1ZWZ2xFdmdkMA?oc=5",
+   "data": "2026-12-05T04:00:06+00:00"
+  },
+  {
    "titulo": "Caminhoneiros estão desistindo da profissão no Brasil e 2027 pode agravar a falta de motoristas",
    "fonte": "Brasil do Trecho",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMWdiUE9zUWU3TFI5S3A4VllhVkF6QXRocmdTUjVsY056RjYxSTQtV2o2YzV6ZVhLSkd5ZG1ObzJUbTZEOVctWGNOSDdTVnJDZWtZSlpzUnQ2Y3hoTnF2NmVpUHpBd3JGYkpkNVNsTDJacHdPdFoyOHdXWWNIMmtUMHNZeWdfWXVPQzdJVk42ZnZBM2tqWUNrTVU1dw?oc=5",
@@ -67,12 +79,6 @@
    "fonte": "Estradas",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMWxLUnVnVTVJNW0tYWdNdjhCcnk5bGZPT1ZndWgwSXB3b1o3QXMyb2pDZ0lJZzZZRW1iVm8tZWFyQTZYWWFPNG9mc1NvZ0NPOU1JbW9UVS1tVUo2dktYVlJ2R01BTk1vWkg0TF83ckItek83MDJ0LVh6UVJIaGZKSUN2LXVkYU9NWGVKTU5TMXg4bEZwMUNBQkpXTkFHSFNZSVlRM2hIYnRfOTlibDRFQklEaw?oc=5",
    "data": "2026-12-03T16:14:28+00:00"
-  },
-  {
-   "titulo": "Caminhoneiro faz desabafo após perder colega de profissão em acidente na BR-020",
-   "fonte": "Brasil do Trecho",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9zanFfUFpVbEY5VkZzVmNMVnhoYVhUTkR5S29JSEdGdDlZLTJYZnRlTFg1Q3o2N2QzMWhTLTBSWWFVYWdmd0dkcWphZzhkT0JYNk44aFJHN3d1Skhfd3RfTEdlTFRGRzBlTXZhY2lBYTdtb1hya0Rn?oc=5",
-   "data": "2026-12-03T09:32:29+00:00"
   },
   {
    "titulo": "Pontos de parada para caminhoneiros no interior de SP passam de 200 mil atendimentos",
@@ -165,12 +171,6 @@
    "data": "2026-11-26T22:09:50+00:00"
   },
   {
-   "titulo": "Greve: caminhoneiros e empresas não chegam a acordo sobre plano de saúde no RN",
-   "fonte": "Ponta Negra News",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNR3g1a01yYkJhWGM5UHFnbGFFWVl6VFhpOWJKamZLVlYzNi1mSlpyaVgzOG1FQS12NFI1R21DckY2WnlGUWNpTnZZeFZ0Y2k1R2c2UHAxaWtQQ1BfUmtiejd0cDdiTE1JZU45R1E1US1XS0RJcF9rZ3pDaHVDb242R01TU3JOTU9PNzRhREhzSkVWZ9IBlwFBVV95cUxQbHRWUkVWUlZZcHBhUFJvbkNjRnJoeHNFcHZxRU92SUhlODd4bVRKWUJ5a3JCOVZfZTlNalltczBfZXlCNzQ4RDFHQUZleTh0Z3ZkUWtkRjdYSV9zYWRCRVV5UGxDRkN4VXYtaVZ6dVVGUHQ0eGtpY21yWWNmeVFqMGhhaWNiZEowSjVYTndUeERZclA1STlN?oc=5",
-   "data": "2026-11-26T20:32:56+00:00"
-  },
-  {
    "titulo": "Apoio ao diesel é estendido diante da alta do petróleo",
    "fonte": "www.correiodamanha.com.br",
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQT1BzSUtFa1U3allYbEU2MlI4QmZzelcxZVV0d01KQ3VfZ1pQdlp1U0pJdG5vczBTd1paNUNENzFhamtxNFhYNHh4cno4WVQzcFBNRkY1b0x0U0tLeDZKVHlySHFHODZMQ2tNWFlMSmNLRnR3TFRuV1ZvVDhiTXVvRDUxbG5BLUZQTXBHMHJDLXV0elNGbVlQRnYwQmVXV0h1bG81dGd0a1JXeTYyazdiTHRYendLSnFDOGp6cUV3?oc=5",
@@ -189,6 +189,12 @@
    "data": "2026-11-26T14:02:41+00:00"
   },
   {
+   "titulo": "BR-153/GO recebe serviços de drenagem na região de Itumbiara",
+   "fonte": "Estradas",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQYTJNWTRfUTdLb2FqTmJNUG9wY3BVVHVLR1MxTWgxanBQUldQNjJHRUNqNTQ2Sm52Z2UzenhrOGx6NHBVNHNreDhsN3lpZ0VOMGZ0OXZNZ0NRMEhpZmIwVHllZk0wbXZkMnZpeEVaMkFRMHhtZVVVcW5sdHkyd3lDSU9qb1YtUHUtck95YzJ3?oc=5",
+   "data": "2026-11-26T12:37:16+00:00"
+  },
+  {
    "titulo": "Contorno Norte de Curitiba chega a 80% da duplicação, com três viadutos já em uso",
    "fonte": "Brasil do Trecho",
    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5faEJOU01GVmpfT1EtcWQ5enRUeW55NUx3clozTEk3SFhhTFVOQUVmMWlIOXlMQkJRWDRlaHJWTGtIcjc5X0ZxNWZzSDZNeld0RFFRY3d3RFAwcHhRejlQcUtfYVIwRVg2R2w3Z254UUM1N2cxNzR6OHZIZWpmZw?oc=5",
@@ -204,6 +210,12 @@
    "titulo": "Caminhoneiros e patrões não chagam a acordo; greve segue suspensa por decisão judicial",
    "fonte": "G1",
    "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQZDlaQ0xhYUhHX3p6NXVxM2JzdVg1WHBETUt4dXY0R0V6SERHcTh2TUtXY29YX2g0OVRPLUsyTHlaUm04RVpxUExiZFhGRVNDUDhkNFplM18tQ20wUkFyb2tybWVjQmtTLVRfREFmX1ZJcWpiSFRCS1c1ZzZneGRnMHMzZWJYMG1HSThWMnh3QmsxUmZLRUEwZnRyOXVTWVpUY0tPTUFlYm93QzhUM3Y4RUhpQ1JXbzRDMUhkUjFjcWNUZ1JMNlFGVWtFU2ZYb05fLVZJTXp0cjA0dXB5YVpKSGhsRDVncHJlajZldnkwSkJPbGhMeUdiYkItVUlqNGZj0gGPAkFVX3lxTE82N0hKZHdrRjFwZk13c3lxT3RzbGlpU0QxY3M0bjY1d2xTcXpCWFd0M19NLTlobWh3QjltdHhGZXVoNWZlZHk3dzFBWFQzcmExSzdmYU1kR0ZvN1ptMnBtUS1CbUg5RE8xeVlsak9VVTdaMm9QMGpRRVNSUUYtM2kyZW9makcteFFyOHZDSjFwcGdqMlExS2VBcXY0UUdqLXR5SFRld3E1dlJYdEs2bXgyYWtfUXFEd3BxRHRXS052RW14dXphWnJOWEJMVEx3cUVKOGc2aFZkekg2amZwNXExSUtZdmNwNURUUGdTbndGd0U4dFhkZG9PNzRQa1NKTnE0VTJ4OC1RcGhKQ29ZMVk?oc=5",
+   "data": "2026-11-26T08:00:00+00:00"
+  },
+  {
+   "titulo": "Greve: caminhoneiros e empresas não chegam a acordo sobre plano de saúde no RN",
+   "fonte": "Ponta Negra News",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNR3g1a01yYkJhWGM5UHFnbGFFWVl6VFhpOWJKamZLVlYzNi1mSlpyaVgzOG1FQS12NFI1R21DckY2WnlGUWNpTnZZeFZ0Y2k1R2c2UHAxaWtQQ1BfUmtiejd0cDdiTE1JZU45R1E1US1XS0RJcF9rZ3pDaHVDb242R01TU3JOTU9PNzRhREhzSkVWZ9IBlwFBVV95cUxQbHRWUkVWUlZZcHBhUFJvbkNjRnJoeHNFcHZxRU92SUhlODd4bVRKWUJ5a3JCOVZfZTlNalltczBfZXlCNzQ4RDFHQUZleTh0Z3ZkUWtkRjdYSV9zYWRCRVV5UGxDRkN4VXYtaVZ6dVVGUHQ0eGtpY21yWWNmeVFqMGhhaWNiZEowSjVYTndUeERZclA1STlN?oc=5",
    "data": "2026-11-26T08:00:00+00:00"
   },
   {
@@ -367,12 +379,6 @@
    "fonte": "ND Mais",
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdTVCM0VmS1dNa0RsZGZMcjlxSHFjN3I4czRIVGNRNmhjUUwxTnVoNWJBNDhQOHB1VVFCMW9VZ3U0OEdwbVVqNHNGbFpsRl91SXdQeHFUbm9mamZ0cWNfTmE3NXl1QVh5TC00YWtGSUNzVHA1M2xLNzZLSVp5M3N1YXZHaEJjTndYN0hWdnhvaw?oc=5",
    "data": "2026-11-23T08:00:00+00:00"
-  },
-  {
-   "titulo": "Caminhoneiros anunciam greve no RN a partir desta segunda-feira (23); paralisação pode afetar transporte de cargas",
-   "fonte": "Ponta Negra News",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQZlZHV2IzMVJGYWVFX1JwN1I5OTlqaG4xX210RmlxQlNlM3pMRjJkVG8tTjdIZ0hHcFU3Qlg4QWY3WkQzbS1LNHRDVmlWUFpmS1Ntck9sVFhVeGVfeTdlMm5xa2tUeGpZQWdwZjE4c3MxZG5heldWb3luazNSckJpZGc1QVdLa0pNVmEwS1VrQnEyREZRM0RpOGlxbzUtUXR4czRkVktxQXNKVVJLMmxVTndtTTFWMlVoVlZybVFfZ2hVbmxyeW5mcDdOYnVsQUYwMHpJWmNkM244dFA2T3VhMzlqV0pxM3ND0gHuAUFVX3lxTE9qQWpfU3Y0NE9nUWFtYkNvTUFhZ0g0RldaWUlDWVVqc1d4RUhpdHZ4b0FhRjdtSWVJMEM3SXo4aW5UVU90QVd2ZHBkZGxraEZOQ21YV0hBZ2hiOXp6N29UcENBRDRDa1NWOHQ3VS1pc0RIcGkxSFlXY1VNS1VDeG9pSldKdWJYNDBKQVRvYm9fbUMyUTZKYWVOMFN3V2Q2VjBEZ2pTQVBJU0hqTEhtcWRfckpBZUs5aXBrSmVISUxtS25tLUZNZUtyV3hjdG1KVTBqZzJ6bTl1dEo4a1NfNzl4WVh4ckJ1ODdVeGxBZ2c?oc=5",
-   "data": "2026-11-22T21:21:17+00:00"
   },
   {
    "titulo": "Motorista fica ferido após carro cair de ponte na BR-060/GO, em Anápolis",
