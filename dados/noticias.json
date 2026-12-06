@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-06T06:20:19Z",
+ "atualizado": "2026-12-06T06:50:21Z",
  "busca": "(greve OR paralisação OR paralisacao) (caminhoneiros OR \"transportadores autônomos\" OR CNTA OR Abrava OR CNTTL OR \"Sindicato dos caminhoneiros\") when:14d",
  "itens": [
   {
@@ -75,6 +75,12 @@
    "data": "2026-12-02T14:43:09+00:00"
   },
   {
+   "titulo": "Caminhoneiro realiza sonho da casa própria após mobilização que arrecadou quase R$ 1 milhão",
+   "fonte": "Brasil do Trecho",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUG5jTTRsN3B3TG5yVUxwZXJCTElRbTRoVVU3MXplaXFUbHV5VE1wdkhlbDNlUFlLckducE1jakZrb2RUZmRtM2V6TWJzUENwUkJNamxmSElVQmNneHlCblAxXzBrdEJPYmNFZS1uc2ZyQ05waEREYnp5SlByU3ZvN3VEOHNQQQ?oc=5",
+   "data": "2026-12-02T13:13:39+00:00"
+  },
+  {
    "titulo": "Caminhoneiros estão perdendo o interesse pela profissão e pesquisas revelam os motivos",
    "fonte": "Brasil do Trecho",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1qOTRMczlHdDYtS1dYMWtlSThySFBjZHVwbmQwMkVZcU1zUWFxSFUybjlLQ0NXSWFEY0I1TmZqX0hNY0dLMEVCSWhNR1RmTDJsQ191S2ZzajJnRmtmc0wxR1RqMWVSaGJGeVdXdTZqTkQ3MmNwaEE?oc=5",
@@ -115,12 +121,6 @@
    "fonte": "Jornal da Chapada",
    "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOd1dDLTJ5VkZYQ09PNVIyUW5mU3BrSTd6blhBaHc1UUNSaGR6REt1OTVsLTMwNm5pRFl3dzV0Q1hUOHNQazYtUzNOY0FhVnNqY0Rsbms4dWFnTkxDUkc4MlpxWUFqNkVGQmtCZGhrN1FZRXRoNjBhS3VyWmVJRFNiX0NNUGxrcUlNTUxFRXRxXzF3UElZWHpOUVlCZ05mclRYVndXanZhQ1FNakQ5VG41TlNDRER1Q0lyNU9hNFM5aHI0ZkY1QUVQX3Z5VjA4QVVfV2pVOUN2V2U3R1lQYVdyNExfYWdKSWh1VEdLeDFiWk1vXzI4LXdEb2VPRdIBgAJBVV95cUxQdk4wTFVZbXN2REhZSVRtZDBZbXFheVN5YWZiRmZPNC1qQmdDTk84REJoZzRjLWNkdlFqY0h6UnY4Y2lKcVhqazFscEtJRGJRdl9rMm5YZUt3RUZqRFpLLTA4VnJ4VDhDcVg5WEpCVDhtZ2J3ZkthbXlBLWVrZ00xd1I2MDNCYXV6UFBHdmlHMURRWkNfWFhUYUhJYUZadjU2RGZTX0h4ZlV2U0dIWmhlcDdTRUpZekhCOUxYYlMtOWRCaVZLSjlheUxHODBtdThtSmYyRkpaRlhkUk10YWhiek54TEdpakZZR0RtSEZPOVAtMF9jd1dFY3VNNGFwVkFt?oc=5",
    "data": "2026-11-29T19:35:08+00:00"
-  },
-  {
-   "titulo": "Pedágio eletrônico entra em operação em Colinas(SP), na Rod. Brigadeiro Faria Lima",
-   "fonte": "Estradas",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORUpMektFa2ZaSHFwRURLNVJPRXN1bENJSEttdkZKS2kxbmNGQmhfNmxjMVQ0WElOblpja1ZVcEswVURMWk9XVWZkTEttcWJCM0VYWWpwOWdfSE5ia1FCc1pkRDhORWw0aldlMS1nYWRUU3g0bTlxM0c1N1NXMTV3MkREZlg3UGFHd1dWbVJTMXlQbkVFTEo4dlE5eTM0dDMtMHYxTEtn?oc=5",
-   "data": "2026-11-29T03:05:28+00:00"
   },
   {
    "titulo": "5x2 JÁ: Rodoviários de Sorocaba e Votorantim aprovam greve pelo cumprimento da lei",
@@ -165,6 +165,12 @@
    "data": "2026-11-26T19:31:00+00:00"
   },
   {
+   "titulo": "BR-040 terá ponto de descanso para caminhoneiros em Minas; veja onde",
+   "fonte": "Rádio Itatiaia",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPa0ZwMlNKdkpYeGV1SEVpYWJ3UGdpcU5hbGVSUEJfbGI3UmhwVHlRZW1WWjhxZDdSVTBySVRWbkdobUNZY3hIRmJNakVHZ0YxdWdSY3JVazRqYk4yWVhmLWx6S3ZkaG5jbkx3TFFyd21jVkxabDdONVhXT1FHUFcybUVxNXB1RW4zd29SQ2V0SS1qdndLTU5BZzQzWFoxT3FRc3lLelBYeTA4bDk0LUpKd0Nma0U?oc=5",
+   "data": "2026-11-26T16:43:56+00:00"
+  },
+  {
    "titulo": "Operação reforça patrulhamento em pontos de parada de caminhoneiros na região de Jaguariúna",
    "fonte": "O Regional Net",
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNXdUN1R5T25MaDJweXhqdE54d3BFZFhMY1liYS1KMlQ3VTk2Q1N2Skg2bllUNVdlRFAtc0RmNDVhV19MYTVXZWZKaG4yV1pKbHRFTndWdkt5Yk9qeWs2V29FYzFkd0Nrb1libXRYM00zcGQyRFJINW5yS3JOVDNlQlAzR0ltUUhxWXVKb3RTOFIyckt6ZHRZM283b1BYQXBzZVhGc3A4NjJoUFZSTjVHU3JSTWpLT2kzWXhIMQ?oc=5",
@@ -199,12 +205,6 @@
    "fonte": "Natal em Foco",
    "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOWnlQY1d6MEFZOGFYcWM2ZDZsdFl6eWw4V0doQ0h6cGg3N0lBdmZ6QktPYjNUcnZLa0pVVjJqSnpHUmEtQWYtNnd2Mmd5a1ZHNThuTVlJZC1lY0dHODgxN19pclJXVmpFdTVzaFJ6dG9CUEFuVG93TnQ3cEIwRWJrSk5URTk5MVkwUXJ1ZWJ5T1kyNEdyVjQzRWxBWk51aXNCN3Zzb0wyWTh0TExiSEtEdTZ4bHdjVFJHRG9xQTRST3pjSUJpSExLZ3RDaXZCX0oxNHJ2YUJxVzQ1bW5fZ0thMWtjLWc0Q0d4UGhobXFJbjg?oc=5",
    "data": "2026-11-26T08:00:00+00:00"
-  },
-  {
-   "titulo": "Justiça do Trabalho proíbe bloqueios na greve dos caminhoneiros no RN; categoria suspendeu paralisação",
-   "fonte": "Tribuna do Norte",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNWVlMTk9ER25vOHdmMHRWY0tZU0dXNzNmTlV6OTIySVNjOXlEVXdleTdtNmRQTVFta3lscW1mN3F0cWw2N0RvTktxX29SbUtoaGtDVHoxaE5TYzdPVlVlOTdtUmh4cjU1Z3ZGNlZ4Ymt0cmowUnZscGdrTnB2bnFGbzVuTFVlVXh2RGVCMUR4VHdmd0NFcmFUbkE5VFBYOWN3VmZJOVNjelYxbEkxMTVVZGhDaTRPeEdPclMtZmhYN3hXYzVGRWFZN3JQMm5KaEVCS0g1MTZDMTc?oc=5",
-   "data": "2026-11-25T20:36:16+00:00"
   },
   {
    "titulo": "12 em Ponto debate greve dos caminhoneiros, ajuste fiscal e tarifas dos EUA",
@@ -267,6 +267,12 @@
    "data": "2026-11-25T08:00:00+00:00"
   },
   {
+   "titulo": "Justiça determina desobstrução do acesso à Base de Guamaré, da Vibra Energia, e protege o abastecimento de combustíveis no RN – Arquivo SA",
+   "fonte": "Arquivo SA",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOek5McmtwWURmNXRlUjMtbk9lamlvSU5xMVFXaEU2ZGRmNFJDby1PUjJWUDMwRDQ1X2dTdUJscXhWcF92dkNWM3lUTkFENExMTzZhcGdWU2wwSXhxWi1zcnBFbXVCVWVicVVxS2hST0NCNWhERTdJdjUtUWZUWjVKTVJJRm0zTzlVVXA0N0p0MXRqLXJXX0VZZkxRdGhBSFJteHNBUWVoTVFvZkZ4c2xLS0drUGlWck1CdHBJRVZnWUNjeXpXVF9LR0EyOTNfbXlydUhDRldGb0lRMkZIUU5EVTd1UQ?oc=5",
+   "data": "2026-11-24T17:52:33+00:00"
+  },
+  {
    "titulo": "Paralisação de caminhoneiros continua no RN e afeta transporte de combustíveis",
    "fonte": "Grande Ponto",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNX1A5OHZWQ2o5X0ZXMGdLTDlQZEhyNmtiS0o0aW41WDF3TFl0eW1sTlNlWHU5YWNGVGtqbjlWY3FoN19SZ1kxX0NYVmJEbFNlTTVlZjBhRjF3bjVYVmlWOEJFcHM1eGRQUEJiMEJkVFI0eTdsNFpvZWdrOWFOckNFOUhyZ1NRRWlLaENIY1RUbldoamprSDNPbE5hT2R3NXhaenlyNy1MR0dZMkFCdDVxRGxfSQ?oc=5",
@@ -287,7 +293,7 @@
   {
    "titulo": "Greve dos caminhoneiros no RN",
    "fonte": "G1",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTFBxM215bm55TmNnamxpdUdQd3FCQUJJTXY0UmQ3TjJGbnRyMndfZGZGUDBpTUNPei02cC05SWhaMDFkbnVnM1djZzBMamdGUkFkd0lIMTBJa3NlWHJzZDlNcl9aOFFkS1pac292SjI1LWxXZk1LY3NGTW9FcGFlTWdnR3psZzFlWlVTbGd1TFphSFhnZE1QSzNZOHNmNTV6ZHlrZmdnWGJscEVzMnFxTmVHMlZ6d9IBxAFBVV95cUxQdE5RcElrNEdIbkI5MTRtRi14bEE4eTVLaXFDNVBYYWRzMDFBX1Y3a0lNbkNieUh3dThqakhsclBMWW9KQWVPQ1JUXzc4WjBhUmNRWWVGYnVKVTJvY1dHLVFrSW9KQ19qY0VOMlEyOGFlSC0ybk9IRU54UFYwUHowRkFvU2lkVzVKTjR0QXhHSUtWS3N3eXc5SmRKa0RPY2pnVGVPeUlyQXB1eE9RR3c3cXM0QWQzTzBEQzNvallZNnh1T0s3?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOc2NQVlZtb0xHYUN0OXotNkNNU21pU0ZHb3duS3RIYVRBVjQzNlViWFdVVFpZd1ZNcGtFY0pIVHR2cFpKQ3Y0UkZGeHZWelRwVWxXWWNmaDk1ay1vSVRYMzI3bm9hdWtMY3dDVllueVhUcm5VUlBBdEdtNVdvdTR3R0V3ZnFZNTVoZWxyTHdHamJvWElpWkxmZUxfMlN1SVYxdEpWOEVKRGV3RWdidm5UU3N30gHAAUFVX3lxTE14SHBULUhKZEtLd2ltQXZYODl1NG5IWjJMNm9hVmYtNkNTTkk2X2kyeGEwcjdqUXVKR3J0RW9OVlVFVGdxbnFndTUyUnJWN3Nzel9tZzgtZmo3Y0tjWFhHMHR4SzViZk5Ia1dvX3o3T19aNjdKeGlMNWtEZjlmSHRvX21RU0NwQ1RGVEx1enNXY1VjN1BlOW9ZLVQ0QklKWjZFeFh6M3ZXVEVMZThMWXIxVHpyN2VtaURfRzFPYldkWQ?oc=5",
    "data": "2026-11-24T08:00:00+00:00"
   },
   {
