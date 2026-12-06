@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-06T12:50:20Z",
+ "atualizado": "2026-12-06T13:20:21Z",
  "busca": "(greve OR paralisação OR paralisacao) (caminhoneiros OR \"transportadores autônomos\" OR CNTA OR Abrava OR CNTTL OR \"Sindicato dos caminhoneiros\") when:14d",
  "itens": [
   {
@@ -13,12 +13,6 @@
    "fonte": "Estradas",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWGswei05V0hIX01rRllmQVYzd2NOR09TS2xBdV84R3FfR2psUzBadXhLUTJrd3htUGkyNFo3NzhCMjdEM2Zic2hZZHNUNm91Q2lNM2xHX0FWaDBMS0tZZ2JiOXpaNlh4QXItanpGY3dUQUZVZEJMekJhT1FGTy1KeVN6dktyRmZkX3JtZ0FDVGFvMlhtaXJFZDU4NnZBUEU?oc=5",
    "data": "2026-12-06T03:47:17+00:00"
-  },
-  {
-   "titulo": "BR-158/RS terá interdição parcial, entre Santa Maria e Itaara, neste sábado (5)",
-   "fonte": "Estradas",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQU5Pd2NNaHFuNEJ3eXFaZlVyVVJYTHJ6ZV9rbmdhTDM0eGxBZXZLZ0huTGhRc2l5QTkyS1oyMzhhMVhmZ3gzcTVDaWtrbXhQdVJrLWh0c0hXVFgzRk51aVVZandlQU5GZE42UU5NRExvcWI2VFhNbzRVX3Z6RDVaRUJ2ZDhGYUFpaUpmeWQwS3YxR3RQWm1iS0pEZ3ZSUjA4SHc?oc=5",
-   "data": "2026-12-05T15:47:28+00:00"
   },
   {
    "titulo": "Com cinco meses de atraso, obra na Ponte Ernesto Dornelles, na BR-470/RS, é finalizada",
@@ -57,12 +51,6 @@
    "data": "2026-12-04T13:36:17+00:00"
   },
   {
-   "titulo": "Veja quais dias evitar a Dutra (BR-116) no trecho da Serra das Araras(RJ)",
-   "fonte": "Estradas",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbFFvYWJXTVVvVm9lU2NUUkZNM2c4SzJzcXhtaEFFZlhCVmxocVB1UmdhREdqeHQ1UkhNVGxKN2E3RHVGdHlMOTk5T0dpLWhFMUZfVzJ0RUc5ZUVhWmZxVU9tRVdueFp1d2RpLVgtSDVWYmlWV2RqcHdXRzhWMkxtTUxvR3k4czRpSlNZN19GeXlhYjhJTGNMUG5n?oc=5",
-   "data": "2026-12-04T03:18:07+00:00"
-  },
-  {
    "titulo": "Nenhum direito a menos: Todo apoio à greve dos rodoviários de Vitória",
    "fonte": "Confederação Nacional Dos Trabalhadores Em Transportes e Logística",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcV9OQzh1VVM1TThJN2lHWDBfQVg4dTNUQkdWeEp4dU80M05WY2hIZUsyMFJGcTV6R1JHMGRldXFXUDBJUWk2cGt3ZXBTcmlVZHJRRVQzZTBlblBkaE1mNkpPd1RkeVg4VjFVeEI3LUhtX2ZzRnlLNTNHVjM5OHVybUdzRGhVX1BhcDBuOUlMUWtXbnAxODFnQ2E5emxWaHhBdnhsMkJB?oc=5",
@@ -79,6 +67,12 @@
    "fonte": "Estradas",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMWxLUnVnVTVJNW0tYWdNdjhCcnk5bGZPT1ZndWgwSXB3b1o3QXMyb2pDZ0lJZzZZRW1iVm8tZWFyQTZYWWFPNG9mc1NvZ0NPOU1JbW9UVS1tVUo2dktYVlJ2R01BTk1vWkg0TF83ckItek83MDJ0LVh6UVJIaGZKSUN2LXVkYU9NWGVKTU5TMXg4bEZwMUNBQkpXTkFHSFNZSVlRM2hIYnRfOTlibDRFQklEaw?oc=5",
    "data": "2026-12-03T16:14:28+00:00"
+  },
+  {
+   "titulo": "Greve dos rodoviários de Brasília chega ao fim e ônibus voltam a circular nesta quinta-feira",
+   "fonte": "Brasil do Trecho",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdTRVNTd3NzJGak1qOVdpVFdLNG1kYmIzT1p3cWp5YVdNdzNnZmNJVFlZTjhsMVAxQmY4cTFzZDNscEJHMUdfWlYtLVpITmNxZDVFem93WVlpRmdhSEpXOHRaMW1HVmlMbTE1djNWaVdsYkNoN2xMcXp5c2NOWUJZTA?oc=5",
+   "data": "2026-12-03T02:35:17+00:00"
   },
   {
    "titulo": "Pontos de parada para caminhoneiros no interior de SP passam de 200 mil atendimentos",
@@ -99,16 +93,22 @@
    "data": "2026-12-02T09:07:41+00:00"
   },
   {
+   "titulo": "Dezembro começa com paralisações de motoristas de ônibus em três regiões do Brasil",
+   "fonte": "Brasil do Trecho",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSkREZUt6WUdmSHpDMjhhOGh1Z2RWdnRUY3dRZFE5OF9ydnZtRkl6OHFIZzNYR0trdEVURGtFdFF0emtPS1lNdmxJU1VKTklRRG1WdnprWXJ6dG4zdGc4SU4yLWdjWjFYdmFOU3UtVjJDdlBySm8yclJiYWpiZk5JbTlHZw?oc=5",
+   "data": "2026-12-02T09:07:39+00:00"
+  },
+  {
    "titulo": "IBS: novo imposto pode mudar o custo do frete e exigir atenção dos caminhoneiros",
    "fonte": "Brasil do Trecho",
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE45S3JSTGQ4Tnd5Q3FYOUR0U3VTN1M5Y0pkeTZ0NmhWcXZRaVZpRnBUMXVYNjU4ZXlRanYtR011SWtTdWNzUzV2VlM4M3dmeFotbHFqN3dxX01LLVhtZlhyVHRQdThvX0NYdGpFNXhQazhjYVNlbWFaUzF3?oc=5",
    "data": "2026-12-01T13:17:59+00:00"
   },
   {
-   "titulo": "Caminhoneiro virou ouro para transportadoras garimparem profissionais em todo o Brasil",
+   "titulo": "Mais de 2,5 mil rodoviários param ônibus no DF após atraso salarial",
    "fonte": "Brasil do Trecho",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOb2VhZXJTQWhlWEpxLXdUR2s5aUtubGFNUlNtZlpvTGoyajQ0aUVRQzNlMzFuY3RBd2E4MG9OelB5cVFzQ0lYOHRmWVEtNmRBRzRuRWJMU3hIUUR3Y0RzMlVTQnVzWEgwSXMzNElwV05kZ1VnWVNMdmxqYV9DdU91OGpIZWdfQ183RUJIMA?oc=5",
-   "data": "2026-12-01T11:26:00+00:00"
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOVkNYY1R2Q2pFdExOZFVtd3daanByZ2hfMDhQelhhUUlta2JpX3REV3lKMmFVQlVxV3Y0WkN6YVBEc3JuNTRoQlRsTjEwaVJEcTNaN09LaXQ4Y0VJVnZCMEJQZUxfV2pHTUdBSmkyRUFLS3oyYzNPcXBBeWFfVzF3U0toZmIyMFJaT2c?oc=5",
+   "data": "2026-12-01T11:56:34+00:00"
   },
   {
    "titulo": "Convenção 193: motoristas e entregadores farão ação nas redes nesta terça-feira (1º)",
@@ -144,7 +144,7 @@
    "titulo": "5x2 JÁ: Rodoviários de Sorocaba e Votorantim aprovam greve pelo cumprimento da lei",
    "fonte": "Confederação Nacional Dos Trabalhadores Em Transportes e Logística",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZjdYQWxyUGJEd1N5NkJhb3FSNk56OFlPSC0zdVU1UUxSWnhRMlU4WWdFa20za19TWmhXLWd2bndIY1VSaF91aW90Ul9xd1lNWWxlU00wcHhYZ3VYeHNjSWVYX09OWEFPMTNJZzJwYjlEUFpudk9QUGd4SjAyV1BUWnZPNDhtM3RtMWtkQ05OckU0d1BwVVJOVDY5LU9ST3NHOUVMSkN0eUg0LVNXN2FHLW1XcFlXSFk?oc=5",
-   "data": "2026-11-28T08:00:00+00:00"
+   "data": "2026-11-28T15:58:19+00:00"
   },
   {
    "titulo": "Caminhoneiros do RN anunciam greve a partir de segunda-feira (23)",
@@ -187,18 +187,6 @@
    "fonte": "O Regional Net",
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNXdUN1R5T25MaDJweXhqdE54d3BFZFhMY1liYS1KMlQ3VTk2Q1N2Skg2bllUNVdlRFAtc0RmNDVhV19MYTVXZWZKaG4yV1pKbHRFTndWdkt5Yk9qeWs2V29FYzFkd0Nrb1libXRYM00zcGQyRFJINW5yS3JOVDNlQlAzR0ltUUhxWXVKb3RTOFIyckt6ZHRZM283b1BYQXBzZVhGc3A4NjJoUFZSTjVHU3JSTWpLT2kzWXhIMQ?oc=5",
    "data": "2026-11-26T14:02:41+00:00"
-  },
-  {
-   "titulo": "BR-153/GO recebe serviços de drenagem na região de Itumbiara",
-   "fonte": "Estradas",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQYTJNWTRfUTdLb2FqTmJNUG9wY3BVVHVLR1MxTWgxanBQUldQNjJHRUNqNTQ2Sm52Z2UzenhrOGx6NHBVNHNreDhsN3lpZ0VOMGZ0OXZNZ0NRMEhpZmIwVHllZk0wbXZkMnZpeEVaMkFRMHhtZVVVcW5sdHkyd3lDSU9qb1YtUHUtck95YzJ3?oc=5",
-   "data": "2026-11-26T12:37:16+00:00"
-  },
-  {
-   "titulo": "Contorno Norte de Curitiba chega a 80% da duplicação, com três viadutos já em uso",
-   "fonte": "Brasil do Trecho",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5faEJOU01GVmpfT1EtcWQ5enRUeW55NUx3clozTEk3SFhhTFVOQUVmMWlIOXlMQkJRWDRlaHJWTGtIcjc5X0ZxNWZzSDZNeld0RFFRY3d3RFAwcHhRejlQcUtfYVIwRVg2R2w3Z254UUM1N2cxNzR6OHZIZWpmZw?oc=5",
-   "data": "2026-11-26T09:32:29+00:00"
   },
   {
    "titulo": "Governo prorroga subsídio de R$ 2,12 ao diesel por mais 30 dias",
@@ -379,6 +367,12 @@
    "fonte": "ND Mais",
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdTVCM0VmS1dNa0RsZGZMcjlxSHFjN3I4czRIVGNRNmhjUUwxTnVoNWJBNDhQOHB1VVFCMW9VZ3U0OEdwbVVqNHNGbFpsRl91SXdQeHFUbm9mamZ0cWNfTmE3NXl1QVh5TC00YWtGSUNzVHA1M2xLNzZLSVp5M3N1YXZHaEJjTndYN0hWdnhvaw?oc=5",
    "data": "2026-11-23T08:00:00+00:00"
+  },
+  {
+   "titulo": "Caminhoneiros anunciam greve no RN a partir desta segunda-feira (23); paralisação pode afetar transporte de cargas",
+   "fonte": "Ponta Negra News",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQZlZHV2IzMVJGYWVFX1JwN1I5OTlqaG4xX210RmlxQlNlM3pMRjJkVG8tTjdIZ0hHcFU3Qlg4QWY3WkQzbS1LNHRDVmlWUFpmS1Ntck9sVFhVeGVfeTdlMm5xa2tUeGpZQWdwZjE4c3MxZG5heldWb3luazNSckJpZGc1QVdLa0pNVmEwS1VrQnEyREZRM0RpOGlxbzUtUXR4czRkVktxQXNKVVJLMmxVTndtTTFWMlVoVlZybVFfZ2hVbmxyeW5mcDdOYnVsQUYwMHpJWmNkM244dFA2T3VhMzlqV0pxM3ND0gHuAUFVX3lxTE9qQWpfU3Y0NE9nUWFtYkNvTUFhZ0g0RldaWUlDWVVqc1d4RUhpdHZ4b0FhRjdtSWVJMEM3SXo4aW5UVU90QVd2ZHBkZGxraEZOQ21YV0hBZ2hiOXp6N29UcENBRDRDa1NWOHQ3VS1pc0RIcGkxSFlXY1VNS1VDeG9pSldKdWJYNDBKQVRvYm9fbUMyUTZKYWVOMFN3V2Q2VjBEZ2pTQVBJU0hqTEhtcWRfckpBZUs5aXBrSmVISUxtS25tLUZNZUtyV3hjdG1KVTBqZzJ6bTl1dEo4a1NfNzl4WVh4ckJ1ODdVeGxBZ2c?oc=5",
+   "data": "2026-11-22T21:21:17+00:00"
   },
   {
    "titulo": "Motorista fica ferido após carro cair de ponte na BR-060/GO, em Anápolis",
