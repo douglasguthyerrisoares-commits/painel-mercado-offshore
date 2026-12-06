@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-06T21:20:30Z",
+ "atualizado": "2026-12-06T21:50:23Z",
  "busca": "(greve OR paralisação OR paralisacao) (caminhoneiros OR \"transportadores autônomos\" OR CNTA OR Abrava OR CNTTL OR \"Sindicato dos caminhoneiros\") when:14d",
  "itens": [
   {
@@ -177,10 +177,22 @@
    "data": "2026-11-26T22:09:50+00:00"
   },
   {
+   "titulo": "Apoio ao diesel é estendido diante da alta do petróleo",
+   "fonte": "www.correiodamanha.com.br",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQT1BzSUtFa1U3allYbEU2MlI4QmZzelcxZVV0d01KQ3VfZ1pQdlp1U0pJdG5vczBTd1paNUNENzFhamtxNFhYNHh4cno4WVQzcFBNRkY1b0x0U0tLeDZKVHlySHFHODZMQ2tNWFlMSmNLRnR3TFRuV1ZvVDhiTXVvRDUxbG5BLUZQTXBHMHJDLXV0elNGbVlQRnYwQmVXV0h1bG81dGd0a1JXeTYyazdiTHRYendLSnFDOGp6cUV3?oc=5",
+   "data": "2026-11-26T19:31:00+00:00"
+  },
+  {
    "titulo": "Operação reforça patrulhamento em pontos de parada de caminhoneiros na região de Jaguariúna",
    "fonte": "O Regional Net",
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNXdUN1R5T25MaDJweXhqdE54d3BFZFhMY1liYS1KMlQ3VTk2Q1N2Skg2bllUNVdlRFAtc0RmNDVhV19MYTVXZWZKaG4yV1pKbHRFTndWdkt5Yk9qeWs2V29FYzFkd0Nrb1libXRYM00zcGQyRFJINW5yS3JOVDNlQlAzR0ltUUhxWXVKb3RTOFIyckt6ZHRZM283b1BYQXBzZVhGc3A4NjJoUFZSTjVHU3JSTWpLT2kzWXhIMQ?oc=5",
    "data": "2026-11-26T14:02:41+00:00"
+  },
+  {
+   "titulo": "Contorno Norte de Curitiba chega a 80% da duplicação, com três viadutos já em uso",
+   "fonte": "Brasil do Trecho",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5faEJOU01GVmpfT1EtcWQ5enRUeW55NUx3clozTEk3SFhhTFVOQUVmMWlIOXlMQkJRWDRlaHJWTGtIcjc5X0ZxNWZzSDZNeld0RFFRY3d3RFAwcHhRejlQcUtfYVIwRVg2R2w3Z254UUM1N2cxNzR6OHZIZWpmZw?oc=5",
+   "data": "2026-11-26T09:32:29+00:00"
   },
   {
    "titulo": "Governo prorroga subsídio de R$ 2,12 ao diesel por mais 30 dias",
@@ -207,15 +219,15 @@
    "data": "2026-11-26T08:00:00+00:00"
   },
   {
-   "titulo": "Rio Grande do Norte tem terceira pior cobertura de coleta seletiva do Nordeste; apenas 41 municípios oferecem o serviço",
-   "fonte": "Natal em Foco",
-   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOWnlQY1d6MEFZOGFYcWM2ZDZsdFl6eWw4V0doQ0h6cGg3N0lBdmZ6QktPYjNUcnZLa0pVVjJqSnpHUmEtQWYtNnd2Mmd5a1ZHNThuTVlJZC1lY0dHODgxN19pclJXVmpFdTVzaFJ6dG9CUEFuVG93TnQ3cEIwRWJrSk5URTk5MVkwUXJ1ZWJ5T1kyNEdyVjQzRWxBWk51aXNCN3Zzb0wyWTh0TExiSEtEdTZ4bHdjVFJHRG9xQTRST3pjSUJpSExLZ3RDaXZCX0oxNHJ2YUJxVzQ1bW5fZ0thMWtjLWc0Q0d4UGhobXFJbjg?oc=5",
-   "data": "2026-11-26T08:00:00+00:00"
-  },
-  {
    "titulo": "BR-040 terá ponto de descanso para caminhoneiros em Minas; veja onde",
    "fonte": "Rádio Itatiaia",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPa0ZwMlNKdkpYeGV1SEVpYWJ3UGdpcU5hbGVSUEJfbGI3UmhwVHlRZW1WWjhxZDdSVTBySVRWbkdobUNZY3hIRmJNakVHZ0YxdWdSY3JVazRqYk4yWVhmLWx6S3ZkaG5jbkx3TFFyd21jVkxabDdONVhXT1FHUFcybUVxNXB1RW4zd29SQ2V0SS1qdndLTU5BZzQzWFoxT3FRc3lLelBYeTA4bDk0LUpKd0Nma0U?oc=5",
+   "data": "2026-11-26T08:00:00+00:00"
+  },
+  {
+   "titulo": "Rio Grande do Norte tem terceira pior cobertura de coleta seletiva do Nordeste; apenas 41 municípios oferecem o serviço",
+   "fonte": "Natal em Foco",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOWnlQY1d6MEFZOGFYcWM2ZDZsdFl6eWw4V0doQ0h6cGg3N0lBdmZ6QktPYjNUcnZLa0pVVjJqSnpHUmEtQWYtNnd2Mmd5a1ZHNThuTVlJZC1lY0dHODgxN19pclJXVmpFdTVzaFJ6dG9CUEFuVG93TnQ3cEIwRWJrSk5URTk5MVkwUXJ1ZWJ5T1kyNEdyVjQzRWxBWk51aXNCN3Zzb0wyWTh0TExiSEtEdTZ4bHdjVFJHRG9xQTRST3pjSUJpSExLZ3RDaXZCX0oxNHJ2YUJxVzQ1bW5fZ0thMWtjLWc0Q0d4UGhobXFJbjg?oc=5",
    "data": "2026-11-26T08:00:00+00:00"
   },
   {
@@ -367,12 +379,6 @@
    "fonte": "ND Mais",
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdTVCM0VmS1dNa0RsZGZMcjlxSHFjN3I4czRIVGNRNmhjUUwxTnVoNWJBNDhQOHB1VVFCMW9VZ3U0OEdwbVVqNHNGbFpsRl91SXdQeHFUbm9mamZ0cWNfTmE3NXl1QVh5TC00YWtGSUNzVHA1M2xLNzZLSVp5M3N1YXZHaEJjTndYN0hWdnhvaw?oc=5",
    "data": "2026-11-23T08:00:00+00:00"
-  },
-  {
-   "titulo": "Caminhoneiros anunciam greve no RN a partir desta segunda-feira (23); paralisação pode afetar transporte de cargas",
-   "fonte": "Ponta Negra News",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQZlZHV2IzMVJGYWVFX1JwN1I5OTlqaG4xX210RmlxQlNlM3pMRjJkVG8tTjdIZ0hHcFU3Qlg4QWY3WkQzbS1LNHRDVmlWUFpmS1Ntck9sVFhVeGVfeTdlMm5xa2tUeGpZQWdwZjE4c3MxZG5heldWb3luazNSckJpZGc1QVdLa0pNVmEwS1VrQnEyREZRM0RpOGlxbzUtUXR4czRkVktxQXNKVVJLMmxVTndtTTFWMlVoVlZybVFfZ2hVbmxyeW5mcDdOYnVsQUYwMHpJWmNkM244dFA2T3VhMzlqV0pxM3ND0gHuAUFVX3lxTE9qQWpfU3Y0NE9nUWFtYkNvTUFhZ0g0RldaWUlDWVVqc1d4RUhpdHZ4b0FhRjdtSWVJMEM3SXo4aW5UVU90QVd2ZHBkZGxraEZOQ21YV0hBZ2hiOXp6N29UcENBRDRDa1NWOHQ3VS1pc0RIcGkxSFlXY1VNS1VDeG9pSldKdWJYNDBKQVRvYm9fbUMyUTZKYWVOMFN3V2Q2VjBEZ2pTQVBJU0hqTEhtcWRfckpBZUs5aXBrSmVISUxtS25tLUZNZUtyV3hjdG1KVTBqZzJ6bTl1dEo4a1NfNzl4WVh4ckJ1ODdVeGxBZ2c?oc=5",
-   "data": "2026-11-22T21:21:17+00:00"
   }
  ]
 }
