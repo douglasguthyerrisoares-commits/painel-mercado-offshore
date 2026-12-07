@@ -1,7 +1,13 @@
 {
- "atualizado": "2026-12-07T18:50:19Z",
+ "atualizado": "2026-12-07T19:50:29Z",
  "busca": "(greve OR paralisação OR paralisacao) (caminhoneiros OR \"transportadores autônomos\" OR CNTA OR Abrava OR CNTTL OR \"Sindicato dos caminhoneiros\") when:14d",
  "itens": [
+  {
+   "titulo": "Caminhoneiros ameaçam paralisação por conta de congestionamentos no acesso ao Porto de Santos",
+   "fonte": "THMais",
+   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNQ1FXVGJnUlRWZWY1UlIwQTh4cVVGajRkc1ZhZG1tbk01WTVsN1VBbm9Ka1hPNV9pc3JNTzZlMHhwSW85c3ItYXBjbVdIRVF4QklvcDJXanVTLWQwWkN4YkhFVmVZWVF6ZjRpSko3TFZzQ1A4VEMtcGNSZzgwOTUxSmdwdmFSYjFUeERDVVFFam42cElmVGNJR0NtWWluYzFNVDF0WmEwaEYyQWswcC1LTXFCRGJrWmhHVWFSUFlKWDVoY3ZRS19Ka0pSRldycXFnSW1FTFQyV196YzlNLS10UTdEUzNCRWdhZHp6V19Fc0UyVDV4eVhObTd0Q0xOdk91bEN3?oc=5",
+   "data": "2026-12-07T19:22:16+00:00"
+  },
   {
    "titulo": "Caminhoneiros ameaçam paralisação devido a congestionamentos no acesso ao Porto de Santos",
    "fonte": "Santa Portal",
@@ -25,12 +31,6 @@
    "fonte": "Estradas",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTUc4YjhLZEpsUDMzZUR4UzhqcjJJbVV0d3RJdWpPNUlITzJvN0ZIcWFBZFN4VUN4U0hIcllVc05KMjVCcThtaC1IT1hGNVRQN3Q3cGpJRGxyS3g5NW00SG84bjRmUkhPMjFkN05jbnNpRjVxSFM4NG51QmJWUGcwSFRFWk1hVUk2UVEwbEhoWHAwb3lS?oc=5",
    "data": "2026-12-07T15:33:27+00:00"
-  },
-  {
-   "titulo": "Ecovias Noroeste Paulista suspende temporariamente as obras de manutenção em suas rodovias",
-   "fonte": "Estradas",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbTVSMFhDeTJyS1hTcmowWUgzbHQ0VVJ6cGh1XzdKVGNCOU1pWTR3R1o0WlJGOU1BMDRaTkJuRFlfZkh2MXFMUjNJQkFEVWdTSURXTk9LcURHX0lGOVE1V3J6eFQySEhxYWR6aURjcVN1QS1Bcm5Ca0lqN215MzFpUmwtbTk1UktrdzNoTk1UWXd2UUt5Yk1OUTRzTWRzQnRRanJOY1RxTk1Lck04MDBDQklqa1FCUQ?oc=5",
-   "data": "2026-12-07T15:05:45+00:00"
   },
   {
    "titulo": "Operação Rodovida 2026/2027 é lançada com foco na fiscalização.",
@@ -67,12 +67,6 @@
    "fonte": "Estradas",
    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSVBDd1kzVDRidGpiNnRXc2xDN2szdzE5ZVJJWG9ZTmR4M1EzaWswaHJqUGZxUVJsdXhOaHdHRG56eWZCUTdDMDlheEV6enQ4YXdqSTN0d3ZrMjRzZGRSQ0NQeEpaY1FwM2gtOXp2d1B4QXpVSlBsTmJCMy00Uk5VWFF6dG52dUhneUlNUXJOM0pYVE1HTUxjY1dETlNkWkd3Zm5LU0NLbkxwLWFyb1lMNjZXU1AxSVZsZ2xBMGdTSmQwRUppaUJoaQ?oc=5",
    "data": "2026-12-06T15:45:09+00:00"
-  },
-  {
-   "titulo": "BMW e moto batem na SC-401, em Floripa, e motoqueiro morre; motorista foi multado por recursar teste de bafômetro",
-   "fonte": "Estradas",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPWnRNdzA0Q2U4b2htTDRZMDJscjRNNFdPNDd2NjBvLVVYUTVfcnI4cDE4MjlNYjRwUHJtSEZhSEF2ek5jTm5lV01sU085Mi16T0ptdWloUWtwSXdaV1BIMHJFbWoxODgxMkVndXp6ZFhjREM1RmU3V2dNLUZYS01uRi1wd0NRdmlJR0c1OVNkNkdpOFFVc1EtRnk2NVlraDZyYXJRRFBreFh4YTJmbnU3YWhwQVgtRWs0cG1QYXJhTHVrbm5EQTIyUzZ0UHBhVzZi?oc=5",
-   "data": "2026-12-06T14:10:32+00:00"
   },
   {
    "titulo": "Motoqueiro na contramão morre em colisão com carro na SC-467, em Ouro",
@@ -139,6 +133,12 @@
    "fonte": "Brasil do Trecho",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMWdiUE9zUWU3TFI5S3A4VllhVkF6QXRocmdTUjVsY056RjYxSTQtV2o2YzV6ZVhLSkd5ZG1ObzJUbTZEOVctWGNOSDdTVnJDZWtZSlpzUnQ2Y3hoTnF2NmVpUHpBd3JGYkpkNVNsTDJacHdPdFoyOHdXWWNIMmtUMHNZeWdfWXVPQzdJVk42ZnZBM2tqWUNrTVU1dw?oc=5",
    "data": "2026-12-04T13:36:17+00:00"
+  },
+  {
+   "titulo": "Veja quais dias evitar a Dutra (BR-116) no trecho da Serra das Araras(RJ)",
+   "fonte": "Estradas",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbFFvYWJXTVVvVm9lU2NUUkZNM2c4SzJzcXhtaEFFZlhCVmxocVB1UmdhREdqeHQ1UkhNVGxKN2E3RHVGdHlMOTk5T0dpLWhFMUZfVzJ0RUc5ZUVhWmZxVU9tRVdueFp1d2RpLVgtSDVWYmlWV2RqcHdXRzhWMkxtTUxvR3k4czRpSlNZN19GeXlhYjhJTGNMUG5n?oc=5",
+   "data": "2026-12-04T03:18:07+00:00"
   },
   {
    "titulo": "Nenhum direito a menos: Todo apoio à greve dos rodoviários de Vitória",
