@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-07T02:27:56Z",
+ "atualizado": "2026-12-07T02:50:05Z",
  "busca": "(greve OR paralisação OR paralisacao) (caminhoneiros OR \"transportadores autônomos\" OR CNTA OR Abrava OR CNTTL OR \"Sindicato dos caminhoneiros\") when:14d",
  "itens": [
   {
@@ -117,12 +117,6 @@
    "data": "2026-12-01T11:56:34+00:00"
   },
   {
-   "titulo": "Caminhoneiro virou ouro para transportadoras garimparem profissionais em todo o Brasil",
-   "fonte": "Brasil do Trecho",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOb2VhZXJTQWhlWEpxLXdUR2s5aUtubGFNUlNtZlpvTGoyajQ0aUVRQzNlMzFuY3RBd2E4MG9OelB5cVFzQ0lYOHRmWVEtNmRBRzRuRWJMU3hIUUR3Y0RzMlVTQnVzWEgwSXMzNElwV05kZ1VnWVNMdmxqYV9DdU91OGpIZWdfQ183RUJIMA?oc=5",
-   "data": "2026-12-01T11:26:00+00:00"
-  },
-  {
    "titulo": "Convenção 193: motoristas e entregadores farão ação nas redes nesta terça-feira (1º)",
    "fonte": "Confederação Nacional Dos Trabalhadores Em Transportes e Logística",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMDZtcGFEOUozbmpOQXlnd3pQSUZyX0pxVW9DLTF2al9ta01jVC0xTi10X0lUTEtsaVFoQTNBX0FWQy1KaEkxc1JSQmR1OUpxWkVMVWFGN3RhV2ZxS2VkdnB5WFpMSVFndjFQMFJGTnh1OVpxcFNld0hkcnkyN0ZXOGNRZ3dVUEtvNzY3TE5HNUtiX0MwNndoRy16R1pOSFZhWlJsSmk4VWlsMnQ5bE1pVnVPZVVwUQ?oc=5",
@@ -189,27 +183,21 @@
    "data": "2026-11-26T14:02:41+00:00"
   },
   {
-   "titulo": "BR-153/GO recebe serviços de drenagem na região de Itumbiara",
-   "fonte": "Estradas",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQYTJNWTRfUTdLb2FqTmJNUG9wY3BVVHVLR1MxTWgxanBQUldQNjJHRUNqNTQ2Sm52Z2UzenhrOGx6NHBVNHNreDhsN3lpZ0VOMGZ0OXZNZ0NRMEhpZmIwVHllZk0wbXZkMnZpeEVaMkFRMHhtZVVVcW5sdHkyd3lDSU9qb1YtUHUtck95YzJ3?oc=5",
-   "data": "2026-11-26T12:37:16+00:00"
-  },
-  {
    "titulo": "Contorno Norte de Curitiba chega a 80% da duplicação, com três viadutos já em uso",
    "fonte": "Brasil do Trecho",
    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5faEJOU01GVmpfT1EtcWQ5enRUeW55NUx3clozTEk3SFhhTFVOQUVmMWlIOXlMQkJRWDRlaHJWTGtIcjc5X0ZxNWZzSDZNeld0RFFRY3d3RFAwcHhRejlQcUtfYVIwRVg2R2w3Z254UUM1N2cxNzR6OHZIZWpmZw?oc=5",
    "data": "2026-11-26T09:32:29+00:00"
   },
   {
-   "titulo": "Governo prorroga subsídio de R$ 2,12 ao diesel por mais 30 dias",
-   "fonte": "Agência Brasil",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORlg1NEsyOUhJOVdIUWhkUWh5RFhjdGVfcndyTl9Wa1hhNkYwbm9GdHliSUhLc3Nac0Q4T1JUalRSbmZXcDZYcTlUY3hEM1JCYzl5VWhaeEl3cjg5eTJmZktLcUF6U1hBUXVCWEFxMEhyNVFndkVDUXNfaTY2dlVwMzhKUmh2ZG9xSGJGRWJoMnlpUE1sU081NEF5WUxad0k0a3JxdHpUSzhZOWY1eWphR3BWQnM5TXpyVHhv?oc=5",
-   "data": "2026-11-26T08:00:00+00:00"
-  },
-  {
    "titulo": "Caminhoneiros e patrões não chagam a acordo; greve segue suspensa por decisão judicial",
    "fonte": "G1",
    "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQZDlaQ0xhYUhHX3p6NXVxM2JzdVg1WHBETUt4dXY0R0V6SERHcTh2TUtXY29YX2g0OVRPLUsyTHlaUm04RVpxUExiZFhGRVNDUDhkNFplM18tQ20wUkFyb2tybWVjQmtTLVRfREFmX1ZJcWpiSFRCS1c1ZzZneGRnMHMzZWJYMG1HSThWMnh3QmsxUmZLRUEwZnRyOXVTWVpUY0tPTUFlYm93QzhUM3Y4RUhpQ1JXbzRDMUhkUjFjcWNUZ1JMNlFGVWtFU2ZYb05fLVZJTXp0cjA0dXB5YVpKSGhsRDVncHJlajZldnkwSkJPbGhMeUdiYkItVUlqNGZj0gGPAkFVX3lxTE82N0hKZHdrRjFwZk13c3lxT3RzbGlpU0QxY3M0bjY1d2xTcXpCWFd0M19NLTlobWh3QjltdHhGZXVoNWZlZHk3dzFBWFQzcmExSzdmYU1kR0ZvN1ptMnBtUS1CbUg5RE8xeVlsak9VVTdaMm9QMGpRRVNSUUYtM2kyZW9makcteFFyOHZDSjFwcGdqMlExS2VBcXY0UUdqLXR5SFRld3E1dlJYdEs2bXgyYWtfUXFEd3BxRHRXS052RW14dXphWnJOWEJMVEx3cUVKOGc2aFZkekg2amZwNXExSUtZdmNwNURUUGdTbndGd0U4dFhkZG9PNzRQa1NKTnE0VTJ4OC1RcGhKQ29ZMVk?oc=5",
+   "data": "2026-11-26T08:00:00+00:00"
+  },
+  {
+   "titulo": "Governo prorroga subsídio de R$ 2,12 ao diesel por mais 30 dias",
+   "fonte": "Agência Brasil",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORlg1NEsyOUhJOVdIUWhkUWh5RFhjdGVfcndyTl9Wa1hhNkYwbm9GdHliSUhLc3Nac0Q4T1JUalRSbmZXcDZYcTlUY3hEM1JCYzl5VWhaeEl3cjg5eTJmZktLcUF6U1hBUXVCWEFxMEhyNVFndkVDUXNfaTY2dlVwMzhKUmh2ZG9xSGJGRWJoMnlpUE1sU081NEF5WUxad0k0a3JxdHpUSzhZOWY1eWphR3BWQnM5TXpyVHhv?oc=5",
    "data": "2026-11-26T08:00:00+00:00"
   },
   {
@@ -225,15 +213,15 @@
    "data": "2026-11-26T08:00:00+00:00"
   },
   {
-   "titulo": "Rio Grande do Norte tem terceira pior cobertura de coleta seletiva do Nordeste; apenas 41 municípios oferecem o serviço",
-   "fonte": "Natal em Foco",
-   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOWnlQY1d6MEFZOGFYcWM2ZDZsdFl6eWw4V0doQ0h6cGg3N0lBdmZ6QktPYjNUcnZLa0pVVjJqSnpHUmEtQWYtNnd2Mmd5a1ZHNThuTVlJZC1lY0dHODgxN19pclJXVmpFdTVzaFJ6dG9CUEFuVG93TnQ3cEIwRWJrSk5URTk5MVkwUXJ1ZWJ5T1kyNEdyVjQzRWxBWk51aXNCN3Zzb0wyWTh0TExiSEtEdTZ4bHdjVFJHRG9xQTRST3pjSUJpSExLZ3RDaXZCX0oxNHJ2YUJxVzQ1bW5fZ0thMWtjLWc0Q0d4UGhobXFJbjg?oc=5",
-   "data": "2026-11-26T08:00:00+00:00"
-  },
-  {
    "titulo": "BR-040 terá ponto de descanso para caminhoneiros em Minas; veja onde",
    "fonte": "Rádio Itatiaia",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPa0ZwMlNKdkpYeGV1SEVpYWJ3UGdpcU5hbGVSUEJfbGI3UmhwVHlRZW1WWjhxZDdSVTBySVRWbkdobUNZY3hIRmJNakVHZ0YxdWdSY3JVazRqYk4yWVhmLWx6S3ZkaG5jbkx3TFFyd21jVkxabDdONVhXT1FHUFcybUVxNXB1RW4zd29SQ2V0SS1qdndLTU5BZzQzWFoxT3FRc3lLelBYeTA4bDk0LUpKd0Nma0U?oc=5",
+   "data": "2026-11-26T08:00:00+00:00"
+  },
+  {
+   "titulo": "Rio Grande do Norte tem terceira pior cobertura de coleta seletiva do Nordeste; apenas 41 municípios oferecem o serviço",
+   "fonte": "Natal em Foco",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOWnlQY1d6MEFZOGFYcWM2ZDZsdFl6eWw4V0doQ0h6cGg3N0lBdmZ6QktPYjNUcnZLa0pVVjJqSnpHUmEtQWYtNnd2Mmd5a1ZHNThuTVlJZC1lY0dHODgxN19pclJXVmpFdTVzaFJ6dG9CUEFuVG93TnQ3cEIwRWJrSk5URTk5MVkwUXJ1ZWJ5T1kyNEdyVjQzRWxBWk51aXNCN3Zzb0wyWTh0TExiSEtEdTZ4bHdjVFJHRG9xQTRST3pjSUJpSExLZ3RDaXZCX0oxNHJ2YUJxVzQ1bW5fZ0thMWtjLWc0Q0d4UGhobXFJbjg?oc=5",
    "data": "2026-11-26T08:00:00+00:00"
   },
   {
@@ -241,6 +229,12 @@
    "fonte": "Portal 98 FM Natal",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWTFEcHhJVkE3bGhRQnZWTzZBX1h2YjdvaGJ6ZUc0Ung3ZTkxeWdlc2p5c2s3MERGZHBwQTRSS1RYOGJmSG1TNDA1YXAtTXJsbGgzMmtpamluY2Y2c09mOHQ2bTVZOTUzdGJzWTl2THpoTThPNVBpU1lVRnlEU2tIUF9vWlpqV2tUbGhvWHJvV2xrOW9oRmtxNmh0Mm9ubmdUSGtYOEFmUkcwOUtwYUdjOXB4Rk1ObGM?oc=5",
    "data": "2026-11-25T17:21:00+00:00"
+  },
+  {
+   "titulo": "Caminhoneiros suspendem greve no RN",
+   "fonte": "G1",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOa01WOHh0RFNpTkdDSFhQem1fblhVWXZOU0pqYkNJWE8zRXljTlpKUThvNFN4T1ZTRFVsZVRxdkRZbFFoVGM1Z1ZLenFiUHloMjNvMWcwV0pHNmxlSFd1UkkyVnlQZEw4MUphRzNwcXhvVkRWT0x5WUs4ejhLaFNQVEp4cTNfdzY1UHpoWDFWQURGNmNsamxTQlc0b25hU0xWNDFTeW56Vlg1bUFFcVMyaWZZTUt4WXhwRUdGY1NR0gHMAUFVX3lxTFBUaWZnZGVYdnBGUFdxNnRRcGNfUFVIWEtGUFJoQXJ5ekg4WEphdmpBVXAtYnBzeU9MVUdCSjAyNHdzajRUVkMxS3R3TDhmMmNSOXhIMXZvMzAzU3NVRTZuUEY2RHQ0dWV3cDFXQ0gwaWQ1VHNYMTg0QTBud2ZiNzVQOWM2SURXbEpwa2hITTZ3X1ZhcERyS0ZKaWZEOTJlTzVqTmFYejhqUFp4cm5VV1QxaDlLdS1TcUM3dTY5YkJ4V2pQUlVJUXdZejF1Vw?oc=5",
+   "data": "2026-11-25T16:49:41+00:00"
   },
   {
    "titulo": "Caminhoneiros suspendem greve no RN até audiência de conciliação",
@@ -273,15 +267,15 @@
    "data": "2026-11-25T09:27:19+00:00"
   },
   {
-   "titulo": "Greve dos caminhoneiros no RN é suspensa até audiência desta quinta (26)",
-   "fonte": "Tribuna do Norte",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSWt6X2RxTjVXNzc4b011ak02QkQyTUlGalZIYS0xd2Z5SnVJaVkwakJudUVkUERjN2sxWWRteUdLY1JMUnhWOW1QeFJqQVk5MUh1b3NYQlcxYU5nRThad0oteHNxaGdvaHA1OGI4RTV2V1FtUms2XzZKaWxzSTFDdTgtOGR4d1BlSjRhRUFUNmNPS3Y3TXlkNWNnQlVxU09kb0hBRHZwOHJfcWwzSFhtSmlDUUwxZzduRm1OckxB?oc=5",
-   "data": "2026-11-25T08:00:00+00:00"
-  },
-  {
    "titulo": "Caminhoneiros suspendem greve no Rio Grande do Norte",
    "fonte": "G1",
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNeGluVkFEVlo3dDBaMkEzbnF5WExhLW1PNkFjb2ctMmEyQ1BFenkxSTBnSExienFFZTB3MFFoT25vVkliWmdXYkFkdGg5XzVKWTJnSjZQeEJ5cTBRckJZSmtra0NUZXVIRUNTLUJBZ014aV91ZVZ2QjJYQ0JFSTM2QlVHdmlJczRxTVZFa09SVnZ3aWRJWG9pWncyNmhpZU42Ti1QbmtkWTAxTXBub2txclZhU2M5eGNnTUc5SENR0gHMAUFVX3lxTFBSWWw2UVB2X09mLVZzNDNEdV96NV90OGZSWUxHR2ltV2otRlVSdmFHLW4tdEJMbjRCZTlvSmJtSmt2ZVI4V0JsYVA1azF6Y0RteTA4OHNoSG5fNGRvck83Q2Q5ZjBpS2NfbmRaRGRuaG5ia05NVHZMNk92THZaQ0RCLUJyOUFsMks4b2lPRHp0M1lGdHJQeFhnNnFPTG96REU1Wlc2R2xuX2ZoRThYM0ZlUExsWW9Oa3JlV0NZNkRNdXF5TWxRS1lFV245Uw?oc=5",
+   "data": "2026-11-25T08:00:00+00:00"
+  },
+  {
+   "titulo": "Greve dos caminhoneiros no RN é suspensa até audiência desta quinta (26)",
+   "fonte": "Tribuna do Norte",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSWt6X2RxTjVXNzc4b011ak02QkQyTUlGalZIYS0xd2Z5SnVJaVkwakJudUVkUERjN2sxWWRteUdLY1JMUnhWOW1QeFJqQVk5MUh1b3NYQlcxYU5nRThad0oteHNxaGdvaHA1OGI4RTV2V1FtUms2XzZKaWxzSTFDdTgtOGR4d1BlSjRhRUFUNmNPS3Y3TXlkNWNnQlVxU09kb0hBRHZwOHJfcWwzSFhtSmlDUUwxZzduRm1OckxB?oc=5",
    "data": "2026-11-25T08:00:00+00:00"
   },
   {
@@ -315,6 +309,12 @@
    "data": "2026-11-24T08:00:00+00:00"
   },
   {
+   "titulo": "Segundo dia da greve dos caminhoneiros no RN",
+   "fonte": "G1",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOS1ltUS1LME5ZTGJ5Q3dnTEgyYzhzbWZPRko4ckpWeTFrdGw3Ny1VWVRwaUE4UEhtWWRwU21XMnlBaTJ1N0xNQ1lQdGkwRTRJN25pQ0k0Yks1d3VKYmlBTThFbW1hMU1sSzdvYWltNXZNOTFRZG5UcnQ3amtqamFqTVZfMTVvNV9XMEpLTjdSekltelZRZl82T1dCcGItUldTM1RCT2xTRWJPNTA0MWhLTzF6dHJ6cHhoUUg4cVVEcERDS25aOHlfWUN30gHYAUFVX3lxTE9uZWNId1Iyc3FjRnRRZVFnRGlJWXRVcWpESjJENGpYTV9wcVFNTGNGeWdYWl9FRVhvcGdXd2tPZ2g3M2x1c1dJcUVlV1lWdGplSUc2LVJiQV9CTmJ4Tk9hMnF6WkQxNEp1R1BVWDQyNks3QTVwLTgtUUstdTdLalI1bzFScXFnVlZyZVBsRDYzSkY5Ym1pMzFBVWVOMXhqV0k0eVNvRWRaRzF6RmdGcURGWnhXYVhkTDdUTV9mem5Gb2x5QkgzWkkyU242bnl2VVZGcV9zUHVGcg?oc=5",
+   "data": "2026-11-24T08:00:00+00:00"
+  },
+  {
    "titulo": "Greve dos caminhoneiros no RN",
    "fonte": "G1",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTFBxM215bm55TmNnamxpdUdQd3FCQUJJTXY0UmQ3TjJGbnRyMndfZGZGUDBpTUNPei02cC05SWhaMDFkbnVnM1djZzBMamdGUkFkd0lIMTBJa3NlWHJzZDlNcl9aOFFkS1pac292SjI1LWxXZk1LY3NGTW9FcGFlTWdnR3psZzFlWlVTbGd1TFphSFhnZE1QSzNZOHNmNTV6ZHlrZmdnWGJscEVzMnFxTmVHMlZ6d9IBxAFBVV95cUxQdE5RcElrNEdIbkI5MTRtRi14bEE4eTVLaXFDNVBYYWRzMDFBX1Y3a0lNbkNieUh3dThqakhsclBMWW9KQWVPQ1JUXzc4WjBhUmNRWWVGYnVKVTJvY1dHLVFrSW9KQ19qY0VOMlEyOGFlSC0ybk9IRU54UFYwUHowRkFvU2lkVzVKTjR0QXhHSUtWS3N3eXc5SmRKa0RPY2pnVGVPeUlyQXB1eE9RR3c3cXM0QWQzTzBEQzNvallZNnh1T0s3?oc=5",
@@ -331,12 +331,6 @@
    "fonte": "www.gov.br",
    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOVmpJdHJYbUdXS2plaWhWaV9aRUhPSTVIZmlXQndQZExyM2pQOVRSU3FkWEpwQkphNmtOM3laQk1ZdEFkenFwaDNfaFF5N01wRnhzdUxNam9vRnZ5UVBNOV9tcVU4ZGRSc0ZJSkhadUtQWE1DWmlHVnl2Rm5oXzA0MzExRHR1LUdVVGhvaXZ0S0JLZWJIZ3ZScGdaOFktT1BucS1QaGlpWXFaYXJVWE1RVHNzMXNYV3d0ZnpWMFRnNUV1WGJ0M3FLUzRIVGJ5cW5MR3BlOEVrbDhXUzJhb1NPcjVR?oc=5",
    "data": "2026-11-23T15:02:28+00:00"
-  },
-  {
-   "titulo": "Paralisação dos caminhoneiros no RN",
-   "fonte": "G1",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcjBLR0tyQWZ3X0hWYzFKX1BxTlRZYllyNS1RbVNxSi03bDV2VERXWWVfUDIwS0hxZnBhR3hqM2Q4UHJPc1hvMTdMM3NPRTdYS2xlYVNlUDhFSFVHRXR3blZYR2tRMWhEUk1SY0ZiUUtSWHhQWk9SZXEwTmtiS2FvcXJ1RUhHQWtTeUNnbllXNEZaUnRzd044dVdFM2UyZnJXMDdrSUxqU0lVeTJQYTktN3ZoME9iZzRwemfSAcgBQVVfeXFMUHlDbDFCVXNNeWRhOXF6bVllY242OUp5Z3ZxYy1HaXpjMDhOVXE2TmRVcjU4cl9aMm5LaUgwZDdYZUZuMzk2ZGFLdVJlREpuckNuMWljdS1VOVJYbmQwZjEzaFJXdmVjN2tBNENYZFVRZDhsNTFGbUY0WlEzcEkyTDF0R0htQV9lMVNiemlSZ2FKZ2trZnhOUWk5a016TjhHVWM5dlRvME4wS0k2ZmYxeFFMMDBnVlVkajQwNkNmNGs4RTZnU0lXQXo?oc=5",
-   "data": "2026-11-23T14:20:38+00:00"
   },
   {
    "titulo": "Caminhoneiros iniciam greve por tempo indeterminado nesta segunda-feira no RN",
