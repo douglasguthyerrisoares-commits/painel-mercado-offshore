@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-08T16:50:20Z",
+ "atualizado": "2026-12-08T17:20:32Z",
  "busca": "(greve OR paralisação OR paralisacao) (caminhoneiros OR \"transportadores autônomos\" OR CNTA OR Abrava OR CNTTL OR \"Sindicato dos caminhoneiros\") when:14d",
  "itens": [
   {
@@ -201,12 +201,6 @@
    "data": "2026-11-29T20:59:21+00:00"
   },
   {
-   "titulo": "#Chapada: Posto Santa Helena completa 30 anos de história e se consolida como referência para viajantes na BR-242 em Itaberaba",
-   "fonte": "Jornal da Chapada",
-   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOd1dDLTJ5VkZYQ09PNVIyUW5mU3BrSTd6blhBaHc1UUNSaGR6REt1OTVsLTMwNm5pRFl3dzV0Q1hUOHNQazYtUzNOY0FhVnNqY0Rsbms4dWFnTkxDUkc4MlpxWUFqNkVGQmtCZGhrN1FZRXRoNjBhS3VyWmVJRFNiX0NNUGxrcUlNTUxFRXRxXzF3UElZWHpOUVlCZ05mclRYVndXanZhQ1FNakQ5VG41TlNDRER1Q0lyNU9hNFM5aHI0ZkY1QUVQX3Z5VjA4QVVfV2pVOUN2V2U3R1lQYVdyNExfYWdKSWh1VEdLeDFiWk1vXzI4LXdEb2VPRdIBgAJBVV95cUxQdk4wTFVZbXN2REhZSVRtZDBZbXFheVN5YWZiRmZPNC1qQmdDTk84REJoZzRjLWNkdlFqY0h6UnY4Y2lKcVhqazFscEtJRGJRdl9rMm5YZUt3RUZqRFpLLTA4VnJ4VDhDcVg5WEpCVDhtZ2J3ZkthbXlBLWVrZ00xd1I2MDNCYXV6UFBHdmlHMURRWkNfWFhUYUhJYUZadjU2RGZTX0h4ZlV2U0dIWmhlcDdTRUpZekhCOUxYYlMtOWRCaVZLSjlheUxHODBtdThtSmYyRkpaRlhkUk10YWhiek54TEdpakZZR0RtSEZPOVAtMF9jd1dFY3VNNGFwVkFt?oc=5",
-   "data": "2026-11-29T19:35:08+00:00"
-  },
-  {
    "titulo": "5x2 JÁ: Rodoviários de Sorocaba e Votorantim aprovam greve pelo cumprimento da lei",
    "fonte": "Confederação Nacional Dos Trabalhadores Em Transportes e Logística",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZjdYQWxyUGJEd1N5NkJhb3FSNk56OFlPSC0zdVU1UUxSWnhRMlU4WWdFa20za19TWmhXLWd2bndIY1VSaF91aW90Ul9xd1lNWWxlU00wcHhYZ3VYeHNjSWVYX09OWEFPMTNJZzJwYjlEUFpudk9QUGd4SjAyV1BUWnZPNDhtM3RtMWtkQ05OckU0d1BwVVJOVDY5LU9ST3NHOUVMSkN0eUg0LVNXN2FHLW1XcFlXSFk?oc=5",
@@ -339,6 +333,12 @@
    "data": "2026-11-25T08:00:00+00:00"
   },
   {
+   "titulo": "Caminhoneiros suspendem greve no RN",
+   "fonte": "G1",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOa01WOHh0RFNpTkdDSFhQem1fblhVWXZOU0pqYkNJWE8zRXljTlpKUThvNFN4T1ZTRFVsZVRxdkRZbFFoVGM1Z1ZLenFiUHloMjNvMWcwV0pHNmxlSFd1UkkyVnlQZEw4MUphRzNwcXhvVkRWT0x5WUs4ejhLaFNQVEp4cTNfdzY1UHpoWDFWQURGNmNsamxTQlc0b25hU0xWNDFTeW56Vlg1bUFFcVMyaWZZTUt4WXhwRUdGY1NR0gHMAUFVX3lxTFBUaWZnZGVYdnBGUFdxNnRRcGNfUFVIWEtGUFJoQXJ5ekg4WEphdmpBVXAtYnBzeU9MVUdCSjAyNHdzajRUVkMxS3R3TDhmMmNSOXhIMXZvMzAzU3NVRTZuUEY2RHQ0dWV3cDFXQ0gwaWQ1VHNYMTg0QTBud2ZiNzVQOWM2SURXbEpwa2hITTZ3X1ZhcERyS0ZKaWZEOTJlTzVqTmFYejhqUFp4cm5VV1QxaDlLdS1TcUM3dTY5YkJ4V2pQUlVJUXdZejF1Vw?oc=5",
+   "data": "2026-11-25T08:00:00+00:00"
+  },
+  {
    "titulo": "Greve dos caminhoneiros no RN continua",
    "fonte": "G1",
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUDVZVjNnUzJoSmVoQ053MmhYZnA2RURyQ2lhdWxTRy1ucjZtSzMyRzRaOEU1MXFQVlppVW44MUVGUll1LTl5cVhRd0NWaTRMd0JjdWp0dTk5aUY4bGgwVjFKam5uX2NKYUtYcy1EOWhhSEl3ajFaQjEya0xybGRvRFBsQVQ4VHp1OFZtclJ0VWNZaEdvdm9OZjY3T1FNZTU4WWtacjUyMWU1Q2ZQUkkwb0dxMzAwb24wQkw4RkFn0gHMAUFVX3lxTE5pZkk4dUFaX0pxbHNkMTd5SjFzWXMtY293SDMzWlo2YVZPVGVTMVhTcXFpVzJZWVhqcDBPbjQzbTllWDVqVHliNHR6VDU2ZjhkZzdQWTYwR3ZlblZObGpOTFdOU2l3Ujdzd2dHRGRnR29hVVVwQW5KbUp2bnoxMk9tcnhxVTc5Sk83ZjF3U1FfN0dvYUdRdWNrVWVxR0tWX3RNVV9OTU9ZdlFuSnppYWhEMTJRaG42ZXh0SEVMaEFOc3Fjc3VPMDRzRk1TYg?oc=5",
@@ -359,7 +359,7 @@
   {
    "titulo": "Paralisação de caminhoneiros continua no RN e afeta transporte de combustíveis",
    "fonte": "Grande Ponto",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNX1A5OHZWQ2o5X0ZXMGdLTDlQZEhyNmtiS0o0aW41WDF3TFl0eW1sTlNlWHU5YWNGVGtqbjlWY3FoN19SZ1kxX0NYVmJEbFNlTTVlZjBhRjF3bjVYVmlWOEJFcHM1eGRQUEJiMEJkVFI0eTdsNFpvZWdrOWFOckNFOUhyZ1NRRWlLaENIY1RUbldoamprSDNPbE5hT2R3NXhaenlyNy1MR0dZMkFCdDVxRGxfSQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVWFmMGVDQ2dySEZjejFNN3RrS2tfMi00OU9zUHVhSWxSMU1aS2JiQ2pWVzZSU3hocGUxTEhjOGladlFtbFplbGR5UUFsT1FzajVLOFpWc1pIN194SFNTMXhBOC1jRGJZU3hqSWZhREtBLUxYOFY5US02bjBnWjVpeWJITThkX2ZMUGdkaUxnRzctajNhOFp4RmJrSEV2djZpQUM4SmMxSzFLRnN2ZndmbFdpR2JkQWtp?oc=5",
    "data": "2026-11-24T17:22:00+00:00"
   }
  ]
