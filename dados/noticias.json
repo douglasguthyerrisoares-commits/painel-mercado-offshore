@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-08T06:20:19Z",
+ "atualizado": "2026-12-08T06:50:21Z",
  "busca": "(greve OR paralisação OR paralisacao) (caminhoneiros OR \"transportadores autônomos\" OR CNTA OR Abrava OR CNTTL OR \"Sindicato dos caminhoneiros\") when:14d",
  "itens": [
   {
@@ -69,18 +69,6 @@
    "data": "2026-12-06T18:03:40+00:00"
   },
   {
-   "titulo": "Motoqueiro na contramão morre ao colidir de frente com SUV na Imigrantes, em Diadema (SP)",
-   "fonte": "Estradas",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMG1FWUppMzR2aTIwVDhZNzkyUVFxNHdWUDhkS1dQVXZFcmNvMHFaNkZ1NHRoNy1XZDgtZmNTWldKb2xvZ3NfcHNHZVRDMXlobENkeVA4cHIyU3RtX09ZQmZNOUR6UnlQNG1hWEJiSmtsVHpPOElFeFVEbklWdmdhMGxPbWhabk9jV1ZDdDFDSGVxNi1mTmRJeHFDV3JtMGNINmtIOU9Cc2xYaWhnMDJ0Ng?oc=5",
-   "data": "2026-12-06T16:21:09+00:00"
-  },
-  {
-   "titulo": "Com metade das passarelas prevista só para 2027, obras na BR-101/SE avançam a passos lentos",
-   "fonte": "Estradas",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSVBDd1kzVDRidGpiNnRXc2xDN2szdzE5ZVJJWG9ZTmR4M1EzaWswaHJqUGZxUVJsdXhOaHdHRG56eWZCUTdDMDlheEV6enQ4YXdqSTN0d3ZrMjRzZGRSQ0NQeEpaY1FwM2gtOXp2d1B4QXpVSlBsTmJCMy00Uk5VWFF6dG52dUhneUlNUXJOM0pYVE1HTUxjY1dETlNkWkd3Zm5LU0NLbkxwLWFyb1lMNjZXU1AxSVZsZ2xBMGdTSmQwRUppaUJoaQ?oc=5",
-   "data": "2026-12-06T15:45:09+00:00"
-  },
-  {
    "titulo": "Antigamente, caminhoneiros eram mais respeitados nas estradas: o que mudou?",
    "fonte": "Brasil do Trecho",
    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9PNlc5elF1MEVKOFFRRUNPQy0zSkk5OWNfOXB5UzFnajEyTHNjR1BuQTgzZ2gyaDZQUTZfb2lqdVd5Z2FDanBGSmtWSlphRGQ2Y0QxVWJCN2tKVmRXLUxMQU42UzNQMUw4RUNJODlqdHFSSFl1UmFJMnNWNnpOQQ?oc=5",
@@ -123,10 +111,10 @@
    "data": "2026-12-05T04:00:06+00:00"
   },
   {
-   "titulo": "Tráfego na BR-163 será alterado para manutenção de passarela entre segunda e sexta-feira (7 a 11)",
-   "fonte": "Estradas",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNnd0ZDRldUtSNl9uVk5CWjZpY1hnbGhFTmk3NFpERzFpNy1UNTk0SE9RZXFudTFkZFB2MngxeFhmdUktU2lwVER5UC1WT3BiV0ZxSWRMUWF6WVJNUEtQbWhyREdmbHotMktFRFduT0tmMUhkeUpoNGV1TVpCRU9MRjVOUlh2cTZiT3FYQ1VVdFM0NWxnR2hKUDBQOGdwMndXTk56ZW5ZTzZOT1lna2ZxWDBhN09rZ3VyeHRQNg?oc=5",
-   "data": "2026-12-05T03:52:08+00:00"
+   "titulo": "Sindicato dos Rodoviários e empresas voltarão a se reunir em 7/12 sobre escala 5x2",
+   "fonte": "Confederação Nacional Dos Trabalhadores Em Transportes e Logística",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUnpBakJ4M2kzM0hhQ1psaVpMSXJ6THIya1UxOHV4SXhZWm02X0RETFRZX0plRFRnQkh3Q3NpVGZhMk9rLUZPc2hBTzlFWkRBa1p2NHFwUVY5WGVGclBiNG1qcHJOTGtQSDI1M0FvQ2dXeEZSMnBCZWhYakJocVhBb2E2MENkdXhRS1Q5T04zbmd6LUpCd3BOZG5rdkNlUVlhczRIbVRQMi1aNXdfLTlyT0VPM1RlTzhN?oc=5",
+   "data": "2026-12-04T22:22:55+00:00"
   },
   {
    "titulo": "Caminhoneiros estão desistindo da profissão no Brasil e 2027 pode agravar a falta de motoristas",
@@ -321,6 +309,12 @@
    "data": "2026-11-25T09:53:00+00:00"
   },
   {
+   "titulo": "Falta de caminhoneiros nos EUA faz empresa pagar até 40% a mais pelo transporte de cargas",
+   "fonte": "Brasil do Trecho",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE51TXRtV090amVCbnk0YjR4dWVnUDkzU0o4ZThHR0RzNDFHM3VrcERhYlhwdmtJYmNjbDlmZVJDRTlkSmotdUM2bEZrdHk0Y3k3RzM2Q2NQY2xhN2xwSjh3MklzWUdULUd4X0t5eUdmNA?oc=5",
+   "data": "2026-11-25T09:27:19+00:00"
+  },
+  {
    "titulo": "Caminhoneiros suspendem greve no Rio Grande do Norte",
    "fonte": "G1",
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNeGluVkFEVlo3dDBaMkEzbnF5WExhLW1PNkFjb2ctMmEyQ1BFenkxSTBnSExienFFZTB3MFFoT25vVkliWmdXYkFkdGg5XzVKWTJnSjZQeEJ5cTBRckJZSmtra0NUZXVIRUNTLUJBZ014aV91ZVZ2QjJYQ0JFSTM2QlVHdmlJczRxTVZFa09SVnZ3aWRJWG9pWncyNmhpZU42Ti1QbmtkWTAxTXBub2txclZhU2M5eGNnTUc5SENR0gHMAUFVX3lxTFBSWWw2UVB2X09mLVZzNDNEdV96NV90OGZSWUxHR2ltV2otRlVSdmFHLW4tdEJMbjRCZTlvSmJtSmt2ZVI4V0JsYVA1azF6Y0RteTA4OHNoSG5fNGRvck83Q2Q5ZjBpS2NfbmRaRGRuaG5ia05NVHZMNk92THZaQ0RCLUJyOUFsMks4b2lPRHp0M1lGdHJQeFhnNnFPTG96REU1Wlc2R2xuX2ZoRThYM0ZlUExsWW9Oa3JlV0NZNkRNdXF5TWxRS1lFV245Uw?oc=5",
@@ -347,7 +341,7 @@
   {
    "titulo": "Paralisação de caminhoneiros continua no RN e afeta transporte de combustíveis",
    "fonte": "Grande Ponto",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVWFmMGVDQ2dySEZjejFNN3RrS2tfMi00OU9zUHVhSWxSMU1aS2JiQ2pWVzZSU3hocGUxTEhjOGladlFtbFplbGR5UUFsT1FzajVLOFpWc1pIN194SFNTMXhBOC1jRGJZU3hqSWZhREtBLUxYOFY5US02bjBnWjVpeWJITThkX2ZMUGdkaUxnRzctajNhOFp4RmJrSEV2djZpQUM4SmMxSzFLRnN2ZndmbFdpR2JkQWtp?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNX1A5OHZWQ2o5X0ZXMGdLTDlQZEhyNmtiS0o0aW41WDF3TFl0eW1sTlNlWHU5YWNGVGtqbjlWY3FoN19SZ1kxX0NYVmJEbFNlTTVlZjBhRjF3bjVYVmlWOEJFcHM1eGRQUEJiMEJkVFI0eTdsNFpvZWdrOWFOckNFOUhyZ1NRRWlLaENIY1RUbldoamprSDNPbE5hT2R3NXhaenlyNy1MR0dZMkFCdDVxRGxfSQ?oc=5",
    "data": "2026-11-24T17:22:00+00:00"
   },
   {
