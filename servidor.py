@@ -72,9 +72,13 @@ def buscar_noticias():
 # o servidor baixa de novo a cada 6 h. Ler a planilha leva ~15 s; o resultado fica em disco.
 # Em 30/11/2026 a ANP mudou a pasta de ".../precos/" para ".../arquivos-precos/" (o link antigo dá 404).
 # Em 07/12/2026 a ANP voltou para ".../precos/" (".../arquivos-precos/" passou a dar 404; link conferido na página).
-# Se voltar a dar 404: abrir a página "Série histórica do levantamento de preços" da ANP e copiar o link "Estados".
-ANP_URL = ("https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/precos/"
-           "precos-revenda-e-de-distribuicao-combustiveis/shlp/semanal/semanal-estados-desde-2013.xlsx")
+# Por isso (08/12/2026) a leitura tenta as duas pastas, nesta ordem, e usa a primeira que responder.
+# Se as duas derem 404: abrir a página "Série histórica do levantamento de preços" da ANP, copiar o link
+# "Estados" e acrescentá-lo a ANP_URLS.
+_ANP_ARQ = "precos-revenda-e-de-distribuicao-combustiveis/shlp/semanal/semanal-estados-desde-2013.xlsx"
+_ANP_BASE = "https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/"
+ANP_URLS = [_ANP_BASE + "precos/" + _ANP_ARQ, _ANP_BASE + "arquivos-precos/" + _ANP_ARQ]
+ANP_URL = ANP_URLS[0]  # nome antigo, mantido para quem ainda o importa
 ANP_ESTADO, ANP_PRODUTO = "RIO DE JANEIRO", "OLEO DIESEL S10"
 DIESEL_SEG = 6 * 3600
 MONITOR = PASTA / "monitor"
@@ -85,9 +89,18 @@ _trava_diesel = threading.Lock()
 def _ler_anp():
     import io
     import openpyxl  # pip install openpyxl
-    req = urllib.request.Request(ANP_URL, headers={"User-Agent": "Mozilla/5.0 (painel-mercado-offshore)"})
-    with urllib.request.urlopen(req, timeout=120) as r:
-        wb = openpyxl.load_workbook(io.BytesIO(r.read()), read_only=True)
+    erros, conteudo, url_ok = [], None, None
+    for url in ANP_URLS:  # a ANP já trocou a pasta da planilha duas vezes; tenta cada endereço conhecido
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (painel-mercado-offshore)"})
+            with urllib.request.urlopen(req, timeout=120) as r:
+                conteudo, url_ok = r.read(), url
+            break
+        except Exception as e:
+            erros.append(f"{url} -> {e}")
+    if conteudo is None:
+        raise RuntimeError("ANP: nenhum endereço da planilha respondeu: " + " | ".join(erros))
+    wb = openpyxl.load_workbook(io.BytesIO(conteudo), read_only=True)
     ws = wb.worksheets[0]
     cab, serie = None, []
     for linha in ws.iter_rows(values_only=True):
@@ -108,7 +121,7 @@ def _ler_anp():
     if cab is None or not serie:
         raise ValueError("planilha da ANP mudou de formato: cabeçalho ou linhas do RJ não encontrados")
     serie.sort(key=lambda x: x["fim"])
-    return {"fonte": "ANP — Levantamento de Preços, semanal por estado", "url": ANP_URL,
+    return {"fonte": "ANP — Levantamento de Preços, semanal por estado", "url": url_ok,
             "estado": ANP_ESTADO, "produto": ANP_PRODUTO, "buscado": time.strftime("%Y-%m-%dT%H:%M:%S"),
             "quando": time.time(), "serie": serie[-60:]}
 
