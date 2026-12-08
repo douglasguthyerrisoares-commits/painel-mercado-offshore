@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-08T17:20:32Z",
+ "atualizado": "2026-12-08T17:50:21Z",
  "busca": "(greve OR paralisação OR paralisacao) (caminhoneiros OR \"transportadores autônomos\" OR CNTA OR Abrava OR CNTTL OR \"Sindicato dos caminhoneiros\") when:14d",
  "itens": [
   {
@@ -13,6 +13,12 @@
    "fonte": "JORNAL DA REGIÃO",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdl8tMXVpX1UwTVVFeFAtZzdhR2d5TDhGMC1lYlNqMlVkMVk5VDJqREl1SVdMdTJWYXhxSUZ4U045TUJWUFVTQ0c3MzJGY1BMNy1tVnduc0s2clhOc190OXJINUJMLUV6aFhWa2paNzBWcFJ0X3VFdm9oaEx6Mlh5ZS1odUswMkt0LTBIaGFkbF9jQWFQcVE?oc=5",
    "data": "2026-12-08T14:22:52+00:00"
+  },
+  {
+   "titulo": "Tradicional Coral nas Janelas começa nesta terça (08)",
+   "fonte": "JORNAL DA REGIÃO",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWEdsT2R5QmIyQ2V5NjBzczdYQnNmeDJQUXA0RERsX05MQ1RJVlFqZmFYaF9HOHJxN2Z6MXZMLUNPRnJKUmRXd1pkLTFZMXZacUU2N1FfbkZTVkczZG5wRVJyQkNQanpfSTM3ZllpT3Z2VXVIVXh6d1dxcHBmcWVHSEtueVhWeGFK?oc=5",
+   "data": "2026-12-08T14:21:25+00:00"
   },
   {
    "titulo": "BR-101/SC terá alça interditada no km 263, acesso a Paulo Lopes, até julho de 2027",
@@ -51,10 +57,22 @@
    "data": "2026-12-07T23:18:55+00:00"
   },
   {
+   "titulo": "Carreta trava no trevo do Quartel, em Jundiaí",
+   "fonte": "JORNAL DA REGIÃO",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0zWEp0Slo4YTlIVlVQZWJ4Qk5uaWZ1WnhEUkExaUxkc1dUZko5RzZTU0tuU3VOb0wwMDgyVGF5V2gtY3FLakExWTRvZkhsV0xVdDhNZjVyZVQ1V29PSnpkYXlkM19kVC1aMUpWMTZrczEwOV8zNHRoSGtoWGh4VEk?oc=5",
+   "data": "2026-12-07T22:31:44+00:00"
+  },
+  {
    "titulo": "Terça-feira terá chuvas e a instabilidade perde a força",
    "fonte": "JORNAL DA REGIÃO",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNOVhvUk55Si1sMkNyT2tudlBaa3FZTW5STnNtelVjXzZqdGN6UFVGYTF6dldTQkt5M1ZxcGZoQ1N6NTI4aUlqUGtJQ0s2eVdkcVQzbXZTRWlkS3dkbnA0bTdjdmE3bUt0cWRvTlVBQ3htc0tmQ003UGtPN0NpMm5POFV4SG9ONFcwellFRXZn?oc=5",
    "data": "2026-12-07T20:47:31+00:00"
+  },
+  {
+   "titulo": "Anhanguera-Bandeirantes terá obras e interdições entre os dias 7 e 13 de dezembro",
+   "fonte": "Estradas",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQd1JPbTFpX0tsY09pY0xMUFd5b3NfUklpbUJaREItcXdaMk8xRG5vTDVTZ0o0Vks3aEN6T3lFUENWLTlTZ25tbW9QRmxKM1lPeE53ZklqUG9oT1JHUjJYc1ZHRmpxZG52RnhCRlZkXzBmdVdSTjBua05HdzBtX3k1UmFOQW9yZ2U2VFhYSkp3NU1HaGctcmUzQXBTWlU4M1JGbWtBRWpQV2thQQ?oc=5",
+   "data": "2026-12-07T20:24:35+00:00"
   },
   {
    "titulo": "Contorno Norte de Caraguatatuba(SP) será bloqueado de terça até sexta-feira",
@@ -111,12 +129,6 @@
    "data": "2026-12-06T18:03:40+00:00"
   },
   {
-   "titulo": "Antigamente, caminhoneiros eram mais respeitados nas estradas: o que mudou?",
-   "fonte": "Brasil do Trecho",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9PNlc5elF1MEVKOFFRRUNPQy0zSkk5OWNfOXB5UzFnajEyTHNjR1BuQTgzZ2gyaDZQUTZfb2lqdVd5Z2FDanBGSmtWSlphRGQ2Y0QxVWJCN2tKVmRXLUxMQU42UzNQMUw4RUNJODlqdHFSSFl1UmFJMnNWNnpOQQ?oc=5",
-   "data": "2026-12-06T10:10:19+00:00"
-  },
-  {
    "titulo": "DER do Distrito Federal suspendeu automaticamente a CNH de 125 motoristas",
    "fonte": "Estradas",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWGswei05V0hIX01rRllmQVYzd2NOR09TS2xBdV84R3FfR2psUzBadXhLUTJrd3htUGkyNFo3NzhCMjdEM2Zic2hZZHNUNm91Q2lNM2xHX0FWaDBMS0tZZ2JiOXpaNlh4QXItanpGY3dUQUZVZEJMekJhT1FGTy1KeVN6dktyRmZkX3JtZ0FDVGFvMlhtaXJFZDU4NnZBUEU?oc=5",
@@ -151,6 +163,12 @@
    "fonte": "Estradas",
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcy0zaTg5SkpXVjFxVGlEaEwyaDYwZ0I4STROeUZTY0FWQjJ6UmdBS0oyeHRlUmRSdFN1WkN5VUkxYzVTMnVfbkJrUTVZUl9lLUxpZjNVcGh0NUYzSjU4ZlNkTHhvRDV2R21MN2p6bmdHTHVQMUdsMnVZUUVYNFMxZlpfQXBXY1ZWZ2xFdmdkMA?oc=5",
    "data": "2026-12-05T04:00:06+00:00"
+  },
+  {
+   "titulo": "BR-262 terá dez interdições, neste domingo (6), em Araxá (MG)",
+   "fonte": "Estradas",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZEc2Uk4xUHA3QXpJeWRBV0d0YWlDWkQ5VkJBLUNuSFlsNlBzXzJKLXVjeTJTdWNRYUxuQks2U2Q2RFZscFFrODBjTDZ1YW9nT3RBZUxDRzc3TjV6c1B0b0ZrTkpRaV9HTWlZRW1BdzZZUEF1LU8wamRRLWRPZjRIUk5KZW5ZVkE?oc=5",
+   "data": "2026-12-05T03:44:59+00:00"
   },
   {
    "titulo": "Sindicato dos Rodoviários e empresas voltarão a se reunir em 7/12 sobre escala 5x2",
@@ -285,15 +303,15 @@
    "data": "2026-11-26T08:00:00+00:00"
   },
   {
-   "titulo": "Rio Grande do Norte tem terceira pior cobertura de coleta seletiva do Nordeste; apenas 41 municípios oferecem o serviço",
-   "fonte": "Natal em Foco",
-   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOWnlQY1d6MEFZOGFYcWM2ZDZsdFl6eWw4V0doQ0h6cGg3N0lBdmZ6QktPYjNUcnZLa0pVVjJqSnpHUmEtQWYtNnd2Mmd5a1ZHNThuTVlJZC1lY0dHODgxN19pclJXVmpFdTVzaFJ6dG9CUEFuVG93TnQ3cEIwRWJrSk5URTk5MVkwUXJ1ZWJ5T1kyNEdyVjQzRWxBWk51aXNCN3Zzb0wyWTh0TExiSEtEdTZ4bHdjVFJHRG9xQTRST3pjSUJpSExLZ3RDaXZCX0oxNHJ2YUJxVzQ1bW5fZ0thMWtjLWc0Q0d4UGhobXFJbjg?oc=5",
-   "data": "2026-11-26T08:00:00+00:00"
-  },
-  {
    "titulo": "BR-040 terá ponto de descanso para caminhoneiros em Minas; veja onde",
    "fonte": "Rádio Itatiaia",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPa0ZwMlNKdkpYeGV1SEVpYWJ3UGdpcU5hbGVSUEJfbGI3UmhwVHlRZW1WWjhxZDdSVTBySVRWbkdobUNZY3hIRmJNakVHZ0YxdWdSY3JVazRqYk4yWVhmLWx6S3ZkaG5jbkx3TFFyd21jVkxabDdONVhXT1FHUFcybUVxNXB1RW4zd29SQ2V0SS1qdndLTU5BZzQzWFoxT3FRc3lLelBYeTA4bDk0LUpKd0Nma0U?oc=5",
+   "data": "2026-11-26T08:00:00+00:00"
+  },
+  {
+   "titulo": "Rio Grande do Norte tem terceira pior cobertura de coleta seletiva do Nordeste; apenas 41 municípios oferecem o serviço",
+   "fonte": "Natal em Foco",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOWnlQY1d6MEFZOGFYcWM2ZDZsdFl6eWw4V0doQ0h6cGg3N0lBdmZ6QktPYjNUcnZLa0pVVjJqSnpHUmEtQWYtNnd2Mmd5a1ZHNThuTVlJZC1lY0dHODgxN19pclJXVmpFdTVzaFJ6dG9CUEFuVG93TnQ3cEIwRWJrSk5URTk5MVkwUXJ1ZWJ5T1kyNEdyVjQzRWxBWk51aXNCN3Zzb0wyWTh0TExiSEtEdTZ4bHdjVFJHRG9xQTRST3pjSUJpSExLZ3RDaXZCX0oxNHJ2YUJxVzQ1bW5fZ0thMWtjLWc0Q0d4UGhobXFJbjg?oc=5",
    "data": "2026-11-26T08:00:00+00:00"
   },
   {
@@ -333,9 +351,9 @@
    "data": "2026-11-25T08:00:00+00:00"
   },
   {
-   "titulo": "Caminhoneiros suspendem greve no RN",
-   "fonte": "G1",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOa01WOHh0RFNpTkdDSFhQem1fblhVWXZOU0pqYkNJWE8zRXljTlpKUThvNFN4T1ZTRFVsZVRxdkRZbFFoVGM1Z1ZLenFiUHloMjNvMWcwV0pHNmxlSFd1UkkyVnlQZEw4MUphRzNwcXhvVkRWT0x5WUs4ejhLaFNQVEp4cTNfdzY1UHpoWDFWQURGNmNsamxTQlc0b25hU0xWNDFTeW56Vlg1bUFFcVMyaWZZTUt4WXhwRUdGY1NR0gHMAUFVX3lxTFBUaWZnZGVYdnBGUFdxNnRRcGNfUFVIWEtGUFJoQXJ5ekg4WEphdmpBVXAtYnBzeU9MVUdCSjAyNHdzajRUVkMxS3R3TDhmMmNSOXhIMXZvMzAzU3NVRTZuUEY2RHQ0dWV3cDFXQ0gwaWQ1VHNYMTg0QTBud2ZiNzVQOWM2SURXbEpwa2hITTZ3X1ZhcERyS0ZKaWZEOTJlTzVqTmFYejhqUFp4cm5VV1QxaDlLdS1TcUM3dTY5YkJ4V2pQUlVJUXdZejF1Vw?oc=5",
+   "titulo": "Greve dos caminhoneiros segue sem acordo e chega ao 3º dia no Rio Grande do Norte; veja o que pede a categoria e os serviços afetados",
+   "fonte": "ND Mais",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPU3I4OHFwYTctTkk2cDVxdTJmMlFFWm90UGZ4M0F1eThXc1lJeF81LUJIX3JyVS1Id3lnWWxCUDBldXZPMTBGQThtQVhjR3VYcmlzX2RMcUpiT0ZZTWRocjJncV9HNU5ub2cxQk5vZ2MyVDFwenZ0WmZ2eUEtcWFHOHYwdFk?oc=5",
    "data": "2026-11-25T08:00:00+00:00"
   },
   {
@@ -345,22 +363,10 @@
    "data": "2026-11-25T08:00:00+00:00"
   },
   {
-   "titulo": "Greve dos caminhoneiros segue sem acordo e chega ao 3º dia no Rio Grande do Norte; veja o que pede a categoria e os serviços afetados",
-   "fonte": "ND Mais",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPU3I4OHFwYTctTkk2cDVxdTJmMlFFWm90UGZ4M0F1eThXc1lJeF81LUJIX3JyVS1Id3lnWWxCUDBldXZPMTBGQThtQVhjR3VYcmlzX2RMcUpiT0ZZTWRocjJncV9HNU5ub2cxQk5vZ2MyVDFwenZ0WmZ2eUEtcWFHOHYwdFk?oc=5",
-   "data": "2026-11-25T08:00:00+00:00"
-  },
-  {
    "titulo": "Justiça determina desobstrução do acesso à Base de Guamaré, da Vibra Energia, e protege o abastecimento de combustíveis no RN – Arquivo SA",
    "fonte": "Arquivo SA",
    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOek5McmtwWURmNXRlUjMtbk9lamlvSU5xMVFXaEU2ZGRmNFJDby1PUjJWUDMwRDQ1X2dTdUJscXhWcF92dkNWM3lUTkFENExMTzZhcGdWU2wwSXhxWi1zcnBFbXVCVWVicVVxS2hST0NCNWhERTdJdjUtUWZUWjVKTVJJRm0zTzlVVXA0N0p0MXRqLXJXX0VZZkxRdGhBSFJteHNBUWVoTVFvZkZ4c2xLS0drUGlWck1CdHBJRVZnWUNjeXpXVF9LR0EyOTNfbXlydUhDRldGb0lRMkZIUU5EVTd1UQ?oc=5",
    "data": "2026-11-24T17:52:33+00:00"
-  },
-  {
-   "titulo": "Paralisação de caminhoneiros continua no RN e afeta transporte de combustíveis",
-   "fonte": "Grande Ponto",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVWFmMGVDQ2dySEZjejFNN3RrS2tfMi00OU9zUHVhSWxSMU1aS2JiQ2pWVzZSU3hocGUxTEhjOGladlFtbFplbGR5UUFsT1FzajVLOFpWc1pIN194SFNTMXhBOC1jRGJZU3hqSWZhREtBLUxYOFY5US02bjBnWjVpeWJITThkX2ZMUGdkaUxnRzctajNhOFp4RmJrSEV2djZpQUM4SmMxSzFLRnN2ZndmbFdpR2JkQWtp?oc=5",
-   "data": "2026-11-24T17:22:00+00:00"
   }
  ]
 }
