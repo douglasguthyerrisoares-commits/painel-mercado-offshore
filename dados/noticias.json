@@ -1,13 +1,7 @@
 {
- "atualizado": "2026-12-08T20:20:20Z",
+ "atualizado": "2026-12-08T20:50:21Z",
  "busca": "(greve OR paralisação OR paralisacao) (caminhoneiros OR \"transportadores autônomos\" OR CNTA OR Abrava OR CNTTL OR \"Sindicato dos caminhoneiros\") when:14d",
  "itens": [
-  {
-   "titulo": "Amigos e familiares de caminhoneiro que morreu na MS-382 protestam por mudanças em rotatória",
-   "fonte": "G1",
-   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNQ1NYaW45X2h3c3JYV284bVdYd1ltLUdIYklRM1dZck5PMEk0b3R6N2pmYkFoNDJHOHE0U08zd3UxSjZpeW50S3RJSm9LYWtDYVhPSUNFbXk0eUZmUk11a2l3LS05SXdIdGJkUXZEXzk3XzRKUUdKdmpYZ09ZaHNYSXM1MzdTNnF0TFd2UGZzb20yWVlfNkQ4TDdFemVSZEdQZU44NWhIQThOT1hqNFRMWDBRRXhpdXhvNHBiOHRCSzBqanh4aFRyZG56MThfeWFpbE1oZzNMdGxlWDd4WjFQclhHeFNENElid09nQWQxMUk5WDE5cVV4cmgzM3hobjUt0gGAAkFVX3lxTE1DU1hpbjlfaHdzclhXbzhtV1h3WW0tR0hiSVEzV1lyTk8wSTRvdHo3amZiQWg0Mkc4cTRTTzN3dTFKNml5bnRLdElKb0tha0NhWE9JQ0VteTR5RmZSTXVraXctLTlJd0h0YmRRdkRfOTdfNEpRR0p2alhnT1loc1hJczUzN1M2cXRMV3ZQZnNvbTJZWV82RDhMN0V6ZVJkR1BlTjg1aEhBOE5PWGo0VExYMFFFeGl1eG80cGI4dEJLMGpqeHhoVHJkbnoxOF95YWlsTWhnM0x0bGVYN3haMVByWEd4U0Q0SWJ3T2dBZDExSTlYMTlxVXhyaDMzeGhuNS0?oc=5",
-   "data": "2026-12-08T18:03:31+00:00"
-  },
   {
    "titulo": "Caos nas rodovias de acesso ao Porto de Santos leva caminhoneiros a ameaçar greve por tempo indeterminado",
    "fonte": "Diário do Litoral",
@@ -67,6 +61,12 @@
    "fonte": "Confederação Nacional Dos Trabalhadores Em Transportes e Logística",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcGxhWW1VXzFaN01SdlZUc2haLVd5ZHFkZEktU05iR2JabWxBYkYxaTJRUW80bS1WTUY2dlZlWVprOVBMbUdfNl9ib0hHaVZYWGZfNVJYUnBUZlpNLXdILTBOZDlRTk8zdS1hb2JTR1I1QlZZdW9HMmdZbmJYdmg4RXk0QnpzdVNrcGlEdFZRMXdiam0xcFpMSDU2MngxbEludXlDVnlTenhsM2s1?oc=5",
    "data": "2026-12-07T23:18:55+00:00"
+  },
+  {
+   "titulo": "Carreta trava no trevo do Quartel, em Jundiaí",
+   "fonte": "JORNAL DA REGIÃO",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0zWEp0Slo4YTlIVlVQZWJ4Qk5uaWZ1WnhEUkExaUxkc1dUZko5RzZTU0tuU3VOb0wwMDgyVGF5V2gtY3FLakExWTRvZkhsV0xVdDhNZjVyZVQ1V29PSnpkYXlkM19kVC1aMUpWMTZrczEwOV8zNHRoSGtoWGh4VEk?oc=5",
+   "data": "2026-12-07T22:31:44+00:00"
   },
   {
    "titulo": "Terça-feira terá chuvas e a instabilidade perde a força",
@@ -133,6 +133,12 @@
    "fonte": "Rádio Itatiaia",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSHplZHR0UjhOaTllQVBUSmg0cURRRGpBLUJQUHdnbVVKTmZFcDV0d1RxRVJ2Y1hRaGdNX1F5RnY1MXpxS2JkYks1bjYyUUxCa1Zoc3VhNmJzMy1YNEVvT2F2VlJMVFp0UVhzbWI4UmVXUGZ3X0s5NHpFOFBfYUN5ZjlIVk1CUlQ0NElkTi1mSWREM1hKazhILWpDQ0RlbmxpWGlvX2s5S3d0TjItUjVNRHJ6ZnlMcjhK?oc=5",
    "data": "2026-12-06T18:03:40+00:00"
+  },
+  {
+   "titulo": "Com metade das passarelas prevista só para 2027, obras na BR-101/SE avançam a passos lentos",
+   "fonte": "Estradas",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSVBDd1kzVDRidGpiNnRXc2xDN2szdzE5ZVJJWG9ZTmR4M1EzaWswaHJqUGZxUVJsdXhOaHdHRG56eWZCUTdDMDlheEV6enQ4YXdqSTN0d3ZrMjRzZGRSQ0NQeEpaY1FwM2gtOXp2d1B4QXpVSlBsTmJCMy00Uk5VWFF6dG52dUhneUlNUXJOM0pYVE1HTUxjY1dETlNkWkd3Zm5LU0NLbkxwLWFyb1lMNjZXU1AxSVZsZ2xBMGdTSmQwRUppaUJoaQ?oc=5",
+   "data": "2026-12-06T15:45:09+00:00"
   },
   {
    "titulo": "DER do Distrito Federal suspendeu automaticamente a CNH de 125 motoristas",
