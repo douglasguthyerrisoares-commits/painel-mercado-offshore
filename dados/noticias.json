@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-08T01:50:31Z",
+ "atualizado": "2026-12-08T02:20:20Z",
  "busca": "(greve OR paralisação OR paralisacao) (caminhoneiros OR \"transportadores autônomos\" OR CNTA OR Abrava OR CNTTL OR \"Sindicato dos caminhoneiros\") when:14d",
  "itens": [
   {
@@ -67,6 +67,12 @@
    "fonte": "Estradas",
    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSVBDd1kzVDRidGpiNnRXc2xDN2szdzE5ZVJJWG9ZTmR4M1EzaWswaHJqUGZxUVJsdXhOaHdHRG56eWZCUTdDMDlheEV6enQ4YXdqSTN0d3ZrMjRzZGRSQ0NQeEpaY1FwM2gtOXp2d1B4QXpVSlBsTmJCMy00Uk5VWFF6dG52dUhneUlNUXJOM0pYVE1HTUxjY1dETlNkWkd3Zm5LU0NLbkxwLWFyb1lMNjZXU1AxSVZsZ2xBMGdTSmQwRUppaUJoaQ?oc=5",
    "data": "2026-12-06T15:45:09+00:00"
+  },
+  {
+   "titulo": "Motoqueiro na contramão morre em colisão com carro na SC-467, em Ouro",
+   "fonte": "Estradas",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbVVETEYxd0JVbFlTb1lRZzVsSHBrWHJLei1jZTFMYi1KNkFZSVlWWWt3bjZ2VnU1R1k3SEN6ZUM1NWlOUTRmc1FGREt5WVZmNC1rOTgwalNORDdLaXJpd0JYSjhtaWd1SGQzQjA4eEYtcTkwY0FJYUtSQklXZ1B2LVVWLW02OW5MWUI4NENBcVdFSjFrNnZiZw?oc=5",
+   "data": "2026-12-06T13:03:43+00:00"
   },
   {
    "titulo": "Antigamente, caminhoneiros eram mais respeitados nas estradas: o que mudou?",
@@ -139,12 +145,6 @@
    "fonte": "ND Mais",
    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOeW5JUXVZRkhMdmNQS2pEUE1OS3o1WmdBLXZPWGhZQzdNU1hJNEpYbk5yRlhXeVZ3WE9jNUdMUXo3REpyaXZzbTdsY2ItY0R5TkI5elJ0QUxOZHV3VkJySEZCV1lfamlUUHJqb0dqTEtpbVpFVHhTclhrTEJBamxJQ2JHM0VxLWxoZ0tqVVI3TDF3SGc2RWRZVHFUV19DWUtrQ1gxYWltNzI2YU9jcmFma3g3RndUQVpxQjZGaks1RTZwc0liUUtQZy0wbmgxeUhuZHdaNnoxSHp4QTBT?oc=5",
    "data": "2026-12-03T19:54:04+00:00"
-  },
-  {
-   "titulo": "Bloqueio do Contorno Norte da Tamoios permanece, mas será liberado nesta quinta (3), à noite",
-   "fonte": "Estradas",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMWxLUnVnVTVJNW0tYWdNdjhCcnk5bGZPT1ZndWgwSXB3b1o3QXMyb2pDZ0lJZzZZRW1iVm8tZWFyQTZYWWFPNG9mc1NvZ0NPOU1JbW9UVS1tVUo2dktYVlJ2R01BTk1vWkg0TF83ckItek83MDJ0LVh6UVJIaGZKSUN2LXVkYU9NWGVKTU5TMXg4bEZwMUNBQkpXTkFHSFNZSVlRM2hIYnRfOTlibDRFQklEaw?oc=5",
-   "data": "2026-12-03T16:14:28+00:00"
   },
   {
    "titulo": "Greve dos rodoviários de Brasília chega ao fim e ônibus voltam a circular nesta quinta-feira",
@@ -255,15 +255,15 @@
    "data": "2026-11-26T08:00:00+00:00"
   },
   {
-   "titulo": "Greve: caminhoneiros e empresas não chegam a acordo sobre plano de saúde no RN",
-   "fonte": "Ponta Negra News",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNR3g1a01yYkJhWGM5UHFnbGFFWVl6VFhpOWJKamZLVlYzNi1mSlpyaVgzOG1FQS12NFI1R21DckY2WnlGUWNpTnZZeFZ0Y2k1R2c2UHAxaWtQQ1BfUmtiejd0cDdiTE1JZU45R1E1US1XS0RJcF9rZ3pDaHVDb242R01TU3JOTU9PNzRhREhzSkVWZ9IBlwFBVV95cUxQbHRWUkVWUlZZcHBhUFJvbkNjRnJoeHNFcHZxRU92SUhlODd4bVRKWUJ5a3JCOVZfZTlNalltczBfZXlCNzQ4RDFHQUZleTh0Z3ZkUWtkRjdYSV9zYWRCRVV5UGxDRkN4VXYtaVZ6dVVGUHQ0eGtpY21yWWNmeVFqMGhhaWNiZEowSjVYTndUeERZclA1STlN?oc=5",
-   "data": "2026-11-26T08:00:00+00:00"
-  },
-  {
    "titulo": "Caminhoneiros e patrões não chagam a acordo; greve segue suspensa por decisão judicial",
    "fonte": "G1",
    "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQZDlaQ0xhYUhHX3p6NXVxM2JzdVg1WHBETUt4dXY0R0V6SERHcTh2TUtXY29YX2g0OVRPLUsyTHlaUm04RVpxUExiZFhGRVNDUDhkNFplM18tQ20wUkFyb2tybWVjQmtTLVRfREFmX1ZJcWpiSFRCS1c1ZzZneGRnMHMzZWJYMG1HSThWMnh3QmsxUmZLRUEwZnRyOXVTWVpUY0tPTUFlYm93QzhUM3Y4RUhpQ1JXbzRDMUhkUjFjcWNUZ1JMNlFGVWtFU2ZYb05fLVZJTXp0cjA0dXB5YVpKSGhsRDVncHJlajZldnkwSkJPbGhMeUdiYkItVUlqNGZj0gGPAkFVX3lxTE82N0hKZHdrRjFwZk13c3lxT3RzbGlpU0QxY3M0bjY1d2xTcXpCWFd0M19NLTlobWh3QjltdHhGZXVoNWZlZHk3dzFBWFQzcmExSzdmYU1kR0ZvN1ptMnBtUS1CbUg5RE8xeVlsak9VVTdaMm9QMGpRRVNSUUYtM2kyZW9makcteFFyOHZDSjFwcGdqMlExS2VBcXY0UUdqLXR5SFRld3E1dlJYdEs2bXgyYWtfUXFEd3BxRHRXS052RW14dXphWnJOWEJMVEx3cUVKOGc2aFZkekg2amZwNXExSUtZdmNwNURUUGdTbndGd0U4dFhkZG9PNzRQa1NKTnE0VTJ4OC1RcGhKQ29ZMVk?oc=5",
+   "data": "2026-11-26T08:00:00+00:00"
+  },
+  {
+   "titulo": "Greve: caminhoneiros e empresas não chegam a acordo sobre plano de saúde no RN",
+   "fonte": "Ponta Negra News",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNR3g1a01yYkJhWGM5UHFnbGFFWVl6VFhpOWJKamZLVlYzNi1mSlpyaVgzOG1FQS12NFI1R21DckY2WnlGUWNpTnZZeFZ0Y2k1R2c2UHAxaWtQQ1BfUmtiejd0cDdiTE1JZU45R1E1US1XS0RJcF9rZ3pDaHVDb242R01TU3JOTU9PNzRhREhzSkVWZ9IBlwFBVV95cUxQbHRWUkVWUlZZcHBhUFJvbkNjRnJoeHNFcHZxRU92SUhlODd4bVRKWUJ5a3JCOVZfZTlNalltczBfZXlCNzQ4RDFHQUZleTh0Z3ZkUWtkRjdYSV9zYWRCRVV5UGxDRkN4VXYtaVZ6dVVGUHQ0eGtpY21yWWNmeVFqMGhhaWNiZEowSjVYTndUeERZclA1STlN?oc=5",
    "data": "2026-11-26T08:00:00+00:00"
   },
   {
@@ -273,15 +273,15 @@
    "data": "2026-11-26T08:00:00+00:00"
   },
   {
-   "titulo": "Rio Grande do Norte tem terceira pior cobertura de coleta seletiva do Nordeste; apenas 41 municípios oferecem o serviço",
-   "fonte": "Natal em Foco",
-   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOWnlQY1d6MEFZOGFYcWM2ZDZsdFl6eWw4V0doQ0h6cGg3N0lBdmZ6QktPYjNUcnZLa0pVVjJqSnpHUmEtQWYtNnd2Mmd5a1ZHNThuTVlJZC1lY0dHODgxN19pclJXVmpFdTVzaFJ6dG9CUEFuVG93TnQ3cEIwRWJrSk5URTk5MVkwUXJ1ZWJ5T1kyNEdyVjQzRWxBWk51aXNCN3Zzb0wyWTh0TExiSEtEdTZ4bHdjVFJHRG9xQTRST3pjSUJpSExLZ3RDaXZCX0oxNHJ2YUJxVzQ1bW5fZ0thMWtjLWc0Q0d4UGhobXFJbjg?oc=5",
-   "data": "2026-11-26T08:00:00+00:00"
-  },
-  {
    "titulo": "BR-040 terá ponto de descanso para caminhoneiros em Minas; veja onde",
    "fonte": "Rádio Itatiaia",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPa0ZwMlNKdkpYeGV1SEVpYWJ3UGdpcU5hbGVSUEJfbGI3UmhwVHlRZW1WWjhxZDdSVTBySVRWbkdobUNZY3hIRmJNakVHZ0YxdWdSY3JVazRqYk4yWVhmLWx6S3ZkaG5jbkx3TFFyd21jVkxabDdONVhXT1FHUFcybUVxNXB1RW4zd29SQ2V0SS1qdndLTU5BZzQzWFoxT3FRc3lLelBYeTA4bDk0LUpKd0Nma0U?oc=5",
+   "data": "2026-11-26T08:00:00+00:00"
+  },
+  {
+   "titulo": "Rio Grande do Norte tem terceira pior cobertura de coleta seletiva do Nordeste; apenas 41 municípios oferecem o serviço",
+   "fonte": "Natal em Foco",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOWnlQY1d6MEFZOGFYcWM2ZDZsdFl6eWw4V0doQ0h6cGg3N0lBdmZ6QktPYjNUcnZLa0pVVjJqSnpHUmEtQWYtNnd2Mmd5a1ZHNThuTVlJZC1lY0dHODgxN19pclJXVmpFdTVzaFJ6dG9CUEFuVG93TnQ3cEIwRWJrSk5URTk5MVkwUXJ1ZWJ5T1kyNEdyVjQzRWxBWk51aXNCN3Zzb0wyWTh0TExiSEtEdTZ4bHdjVFJHRG9xQTRST3pjSUJpSExLZ3RDaXZCX0oxNHJ2YUJxVzQ1bW5fZ0thMWtjLWc0Q0d4UGhobXFJbjg?oc=5",
    "data": "2026-11-26T08:00:00+00:00"
   },
   {
@@ -327,15 +327,15 @@
    "data": "2026-11-25T08:00:00+00:00"
   },
   {
-   "titulo": "Greve dos caminhoneiros no RN continua",
-   "fonte": "G1",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUDVZVjNnUzJoSmVoQ053MmhYZnA2RURyQ2lhdWxTRy1ucjZtSzMyRzRaOEU1MXFQVlppVW44MUVGUll1LTl5cVhRd0NWaTRMd0JjdWp0dTk5aUY4bGgwVjFKam5uX2NKYUtYcy1EOWhhSEl3ajFaQjEya0xybGRvRFBsQVQ4VHp1OFZtclJ0VWNZaEdvdm9OZjY3T1FNZTU4WWtacjUyMWU1Q2ZQUkkwb0dxMzAwb24wQkw4RkFn0gHMAUFVX3lxTE5pZkk4dUFaX0pxbHNkMTd5SjFzWXMtY293SDMzWlo2YVZPVGVTMVhTcXFpVzJZWVhqcDBPbjQzbTllWDVqVHliNHR6VDU2ZjhkZzdQWTYwR3ZlblZObGpOTFdOU2l3Ujdzd2dHRGRnR29hVVVwQW5KbUp2bnoxMk9tcnhxVTc5Sk83ZjF3U1FfN0dvYUdRdWNrVWVxR0tWX3RNVV9OTU9ZdlFuSnppYWhEMTJRaG42ZXh0SEVMaEFOc3Fjc3VPMDRzRk1TYg?oc=5",
-   "data": "2026-11-25T08:00:00+00:00"
-  },
-  {
    "titulo": "Greve dos caminhoneiros segue sem acordo e chega ao 3º dia no Rio Grande do Norte; veja o que pede a categoria e os serviços afetados",
    "fonte": "ND Mais",
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPU3I4OHFwYTctTkk2cDVxdTJmMlFFWm90UGZ4M0F1eThXc1lJeF81LUJIX3JyVS1Id3lnWWxCUDBldXZPMTBGQThtQVhjR3VYcmlzX2RMcUpiT0ZZTWRocjJncV9HNU5ub2cxQk5vZ2MyVDFwenZ0WmZ2eUEtcWFHOHYwdFk?oc=5",
+   "data": "2026-11-25T08:00:00+00:00"
+  },
+  {
+   "titulo": "Greve dos caminhoneiros no RN continua",
+   "fonte": "G1",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUDVZVjNnUzJoSmVoQ053MmhYZnA2RURyQ2lhdWxTRy1ucjZtSzMyRzRaOEU1MXFQVlppVW44MUVGUll1LTl5cVhRd0NWaTRMd0JjdWp0dTk5aUY4bGgwVjFKam5uX2NKYUtYcy1EOWhhSEl3ajFaQjEya0xybGRvRFBsQVQ4VHp1OFZtclJ0VWNZaEdvdm9OZjY3T1FNZTU4WWtacjUyMWU1Q2ZQUkkwb0dxMzAwb24wQkw4RkFn0gHMAUFVX3lxTE5pZkk4dUFaX0pxbHNkMTd5SjFzWXMtY293SDMzWlo2YVZPVGVTMVhTcXFpVzJZWVhqcDBPbjQzbTllWDVqVHliNHR6VDU2ZjhkZzdQWTYwR3ZlblZObGpOTFdOU2l3Ujdzd2dHRGRnR29hVVVwQW5KbUp2bnoxMk9tcnhxVTc5Sk83ZjF3U1FfN0dvYUdRdWNrVWVxR0tWX3RNVV9OTU9ZdlFuSnppYWhEMTJRaG42ZXh0SEVMaEFOc3Fjc3VPMDRzRk1TYg?oc=5",
    "data": "2026-11-25T08:00:00+00:00"
   },
   {
