@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-08T11:00:17Z",
+ "atualizado": "2026-12-08T11:20:32Z",
  "busca": "(greve OR paralisação OR paralisacao) (caminhoneiros OR \"transportadores autônomos\" OR CNTA OR Abrava OR CNTTL OR \"Sindicato dos caminhoneiros\") when:14d",
  "itens": [
   {
@@ -75,12 +75,6 @@
    "data": "2026-12-06T18:03:40+00:00"
   },
   {
-   "titulo": "Motoqueiro na contramão morre ao colidir de frente com SUV na Imigrantes, em Diadema (SP)",
-   "fonte": "Estradas",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMG1FWUppMzR2aTIwVDhZNzkyUVFxNHdWUDhkS1dQVXZFcmNvMHFaNkZ1NHRoNy1XZDgtZmNTWldKb2xvZ3NfcHNHZVRDMXlobENkeVA4cHIyU3RtX09ZQmZNOUR6UnlQNG1hWEJiSmtsVHpPOElFeFVEbklWdmdhMGxPbWhabk9jV1ZDdDFDSGVxNi1mTmRJeHFDV3JtMGNINmtIOU9Cc2xYaWhnMDJ0Ng?oc=5",
-   "data": "2026-12-06T16:21:09+00:00"
-  },
-  {
    "titulo": "Com metade das passarelas prevista só para 2027, obras na BR-101/SE avançam a passos lentos",
    "fonte": "Estradas",
    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSVBDd1kzVDRidGpiNnRXc2xDN2szdzE5ZVJJWG9ZTmR4M1EzaWswaHJqUGZxUVJsdXhOaHdHRG56eWZCUTdDMDlheEV6enQ4YXdqSTN0d3ZrMjRzZGRSQ0NQeEpaY1FwM2gtOXp2d1B4QXpVSlBsTmJCMy00Uk5VWFF6dG52dUhneUlNUXJOM0pYVE1HTUxjY1dETlNkWkd3Zm5LU0NLbkxwLWFyb1lMNjZXU1AxSVZsZ2xBMGdTSmQwRUppaUJoaQ?oc=5",
@@ -115,6 +109,12 @@
    "fonte": "Estradas",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWDI3ZmZfOTB2TUdFRV9ESk5JMnZMeFNjYUdRUXVhLTdBdjFNaXVHYjdkOGtiLWhnSVBodGFVNWVIQUpjY3N6RkZjZHFqclp4N2x4SUVjeFFmZkMxTmx4NWpycFZaOHJIa1FHc044RE5VMmViZE1MZzNlVUFYeVhydmkxTjFnUHoyaUthRXdqR1lWbUFrX2htanJ1Z0RmTzEwYmc?oc=5",
    "data": "2026-12-05T14:46:08+00:00"
+  },
+  {
+   "titulo": "Trechos da duplicação do Contorno Norte de Caxias do Sul na ERS-122 são liberados ao tráfego",
+   "fonte": "Estradas",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMlB0SFRjWkFRSkVGc1JSaWhmMGw2VElQRVBRV3Z2SWQ2MFFsbmd0UFVhRmJoZWRvQnBtcDhkUExtZDZEeVp4VFFRSzk0QXZmRFJnWHRBdEt2WEQ2NHFSOUNMcTI2YmJ5d25OMnNpZEdtR245aVF3ZXB3ZU9pdEJTbzIzZzh6VFU5dGZiZWJSTVNIODhGTWd1OGdCWERIUTNfNGFEdFdKbmt2ZDhFeXlzYXhsV2JWemFC?oc=5",
+   "data": "2026-12-05T14:28:47+00:00"
   },
   {
    "titulo": "Caminhoneiros poderão administrar a própria proteção veicular sem intermediários, prevê projeto de lei",
@@ -183,16 +183,16 @@
    "data": "2026-12-02T13:13:39+00:00"
   },
   {
-   "titulo": "Convenção 193: motoristas e entregadores farão ação nas redes nesta terça-feira (1º)",
-   "fonte": "Confederação Nacional Dos Trabalhadores Em Transportes e Logística",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMDZtcGFEOUozbmpOQXlnd3pQSUZyX0pxVW9DLTF2al9ta01jVC0xTi10X0lUTEtsaVFoQTNBX0FWQy1KaEkxc1JSQmR1OUpxWkVMVWFGN3RhV2ZxS2VkdnB5WFpMSVFndjFQMFJGTnh1OVpxcFNld0hkcnkyN0ZXOGNRZ3dVUEtvNzY3TE5HNUtiX0MwNndoRy16R1pOSFZhWlJsSmk4VWlsMnQ5bE1pVnVPZVVwUQ?oc=5",
-   "data": "2026-11-30T21:39:41+00:00"
-  },
-  {
    "titulo": "Motoristas ameaçam greve geral e passageiros podem ficar sem ônibus nesta semana",
    "fonte": "Portal Tempo Novo",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPN1g1Z1I1c0xJcTQ1Y0F6SkhaQVZOQ2xjanJpSDdOclgyOG40MGJXV1lubUFxWHczYm5yTC1jRnRDd2VtQTdDcWRrNmtlSHo4V0tPYXpVdjFtX19KZC01dk81OWJJNlRvSExBRWdUZlVoeTBsRlh3YjlUNFF2X0JYa2xmdVRzNGlMVFRVanJEcWRhYl9ybWNhQTJITndKQQ?oc=5",
    "data": "2026-11-30T19:05:00+00:00"
+  },
+  {
+   "titulo": "Convenção 193: motoristas e entregadores farão ação nas redes nesta terça-feira (1º)",
+   "fonte": "Confederação Nacional Dos Trabalhadores Em Transportes e Logística",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMDZtcGFEOUozbmpOQXlnd3pQSUZyX0pxVW9DLTF2al9ta01jVC0xTi10X0lUTEtsaVFoQTNBX0FWQy1KaEkxc1JSQmR1OUpxWkVMVWFGN3RhV2ZxS2VkdnB5WFpMSVFndjFQMFJGTnh1OVpxcFNld0hkcnkyN0ZXOGNRZ3dVUEtvNzY3TE5HNUtiX0MwNndoRy16R1pOSFZhWlJsSmk4VWlsMnQ5bE1pVnVPZVVwUQ?oc=5",
+   "data": "2026-11-30T08:00:00+00:00"
   },
   {
    "titulo": "ANTT autoriza obra de parada gratuita para caminhoneiros na BR-101 em Linhares",
