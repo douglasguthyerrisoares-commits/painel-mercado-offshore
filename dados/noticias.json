@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-08T15:20:20Z",
+ "atualizado": "2026-12-08T15:50:22Z",
  "busca": "(greve OR paralisação OR paralisacao) (caminhoneiros OR \"transportadores autônomos\" OR CNTA OR Abrava OR CNTTL OR \"Sindicato dos caminhoneiros\") when:14d",
  "itens": [
   {
@@ -25,12 +25,6 @@
    "fonte": "Siga Mais",
    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSDBSNDd2M19EUEVnMGZzNy1wX1M4Nmd4RnNTZmdIeHZKRTJiZWtVVWJvQ21DbUNuZm1hM2IzaXczd25zMzBvT1pETXh3OFNHdG1DTl9ZbWhEN3FZYmJuTlBsekFzaUJfdjZJaDBSUmFLNW4wakE0eGVXTVg0TlZzTGJDVENNLXZlTmZIUlhoMDNmUVZHSFZZY0lpSlYwQS04QnlFVVZSdlZVY3NVZ0VXNXpzOEhNNC1WRHVrdV9CN2FuSkF2NGlvWWhn?oc=5",
    "data": "2026-12-08T11:36:55+00:00"
-  },
-  {
-   "titulo": "Fenda de 50 metros interdita SP-191 na região de Botucatu(SP)",
-   "fonte": "Estradas",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcmFCdkNqYmRjUFZqX2xFRVBWZTVXWmRCdTR3OWl6NktoN3lqYUdGeTZIQVJmNmltckIyb2tPRVR1ZFRtSVkzQURJVFZkNGNjTDBkVE93MUJEdDlFay1tUW1nRnpoVUdyQkJsbE5tRnh1M0ZCMHFxVFhXLVRubGxZMlpzZHBEMEtRcUxhag?oc=5",
-   "data": "2026-12-08T03:28:47+00:00"
   },
   {
    "titulo": "Fenda de 50 metros interdita SP-191 na região de Botucatu (SP)",
@@ -147,12 +141,6 @@
    "data": "2026-12-05T10:28:37+00:00"
   },
   {
-   "titulo": "Desvio de tráfego será implantado na BR-101/SC, em Paulo Lopes",
-   "fonte": "Estradas",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcy0zaTg5SkpXVjFxVGlEaEwyaDYwZ0I4STROeUZTY0FWQjJ6UmdBS0oyeHRlUmRSdFN1WkN5VUkxYzVTMnVfbkJrUTVZUl9lLUxpZjNVcGh0NUYzSjU4ZlNkTHhvRDV2R21MN2p6bmdHTHVQMUdsMnVZUUVYNFMxZlpfQXBXY1ZWZ2xFdmdkMA?oc=5",
-   "data": "2026-12-05T04:00:06+00:00"
-  },
-  {
    "titulo": "Sindicato dos Rodoviários e empresas voltarão a se reunir em 7/12 sobre escala 5x2",
    "fonte": "Confederação Nacional Dos Trabalhadores Em Transportes e Logística",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUnpBakJ4M2kzM0hhQ1psaVpMSXJ6THIya1UxOHV4SXhZWm02X0RETFRZX0plRFRnQkh3Q3NpVGZhMk9rLUZPc2hBTzlFWkRBa1p2NHFwUVY5WGVGclBiNG1qcHJOTGtQSDI1M0FvQ2dXeEZSMnBCZWhYakJocVhBb2E2MENkdXhRS1Q5T04zbmd6LUpCd3BOZG5rdkNlUVlhczRIbVRQMi1aNXdfLTlyT0VPM1RlTzhN?oc=5",
@@ -193,6 +181,12 @@
    "fonte": "Brasil do Trecho",
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUG5jTTRsN3B3TG5yVUxwZXJCTElRbTRoVVU3MXplaXFUbHV5VE1wdkhlbDNlUFlLckducE1jakZrb2RUZmRtM2V6TWJzUENwUkJNamxmSElVQmNneHlCblAxXzBrdEJPYmNFZS1uc2ZyQ05waEREYnp5SlByU3ZvN3VEOHNQQQ?oc=5",
    "data": "2026-12-02T13:13:39+00:00"
+  },
+  {
+   "titulo": "Motoristas ameaçam greve geral e passageiros podem ficar sem ônibus nesta semana",
+   "fonte": "Portal Tempo Novo",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPN1g1Z1I1c0xJcTQ1Y0F6SkhaQVZOQ2xjanJpSDdOclgyOG40MGJXV1lubUFxWHczYm5yTC1jRnRDd2VtQTdDcWRrNmtlSHo4V0tPYXpVdjFtX19KZC01dk81OWJJNlRvSExBRWdUZlVoeTBsRlh3YjlUNFF2X0JYa2xmdVRzNGlMVFRVanJEcWRhYl9ybWNhQTJITndKQQ?oc=5",
+   "data": "2026-11-30T19:05:00+00:00"
   },
   {
    "titulo": "Convenção 193: motoristas e entregadores farão ação nas redes nesta terça-feira (1º)",
@@ -339,12 +333,6 @@
    "data": "2026-11-25T08:00:00+00:00"
   },
   {
-   "titulo": "Caminhoneiros suspendem greve no RN",
-   "fonte": "G1",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOa01WOHh0RFNpTkdDSFhQem1fblhVWXZOU0pqYkNJWE8zRXljTlpKUThvNFN4T1ZTRFVsZVRxdkRZbFFoVGM1Z1ZLenFiUHloMjNvMWcwV0pHNmxlSFd1UkkyVnlQZEw4MUphRzNwcXhvVkRWT0x5WUs4ejhLaFNQVEp4cTNfdzY1UHpoWDFWQURGNmNsamxTQlc0b25hU0xWNDFTeW56Vlg1bUFFcVMyaWZZTUt4WXhwRUdGY1NR0gHMAUFVX3lxTFBUaWZnZGVYdnBGUFdxNnRRcGNfUFVIWEtGUFJoQXJ5ekg4WEphdmpBVXAtYnBzeU9MVUdCSjAyNHdzajRUVkMxS3R3TDhmMmNSOXhIMXZvMzAzU3NVRTZuUEY2RHQ0dWV3cDFXQ0gwaWQ1VHNYMTg0QTBud2ZiNzVQOWM2SURXbEpwa2hITTZ3X1ZhcERyS0ZKaWZEOTJlTzVqTmFYejhqUFp4cm5VV1QxaDlLdS1TcUM3dTY5YkJ4V2pQUlVJUXdZejF1Vw?oc=5",
-   "data": "2026-11-25T08:00:00+00:00"
-  },
-  {
    "titulo": "Greve dos caminhoneiros no RN continua",
    "fonte": "G1",
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUDVZVjNnUzJoSmVoQ053MmhYZnA2RURyQ2lhdWxTRy1ucjZtSzMyRzRaOEU1MXFQVlppVW44MUVGUll1LTl5cVhRd0NWaTRMd0JjdWp0dTk5aUY4bGgwVjFKam5uX2NKYUtYcy1EOWhhSEl3ajFaQjEya0xybGRvRFBsQVQ4VHp1OFZtclJ0VWNZaEdvdm9OZjY3T1FNZTU4WWtacjUyMWU1Q2ZQUkkwb0dxMzAwb24wQkw4RkFn0gHMAUFVX3lxTE5pZkk4dUFaX0pxbHNkMTd5SjFzWXMtY293SDMzWlo2YVZPVGVTMVhTcXFpVzJZWVhqcDBPbjQzbTllWDVqVHliNHR6VDU2ZjhkZzdQWTYwR3ZlblZObGpOTFdOU2l3Ujdzd2dHRGRnR29hVVVwQW5KbUp2bnoxMk9tcnhxVTc5Sk83ZjF3U1FfN0dvYUdRdWNrVWVxR0tWX3RNVV9OTU9ZdlFuSnppYWhEMTJRaG42ZXh0SEVMaEFOc3Fjc3VPMDRzRk1TYg?oc=5",
@@ -365,7 +353,7 @@
   {
    "titulo": "Paralisação de caminhoneiros continua no RN e afeta transporte de combustíveis",
    "fonte": "Grande Ponto",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVWFmMGVDQ2dySEZjejFNN3RrS2tfMi00OU9zUHVhSWxSMU1aS2JiQ2pWVzZSU3hocGUxTEhjOGladlFtbFplbGR5UUFsT1FzajVLOFpWc1pIN194SFNTMXhBOC1jRGJZU3hqSWZhREtBLUxYOFY5US02bjBnWjVpeWJITThkX2ZMUGdkaUxnRzctajNhOFp4RmJrSEV2djZpQUM4SmMxSzFLRnN2ZndmbFdpR2JkQWtp?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNX1A5OHZWQ2o5X0ZXMGdLTDlQZEhyNmtiS0o0aW41WDF3TFl0eW1sTlNlWHU5YWNGVGtqbjlWY3FoN19SZ1kxX0NYVmJEbFNlTTVlZjBhRjF3bjVYVmlWOEJFcHM1eGRQUEJiMEJkVFI0eTdsNFpvZWdrOWFOckNFOUhyZ1NRRWlLaENIY1RUbldoamprSDNPbE5hT2R3NXhaenlyNy1MR0dZMkFCdDVxRGxfSQ?oc=5",
    "data": "2026-11-24T17:22:00+00:00"
   }
  ]
