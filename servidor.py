@@ -71,8 +71,9 @@ def buscar_noticias():
 # A ANP publica uma vez por semana e o site não informa a data de modificação:
 # o servidor baixa de novo a cada 6 h. Ler a planilha leva ~15 s; o resultado fica em disco.
 # Em 30/11/2026 a ANP mudou a pasta de ".../precos/" para ".../arquivos-precos/" (o link antigo dá 404).
+# Em 07/12/2026 a ANP voltou para ".../precos/" (".../arquivos-precos/" passou a dar 404; link conferido na página).
 # Se voltar a dar 404: abrir a página "Série histórica do levantamento de preços" da ANP e copiar o link "Estados".
-ANP_URL = ("https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/arquivos-precos/"
+ANP_URL = ("https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/precos/"
            "precos-revenda-e-de-distribuicao-combustiveis/shlp/semanal/semanal-estados-desde-2013.xlsx")
 ANP_ESTADO, ANP_PRODUTO = "RIO DE JANEIRO", "OLEO DIESEL S10"
 DIESEL_SEG = 6 * 3600
