@@ -1,7 +1,13 @@
 {
- "atualizado": "2026-12-08T12:50:20Z",
+ "atualizado": "2026-12-08T13:20:20Z",
  "busca": "(greve OR paralisação OR paralisacao) (caminhoneiros OR \"transportadores autônomos\" OR CNTA OR Abrava OR CNTTL OR \"Sindicato dos caminhoneiros\") when:14d",
  "itens": [
+  {
+   "titulo": "BR-101/SC terá alça interditada no km 263, acesso a Paulo Lopes, até julho de 2027",
+   "fonte": "Estradas",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWktFMlh1UW40UlE3eldRX2NHTG9aaWpwUlJTVWtlOU1melBnWWVRQ205N1RoVGRsNDdvZlJQd1VZWkpfUlFBR0gySTZnRzQ5UmJZM0d4UUZqakl4TmFJa1RSeXdVbFZ6d0p1UTl0T3A5QWFZWGxTQkltNXlKam9KVXZQcnlKMFNMOGJKZHpyNGpxbXpwbHVBbGR1UkVxaElsdUI5Q1AzTFU?oc=5",
+   "data": "2026-12-08T12:51:28+00:00"
+  },
   {
    "titulo": "Pontos de Parada da SP-294 na região registram mais de 9,3 mil atendimentos a caminhoneiros",
    "fonte": "Siga Mais",
@@ -45,12 +51,6 @@
    "data": "2026-12-07T20:47:31+00:00"
   },
   {
-   "titulo": "Anhanguera-Bandeirantes terá obras e interdições entre os dias 7 e 13 de dezembro",
-   "fonte": "Estradas",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQd1JPbTFpX0tsY09pY0xMUFd5b3NfUklpbUJaREItcXdaMk8xRG5vTDVTZ0o0Vks3aEN6T3lFUENWLTlTZ25tbW9QRmxKM1lPeE53ZklqUG9oT1JHUjJYc1ZHRmpxZG52RnhCRlZkXzBmdVdSTjBua05HdzBtX3k1UmFOQW9yZ2U2VFhYSkp3NU1HaGctcmUzQXBTWlU4M1JGbWtBRWpQV2thQQ?oc=5",
-   "data": "2026-12-07T20:24:35+00:00"
-  },
-  {
    "titulo": "Contorno Norte de Caraguatatuba(SP) será bloqueado de terça até sexta-feira",
    "fonte": "Estradas",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbHZIcER1b2MtRGt4VDFDVEpHcTVySUhERUxjYkJOQ18xMzR5OGhfOGpnM2stZlBFTEg5UXlYZmRoQzlCTkhEMmY2Y1RJWUNlZG1td3BRXzFJS2hYQnRlVFV3U2tldWxrSFdUSW5nV2kzODhhX0hHY2hhbWVzNU1ycmFpeGwybXdUSnBadDVYc3U0RUtTSUVBVm1OLUN5Qjg?oc=5",
@@ -87,6 +87,12 @@
    "data": "2026-12-07T12:16:50+00:00"
   },
   {
+   "titulo": "Carro derruba poste na Avenida Antônio Pincinato, sentido Eloy para o Centro",
+   "fonte": "JORNAL DA REGIÃO",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUG9ZeThKdXB1NUFxamplMWpUTVpaZnJrWnhRRGVWX3hYOHpkRk1xSjR6Y2lxdzRUaXNvcy1ISUxhb2FhWGRUU0hUdVpKaURKWC1WdS1fNlZ1VEFsdjN6Wkp0UTlRM3RCQndjeTVoNFdWZ3E5bGNEZEhaQXl0OE4zNDU5RjNzTF9Idlc2eUtDMDRYXzVWeU5tdVZUQVFBazZxejF2RWhESm0?oc=5",
+   "data": "2026-12-07T09:47:50+00:00"
+  },
+  {
    "titulo": "Líder dos caminhoneiros orienta a iniciar greve à 0h desta segunda",
    "fonte": "Gazeta do Povo",
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTEFtVXoxU3N0ZDA0d1F1MlNQTUZpU0FXYnR5NVltbDdpNE5iSlJmVHVXb180N1Uxa2ttb3Y1Z3F5Q0paVVRHUEpJTkw0eXFTTVBWNmJyN0hWeHU2bndwQXpmMzdJaXlxMmZPUWc4VlNTbDQzTWwxa1hJTTJ5Snd1aDlzVjZkV1JjVFQ0TkJRM1ZGNWpLUnJDQ1EzQnpHTnFXLV80OVFjVk9GaWJzNFBhMkRYM0V3dW5heGNHWWNLd0tjLTQ?oc=5",
@@ -97,18 +103,6 @@
    "fonte": "Rádio Itatiaia",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSHplZHR0UjhOaTllQVBUSmg0cURRRGpBLUJQUHdnbVVKTmZFcDV0d1RxRVJ2Y1hRaGdNX1F5RnY1MXpxS2JkYks1bjYyUUxCa1Zoc3VhNmJzMy1YNEVvT2F2VlJMVFp0UVhzbWI4UmVXUGZ3X0s5NHpFOFBfYUN5ZjlIVk1CUlQ0NElkTi1mSWREM1hKazhILWpDQ0RlbmxpWGlvX2s5S3d0TjItUjVNRHJ6ZnlMcjhK?oc=5",
    "data": "2026-12-06T18:03:40+00:00"
-  },
-  {
-   "titulo": "Com metade das passarelas prevista só para 2027, obras na BR-101/SE avançam a passos lentos",
-   "fonte": "Estradas",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSVBDd1kzVDRidGpiNnRXc2xDN2szdzE5ZVJJWG9ZTmR4M1EzaWswaHJqUGZxUVJsdXhOaHdHRG56eWZCUTdDMDlheEV6enQ4YXdqSTN0d3ZrMjRzZGRSQ0NQeEpaY1FwM2gtOXp2d1B4QXpVSlBsTmJCMy00Uk5VWFF6dG52dUhneUlNUXJOM0pYVE1HTUxjY1dETlNkWkd3Zm5LU0NLbkxwLWFyb1lMNjZXU1AxSVZsZ2xBMGdTSmQwRUppaUJoaQ?oc=5",
-   "data": "2026-12-06T15:45:09+00:00"
-  },
-  {
-   "titulo": "BMW e moto batem na SC-401, em Floripa, e motoqueiro morre; motorista foi multado por recursar teste de bafômetro",
-   "fonte": "Estradas",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPWnRNdzA0Q2U4b2htTDRZMDJscjRNNFdPNDd2NjBvLVVYUTVfcnI4cDE4MjlNYjRwUHJtSEZhSEF2ek5jTm5lV01sU085Mi16T0ptdWloUWtwSXdaV1BIMHJFbWoxODgxMkVndXp6ZFhjREM1RmU3V2dNLUZYS01uRi1wd0NRdmlJR0c1OVNkNkdpOFFVc1EtRnk2NVlraDZyYXJRRFBreFh4YTJmbnU3YWhwQVgtRWs0cG1QYXJhTHVrbm5EQTIyUzZ0UHBhVzZi?oc=5",
-   "data": "2026-12-06T14:10:32+00:00"
   },
   {
    "titulo": "Antigamente, caminhoneiros eram mais respeitados nas estradas: o que mudou?",
@@ -145,6 +139,12 @@
    "fonte": "Natal em Foco",
    "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQWEN2X0tjYkQ5QTJBdjl0TjZXSmI5cmdnWVI0cHFVNG1DaWxkMnBXUl9jVV83TS01YldhNUEwdE9fZjJfTmZWdGh3TkFXbkxwT0Nmd2VCbXZ1ZEVCN3JucDFTRG1Ta2ltclY3TG5fbkhhUVhsQ3JxRzkwV3lxUGZ3M3ZiY2VNZHFHTFhwMklWYW42aDBvX0piSW5DaDd5OWFGdW9tMUx3eUZXWC1sbDc1MVRveDZqNGZfbC15VDFRX1NGTGZxYlh2bmRLV3pocS1kY21vQThGUGo3X19PaGhudkQza001QndJSnMwSVNWa2FNVGpsaFRkaVJQY2V5RDFwZ3pzN1ZB?oc=5",
    "data": "2026-12-05T10:28:37+00:00"
+  },
+  {
+   "titulo": "Desvio de tráfego será implantado na BR-101/SC, em Paulo Lopes",
+   "fonte": "Estradas",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcy0zaTg5SkpXVjFxVGlEaEwyaDYwZ0I4STROeUZTY0FWQjJ6UmdBS0oyeHRlUmRSdFN1WkN5VUkxYzVTMnVfbkJrUTVZUl9lLUxpZjNVcGh0NUYzSjU4ZlNkTHhvRDV2R21MN2p6bmdHTHVQMUdsMnVZUUVYNFMxZlpfQXBXY1ZWZ2xFdmdkMA?oc=5",
+   "data": "2026-12-05T04:00:06+00:00"
   },
   {
    "titulo": "Sindicato dos Rodoviários e empresas voltarão a se reunir em 7/12 sobre escala 5x2",
@@ -231,6 +231,12 @@
    "data": "2026-11-27T14:05:57+00:00"
   },
   {
+   "titulo": "Greve na Caixa prejudicou quem dependia de financiamento de imóveis",
+   "fonte": "JORNAL DA REGIÃO",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQanFOT0RKYjhqanhaalpJRGV3enMzNGFMc3lyTVZSWm9PR1Y4Vk1RejFNdFlUYnpoSzhlSkdnOUxWSDk2OXRDUkFldXRONHZYMWpoNWJ2QjFlX25pb3JzOVBEQmRMTDI0bWVpcEJuUkFIMmJnMXZHbFFrbHJyZWZpUE1jVDZEQTJkVDhaUnpMa1piVVhOY2ZFZ2JrdnpXdw?oc=5",
+   "data": "2026-11-27T08:00:00+00:00"
+  },
+  {
    "titulo": "Greve dos caminhoneiros no RN continua após audiência sem acordo no TRT",
    "fonte": "Blog do Jasão",
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdkNVYVJmdUZlZ1IxXy0yeTNsSFlabGEtaTFpeVZPTVd3YzRSbnJvRlVkYW1keTBFdjJmNXYxdGQxanZKTHBFOXJ3ajhBdmVvVUNjVUktQ0JIUHEydjl5Q2N3OEFwdjRyTUJuZWwydml3QnB4dTk5dUF4ZEduMFp4RFRtd1RZdUtOcmc?oc=5",
@@ -241,12 +247,6 @@
    "fonte": "BNews RN",
    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYXhiMmJDRnVuNV9YZ2NhR3pESXpXeHpPNFE2cjQ0OTJDaWNLQy1qZ1hSVzVUZDhFb3RvU19QNXhXdTIwM0RObkpwQmcxMG50MHI2UlU3d3FkakRrLTBiOXdPSlJWM0hTUEZQZUt0dHRidi1YNkJLOUJtb0Jjd29aT3VQTy1fdmtVM2xXZUtLZjB2TUoxTG0wQmRKQlBwZWZXWF9QN2thXzdEc3ZzR3ZyZ2JoQ2c3QXprMm5mMXJoMWhjdHZVNTE0ZdIBzgFBVV95cUxPb2wzRk9XWlBvRFlpdDQ4R050ZjZXX1RST1hrdkdPS3RMTmxfUDdyOTB3a25vT0s0S21OVHJndHBsbk8wbEQ2MkVqMTNZQ2VhX3hDbktrVExPampoQmRmN09FMmNZa0tHUVdDZy02VFhWVU5KcFdnc1FuTHpQSExkQnB0V2VqQkxES0EzbGhxU1dlLU4yWlFLd3IzRlhvSEpGeEFtWXdkUHFObWl3b3dacmNMYmJNZnJLeE1jTFUxY25lSzBPdUpxQy11NmI3Zw?oc=5",
    "data": "2026-11-26T22:09:50+00:00"
-  },
-  {
-   "titulo": "Homem diz ao motorista de ônibus que é da PRF para não pagar passagem e acaba preso pela PRF",
-   "fonte": "Brasil do Trecho",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA2WUVwSzZTMk1hWjBkdEdPVnU3Rlo1cXdmZDN2eEJzTXRKX3JlRzBhdlZGQ0NNLXpETWczRTRwbHBOc0FNeFFBTEYzYlZxSmxBSlFHUF81M1V1QkRrbDYtZ3d3Tm5LamJNVndXVjhXZGZNcldYRnc?oc=5",
-   "data": "2026-11-26T20:19:03+00:00"
   },
   {
    "titulo": "Operação reforça patrulhamento em pontos de parada de caminhoneiros na região de Jaguariúna",
@@ -291,15 +291,15 @@
    "data": "2026-11-26T08:00:00+00:00"
   },
   {
-   "titulo": "Rio Grande do Norte tem terceira pior cobertura de coleta seletiva do Nordeste; apenas 41 municípios oferecem o serviço",
-   "fonte": "Natal em Foco",
-   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOWnlQY1d6MEFZOGFYcWM2ZDZsdFl6eWw4V0doQ0h6cGg3N0lBdmZ6QktPYjNUcnZLa0pVVjJqSnpHUmEtQWYtNnd2Mmd5a1ZHNThuTVlJZC1lY0dHODgxN19pclJXVmpFdTVzaFJ6dG9CUEFuVG93TnQ3cEIwRWJrSk5URTk5MVkwUXJ1ZWJ5T1kyNEdyVjQzRWxBWk51aXNCN3Zzb0wyWTh0TExiSEtEdTZ4bHdjVFJHRG9xQTRST3pjSUJpSExLZ3RDaXZCX0oxNHJ2YUJxVzQ1bW5fZ0thMWtjLWc0Q0d4UGhobXFJbjg?oc=5",
-   "data": "2026-11-26T08:00:00+00:00"
-  },
-  {
    "titulo": "BR-040 terá ponto de descanso para caminhoneiros em Minas; veja onde",
    "fonte": "Rádio Itatiaia",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPa0ZwMlNKdkpYeGV1SEVpYWJ3UGdpcU5hbGVSUEJfbGI3UmhwVHlRZW1WWjhxZDdSVTBySVRWbkdobUNZY3hIRmJNakVHZ0YxdWdSY3JVazRqYk4yWVhmLWx6S3ZkaG5jbkx3TFFyd21jVkxabDdONVhXT1FHUFcybUVxNXB1RW4zd29SQ2V0SS1qdndLTU5BZzQzWFoxT3FRc3lLelBYeTA4bDk0LUpKd0Nma0U?oc=5",
+   "data": "2026-11-26T08:00:00+00:00"
+  },
+  {
+   "titulo": "Rio Grande do Norte tem terceira pior cobertura de coleta seletiva do Nordeste; apenas 41 municípios oferecem o serviço",
+   "fonte": "Natal em Foco",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOWnlQY1d6MEFZOGFYcWM2ZDZsdFl6eWw4V0doQ0h6cGg3N0lBdmZ6QktPYjNUcnZLa0pVVjJqSnpHUmEtQWYtNnd2Mmd5a1ZHNThuTVlJZC1lY0dHODgxN19pclJXVmpFdTVzaFJ6dG9CUEFuVG93TnQ3cEIwRWJrSk5URTk5MVkwUXJ1ZWJ5T1kyNEdyVjQzRWxBWk51aXNCN3Zzb0wyWTh0TExiSEtEdTZ4bHdjVFJHRG9xQTRST3pjSUJpSExLZ3RDaXZCX0oxNHJ2YUJxVzQ1bW5fZ0thMWtjLWc0Q0d4UGhobXFJbjg?oc=5",
    "data": "2026-11-26T08:00:00+00:00"
   },
   {
