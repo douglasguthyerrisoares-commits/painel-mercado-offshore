@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T23:20:25Z",
+ "atualizado": "2026-12-09T23:50:22Z",
  "busca": "(greve OR paralisação OR paralisacao) (caminhoneiros OR \"transportadores autônomos\" OR CNTA OR Abrava OR CNTTL OR \"Sindicato dos caminhoneiros\") when:14d",
  "itens": [
   {
@@ -9,22 +9,10 @@
    "data": "2026-12-09T17:46:44+00:00"
   },
   {
-   "titulo": "Mega-Sena acumula para R$ 7 milhões; confira os números sorteados",
-   "fonte": "JORNAL DA REGIÃO",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQajlfbmFBX1N1bUlBYkVnUkpIb2U3ODFoSXp3cTVpemlydGR0cXNTVnVDaHBrU296aWRZWV9MeXd3YmhVcjVVYXFmZ0lFQWZWQXpjVm9BOElLMmlXMGR6SzJOSlZaUWVLUFVoSEhiempIN2ZpdWliLUluX0tVNUIxMkxGUFMtclI0cVIyTEg1dFVIRVpoUlg4SQ?oc=5",
-   "data": "2026-12-09T17:22:40+00:00"
-  },
-  {
    "titulo": "Novo ponto de parada para caminhoneiros na BR-381 terá vagas para bitrem, tomadas para frigorífico e área para cargas perigosas",
    "fonte": "Blog do Caminhoneiro",
    "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPZTRqSmk2R1hVem1wM2NuQ29Zc2tjMEpScmJhMVFqdHlEOS1oNEFVQlh2VUkzdUZJY2ZPUzhXNmFwU3BWVUQ0TEttZl9mV1c3WEljbDExQmd3aG1VcnJyS05NTUl3bE12cWkyVHNCR0NGeFp4UnBhY01zRXVzRXRCOUZBRWhWZEw4aUhjdi1STkFCaXFyVXNkbVhDZWZkcTNBZGZjaG9LNDNEYzVNZ1hVSlhlZWJnQ1VrNEVaSWVYOFlhRWhWWXBiMFRrR21ianNZNy1kdklJU2hUZm93WWZJWXJNaldublJiV0QyR0JPcDBYVFJlTUFaT0ln?oc=5",
    "data": "2026-12-09T14:54:37+00:00"
-  },
-  {
-   "titulo": "Indústrias relatam alta de cerca de 16% no custo do frete após adoção do piso mínimo",
-   "fonte": "Studio Notícias",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSXpSU1ZjODZEZC1IRGVtb09DSmRodVYtNm43ZEliV2k5SERQVGt4SUMwQjFuWkNNUlJuUnNCT09WQTlVd2Z4RlpFM3hKQmF1MXhBZnZ0dC1QNExfT0FkOUVwMTNlQzE2YWpNSUNQQzNNRHduLVpZYi1LUm1fYmJLdmFRRlR6WGtjbGVnQi1UMGo5dG1GOE5TQjFKUnJGVUJDZ2Y4R0tMb1Y0UFZCTlBLX2tNWmlfVjUz?oc=5",
-   "data": "2026-12-09T14:33:32+00:00"
   },
   {
    "titulo": "Jornada excessiva e envelhecimento agravam saúde de motoristas",
@@ -37,6 +25,12 @@
    "fonte": "Brasil do Trecho",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQU2NGYU56WU0teHR1T25Uc3c3cnlnbzkxbFAyS21MQVdhazFJQUVxUFg4TzY3ZllGbEhoRjlmT3ZVUy12MDJQd18xSlljVmNsSmJTcXhEbGxEaXJGdVlSVHJQY2YtbjB4Uk5NdFZZX1pYUHM0cXBIel90QTFCWXBTcElUX3pGMGhfeTZMMTRlNTcxQUk?oc=5",
    "data": "2026-12-09T13:52:39+00:00"
+  },
+  {
+   "titulo": "Rodovias brasileiras têm ao menos 4 mortes e 2 feridos graves em sinistros em 14 horas",
+   "fonte": "Estradas",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVWZzTVlac0wxOGt5R29JTW9JbmctUHNueTR2b091VHFoNEt1VmE5VGlPTHE3TkRIaGMwV2w1eVkzUDVncjA2ZzRIUnJBalFhMmJGRlpUTEhEbmVkdTktU2o1cU16TGx5Q3pzc0tvNmczcW11VEZfZ1NZZkJfRGxEcUY4TGRyaE1tVWlqbGZZU045UWphRENDVGdnUnhDTHppcGtmaE4wNmhJQTBJa2xUcg?oc=5",
+   "data": "2026-12-09T11:47:10+00:00"
   },
   {
    "titulo": "Polícia Civil de SP investiga causas do acidente na SP-052 com 15 feridos, em Cruzeiro",
@@ -59,7 +53,7 @@
   {
    "titulo": "Amigos e familiares de caminhoneiro que morreu na MS-382 protestam por mudanças em rotatória",
    "fonte": "G1",
-   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOYXdCcnllVXA1UGJySU1Jckgwd3RodGxOZTViWFdUcjU3YVVFMWZ1WGVmbGZDNFdzaThoMHJRZEdDZURqQ19CNTNhaXI5a2JLRU9iUHM3VENoUDRsN1V6QUNESHlaejU4RVh4dHhiRTRPd0pxM2FCaHJzWXF2YXFEVlp1MC1wX0h3SVdBemJvOU1qSTFCY1pkSU1BWlE3RWo4elZ0bTFmR3ZCNHRRSVFqUHR2eFNhQ19GNk8wc2RRVThtdmxBYVRMa3pzdFdVdWQwc1JHNUVIZlA4NjNsUWRCUnk3S1gxMjdPa2s5VWZzRHY3UdIBgAJBVV95cUxNQ1NYaW45X2h3c3JYV284bVdYd1ltLUdIYklRM1dZck5PMEk0b3R6N2pmYkFoNDJHOHE0U08zd3UxSjZpeW50S3RJSm9LYWtDYVhPSUNFbXk0eUZmUk11a2l3LS05SXdIdGJkUXZEXzk3XzRKUUdKdmpYZ09ZaHNYSXM1MzdTNnF0TFd2UGZzb20yWVlfNkQ4TDdFemVSZEdQZU44NWhIQThOT1hqNFRMWDBRRXhpdXhvNHBiOHRCSzBqanh4aFRyZG56MThfeWFpbE1oZzNMdGxlWDd4WjFQclhHeFNENElid09nQWQxMUk5WDE5cVV4cmgzM3hobjUt?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNQ1NYaW45X2h3c3JYV284bVdYd1ltLUdIYklRM1dZck5PMEk0b3R6N2pmYkFoNDJHOHE0U08zd3UxSjZpeW50S3RJSm9LYWtDYVhPSUNFbXk0eUZmUk11a2l3LS05SXdIdGJkUXZEXzk3XzRKUUdKdmpYZ09ZaHNYSXM1MzdTNnF0TFd2UGZzb20yWVlfNkQ4TDdFemVSZEdQZU44NWhIQThOT1hqNFRMWDBRRXhpdXhvNHBiOHRCSzBqanh4aFRyZG56MThfeWFpbE1oZzNMdGxlWDd4WjFQclhHeFNENElid09nQWQxMUk5WDE5cVV4cmgzM3hobjUt0gGAAkFVX3lxTE1DU1hpbjlfaHdzclhXbzhtV1h3WW0tR0hiSVEzV1lyTk8wSTRvdHo3amZiQWg0Mkc4cTRTTzN3dTFKNml5bnRLdElKb0tha0NhWE9JQ0VteTR5RmZSTXVraXctLTlJd0h0YmRRdkRfOTdfNEpRR0p2alhnT1loc1hJczUzN1M2cXRMV3ZQZnNvbTJZWV82RDhMN0V6ZVJkR1BlTjg1aEhBOE5PWGo0VExYMFFFeGl1eG80cGI4dEJLMGpqeHhoVHJkbnoxOF95YWlsTWhnM0x0bGVYN3haMVByWEd4U0Q0SWJ3T2dBZDExSTlYMTlxVXhyaDMzeGhuNS0?oc=5",
    "data": "2026-12-08T18:03:31+00:00"
   },
   {
@@ -255,6 +249,12 @@
    "data": "2026-12-04T12:32:43+00:00"
   },
   {
+   "titulo": "Veja quais dias evitar a Dutra (BR-116) no trecho da Serra das Araras(RJ)",
+   "fonte": "Estradas",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbFFvYWJXTVVvVm9lU2NUUkZNM2c4SzJzcXhtaEFFZlhCVmxocVB1UmdhREdqeHQ1UkhNVGxKN2E3RHVGdHlMOTk5T0dpLWhFMUZfVzJ0RUc5ZUVhWmZxVU9tRVdueFp1d2RpLVgtSDVWYmlWV2RqcHdXRzhWMkxtTUxvR3k4czRpSlNZN19GeXlhYjhJTGNMUG5n?oc=5",
+   "data": "2026-12-04T03:18:07+00:00"
+  },
+  {
    "titulo": "Nenhum direito a menos: Todo apoio à greve dos rodoviários de Vitória",
    "fonte": "Confederação Nacional Dos Trabalhadores Em Transportes e Logística",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcV9OQzh1VVM1TThJN2lHWDBfQVg4dTNUQkdWeEp4dU80M05WY2hIZUsyMFJGcTV6R1JHMGRldXFXUDBJUWk2cGt3ZXBTcmlVZHJRRVQzZTBlblBkaE1mNkpPd1RkeVg4VjFVeEI3LUhtX2ZzRnlLNTNHVjM5OHVybUdzRGhVX1BhcDBuOUlMUWtXbnAxODFnQ2E5emxWaHhBdnhsMkJB?oc=5",
@@ -315,6 +315,12 @@
    "data": "2026-11-27T08:00:00+00:00"
   },
   {
+   "titulo": "Greve dos caminhoneiros no RN continua após audiência sem acordo no TRT",
+   "fonte": "Blog do Jasão",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdkNVYVJmdUZlZ1IxXy0yeTNsSFlabGEtaTFpeVZPTVd3YzRSbnJvRlVkYW1keTBFdjJmNXYxdGQxanZKTHBFOXJ3ajhBdmVvVUNjVUktQ0JIUHEydjl5Q2N3OEFwdjRyTUJuZWwydml3QnB4dTk5dUF4ZEduMFp4RFRtd1RZdUtOcmc?oc=5",
+   "data": "2026-11-26T22:11:00+00:00"
+  },
+  {
    "titulo": "Sem acordo sobre plano de saúde, greve dos caminhoneiros no RN vai parar na Justiça",
    "fonte": "BNews RN",
    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYXhiMmJDRnVuNV9YZ2NhR3pESXpXeHpPNFE2cjQ0OTJDaWNLQy1qZ1hSVzVUZDhFb3RvU19QNXhXdTIwM0RObkpwQmcxMG50MHI2UlU3d3FkakRrLTBiOXdPSlJWM0hTUEZQZUt0dHRidi1YNkJLOUJtb0Jjd29aT3VQTy1fdmtVM2xXZUtLZjB2TUoxTG0wQmRKQlBwZWZXWF9QN2thXzdEc3ZzR3ZyZ2JoQ2c3QXprMm5mMXJoMWhjdHZVNTE0ZdIBzgFBVV95cUxPb2wzRk9XWlBvRFlpdDQ4R050ZjZXX1RST1hrdkdPS3RMTmxfUDdyOTB3a25vT0s0S21OVHJndHBsbk8wbEQ2MkVqMTNZQ2VhX3hDbktrVExPampoQmRmN09FMmNZa0tHUVdDZy02VFhWVU5KcFdnc1FuTHpQSExkQnB0V2VqQkxES0EzbGhxU1dlLU4yWlFLd3IzRlhvSEpGeEFtWXdkUHFObWl3b3dacmNMYmJNZnJLeE1jTFUxY25lSzBPdUpxQy11NmI3Zw?oc=5",
@@ -351,15 +357,15 @@
    "data": "2026-11-26T08:00:00+00:00"
   },
   {
-   "titulo": "Rio Grande do Norte tem terceira pior cobertura de coleta seletiva do Nordeste; apenas 41 municípios oferecem o serviço",
-   "fonte": "Natal em Foco",
-   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOWnlQY1d6MEFZOGFYcWM2ZDZsdFl6eWw4V0doQ0h6cGg3N0lBdmZ6QktPYjNUcnZLa0pVVjJqSnpHUmEtQWYtNnd2Mmd5a1ZHNThuTVlJZC1lY0dHODgxN19pclJXVmpFdTVzaFJ6dG9CUEFuVG93TnQ3cEIwRWJrSk5URTk5MVkwUXJ1ZWJ5T1kyNEdyVjQzRWxBWk51aXNCN3Zzb0wyWTh0TExiSEtEdTZ4bHdjVFJHRG9xQTRST3pjSUJpSExLZ3RDaXZCX0oxNHJ2YUJxVzQ1bW5fZ0thMWtjLWc0Q0d4UGhobXFJbjg?oc=5",
-   "data": "2026-11-26T08:00:00+00:00"
-  },
-  {
    "titulo": "BR-040 terá ponto de descanso para caminhoneiros em Minas; veja onde",
    "fonte": "Rádio Itatiaia",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPa0ZwMlNKdkpYeGV1SEVpYWJ3UGdpcU5hbGVSUEJfbGI3UmhwVHlRZW1WWjhxZDdSVTBySVRWbkdobUNZY3hIRmJNakVHZ0YxdWdSY3JVazRqYk4yWVhmLWx6S3ZkaG5jbkx3TFFyd21jVkxabDdONVhXT1FHUFcybUVxNXB1RW4zd29SQ2V0SS1qdndLTU5BZzQzWFoxT3FRc3lLelBYeTA4bDk0LUpKd0Nma0U?oc=5",
+   "data": "2026-11-26T08:00:00+00:00"
+  },
+  {
+   "titulo": "Rio Grande do Norte tem terceira pior cobertura de coleta seletiva do Nordeste; apenas 41 municípios oferecem o serviço",
+   "fonte": "Natal em Foco",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOWnlQY1d6MEFZOGFYcWM2ZDZsdFl6eWw4V0doQ0h6cGg3N0lBdmZ6QktPYjNUcnZLa0pVVjJqSnpHUmEtQWYtNnd2Mmd5a1ZHNThuTVlJZC1lY0dHODgxN19pclJXVmpFdTVzaFJ6dG9CUEFuVG93TnQ3cEIwRWJrSk5URTk5MVkwUXJ1ZWJ5T1kyNEdyVjQzRWxBWk51aXNCN3Zzb0wyWTh0TExiSEtEdTZ4bHdjVFJHRG9xQTRST3pjSUJpSExLZ3RDaXZCX0oxNHJ2YUJxVzQ1bW5fZ0thMWtjLWc0Q0d4UGhobXFJbjg?oc=5",
    "data": "2026-11-26T08:00:00+00:00"
   }
  ]
