@@ -1,7 +1,13 @@
 {
- "atualizado": "2026-12-09T16:20:22Z",
+ "atualizado": "2026-12-09T16:50:21Z",
  "busca": "(greve OR paralisação OR paralisacao) (caminhoneiros OR \"transportadores autônomos\" OR CNTA OR Abrava OR CNTTL OR \"Sindicato dos caminhoneiros\") when:14d",
  "itens": [
+  {
+   "titulo": "Engavetamento de caminhões interdita quatro faixas da Bandeirantes",
+   "fonte": "JORNAL DA REGIÃO",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZzVubVJVa2JfOS1wZ0RYd1hDcHJoeDJBNnJjYlVFVVhlZEJXZmFKc1poTXBCVjFrVWswTjRtUWRrYTYtbzVyQ092LWJtYXJOUmtuTVREWTlPQWZEekVINVR4MlhZNzBLcThuQ3hnNHBkN0dVYmRGWXdXNHY4MnRoSkItd3NWeFFsbW9ETE9yUm5qQWpJbkZkRm9kNU4?oc=5",
+   "data": "2026-12-09T16:13:56+00:00"
+  },
   {
    "titulo": "Novo ponto de parada para caminhoneiros na BR-381 terá vagas para bitrem, tomadas para frigorífico e área para cargas perigosas",
    "fonte": "Blog do Caminhoneiro",
@@ -13,6 +19,12 @@
    "fonte": "Estradas",
    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNZzF1OVJDU2t4dTREVjF3dmZidWM3RGxfOFIzbklRM1k4STM2WkxXT1B1N3JuMkpXV0owcEpDUXdfMHp6eUdKTmp3bVhLSGdUNlNfYlVoUE5qelVPczNVYm5mMl9fdzRuTi1CeWd3MnV6eHBXV3A5cUQ3WF9UMGcwNGdnbm1kamhmR3BTQnVfYmFWU3E2NU1yUU5vOWZpSU5vNUt6UGlpaTFoVlBiREY4OXk3UXBoZDU2cjdNSjhhb2VERDgxMGtYZ0NNWVNSUXVSQ3daUjdvZw?oc=5",
    "data": "2026-12-09T13:54:43+00:00"
+  },
+  {
+   "titulo": "57,3% dos caminhoneiros aceitam fretes abaixo do piso mínimo por necessidade, revela pesquisa",
+   "fonte": "Brasil do Trecho",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQU2NGYU56WU0teHR1T25Uc3c3cnlnbzkxbFAyS21MQVdhazFJQUVxUFg4TzY3ZllGbEhoRjlmT3ZVUy12MDJQd18xSlljVmNsSmJTcXhEbGxEaXJGdVlSVHJQY2YtbjB4Uk5NdFZZX1pYUHM0cXBIel90QTFCWXBTcElUX3pGMGhfeTZMMTRlNTcxQUk?oc=5",
+   "data": "2026-12-09T13:52:39+00:00"
   },
   {
    "titulo": "Prefeito de Rio Bonito é morto a tiros",
@@ -36,12 +48,6 @@
    "titulo": "Ponto de parada na Dutra vira atração turística pela iluminação natalina",
    "fonte": "Estradas",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRUNvM3doOUJRM0ZIV29LQ0hNMXo2WnUyMGtRNWRHakhxSGQtb0lST1Z2bjF0b2VhMVdyNE1WbEFXNVNLcXZFQmNZV18wRGhKQTlyZHVTSWlmeXNmWXNaR2ZqTVB2MHdWMVB2ODBOSDNBUTczZDNVellFUmhHa1d5OVZKMi1iOHhMOExsazRCWkt3ZTR0TTdKVU5BLTBNZw?oc=5",
-   "data": "2026-12-09T10:41:30+00:00"
-  },
-  {
-   "titulo": "Shopping Arco-Íris Roseira entra no clima de Natal e atrai visitantes",
-   "fonte": "Estradas",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNX19JRWNlQk1nNkxkZE1aV1NRQmx6dE9aRjlyTXFTTnhEcHJYWEJpd09wMWxUX1JKQ2dTbU9OeXFTYjZJRzJoUlhnSHlWSjQyZGlyNXh2Skwzc3hMMlRzZWNFbmRLaFA4ZlplSGNDV0FnYUp6eEszZFpRWWdhNmxXZnVtdkh5MTFuM3JXalpGelhEc1RYQlRSVTJ4UWpXbXNkNTVGdDY5UHNYekwyLUExeFotVWxmMWVTTE43RzIxMXRwaFFYRk5PWC1ITGE1WHFsM09GVUNSTUw2dw?oc=5",
    "data": "2026-12-09T10:41:30+00:00"
   },
   {
@@ -181,12 +187,6 @@
    "fonte": "Rádio Itatiaia",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSHplZHR0UjhOaTllQVBUSmg0cURRRGpBLUJQUHdnbVVKTmZFcDV0d1RxRVJ2Y1hRaGdNX1F5RnY1MXpxS2JkYks1bjYyUUxCa1Zoc3VhNmJzMy1YNEVvT2F2VlJMVFp0UVhzbWI4UmVXUGZ3X0s5NHpFOFBfYUN5ZjlIVk1CUlQ0NElkTi1mSWREM1hKazhILWpDQ0RlbmxpWGlvX2s5S3d0TjItUjVNRHJ6ZnlMcjhK?oc=5",
    "data": "2026-12-06T18:03:40+00:00"
-  },
-  {
-   "titulo": "EPR Litoral Pioneiro finaliza serviços de içamento de vigas em pontes e viadutos na BR-277/PR",
-   "fonte": "Estradas",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOU1hYa0N4cmpCdzFNYjdySWprTXNPN0MzUk1Uc2d4dmRIMEpwLVJKSVBzZEtZS0NoMUtnY2x4bmhVblJsdHBwS01TTHBnY2FVV3lfSVFwQ2ItMW5oQW5ldHM1SVNKLTZsWVhzQm1YNDNuVnFQSnBaSWZIQkdGVks4RzcyVG55SFhTSHJuX2NQbV9yVll5SVNybUJrZjFPMEZoYmg4bXVNS0gyV3BmdEl1R1RUZ0t2U3dLOUE?oc=5",
-   "data": "2026-12-06T14:36:38+00:00"
   },
   {
    "titulo": "DER do Distrito Federal suspendeu automaticamente a CNH de 125 motoristas",
@@ -351,15 +351,15 @@
    "data": "2026-11-26T08:00:00+00:00"
   },
   {
-   "titulo": "BR-040 terá ponto de descanso para caminhoneiros em Minas; veja onde",
-   "fonte": "Rádio Itatiaia",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPa0ZwMlNKdkpYeGV1SEVpYWJ3UGdpcU5hbGVSUEJfbGI3UmhwVHlRZW1WWjhxZDdSVTBySVRWbkdobUNZY3hIRmJNakVHZ0YxdWdSY3JVazRqYk4yWVhmLWx6S3ZkaG5jbkx3TFFyd21jVkxabDdONVhXT1FHUFcybUVxNXB1RW4zd29SQ2V0SS1qdndLTU5BZzQzWFoxT3FRc3lLelBYeTA4bDk0LUpKd0Nma0U?oc=5",
-   "data": "2026-11-26T08:00:00+00:00"
-  },
-  {
    "titulo": "Rio Grande do Norte tem terceira pior cobertura de coleta seletiva do Nordeste; apenas 41 municípios oferecem o serviço",
    "fonte": "Natal em Foco",
    "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOWnlQY1d6MEFZOGFYcWM2ZDZsdFl6eWw4V0doQ0h6cGg3N0lBdmZ6QktPYjNUcnZLa0pVVjJqSnpHUmEtQWYtNnd2Mmd5a1ZHNThuTVlJZC1lY0dHODgxN19pclJXVmpFdTVzaFJ6dG9CUEFuVG93TnQ3cEIwRWJrSk5URTk5MVkwUXJ1ZWJ5T1kyNEdyVjQzRWxBWk51aXNCN3Zzb0wyWTh0TExiSEtEdTZ4bHdjVFJHRG9xQTRST3pjSUJpSExLZ3RDaXZCX0oxNHJ2YUJxVzQ1bW5fZ0thMWtjLWc0Q0d4UGhobXFJbjg?oc=5",
+   "data": "2026-11-26T08:00:00+00:00"
+  },
+  {
+   "titulo": "BR-040 terá ponto de descanso para caminhoneiros em Minas; veja onde",
+   "fonte": "Rádio Itatiaia",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPa0ZwMlNKdkpYeGV1SEVpYWJ3UGdpcU5hbGVSUEJfbGI3UmhwVHlRZW1WWjhxZDdSVTBySVRWbkdobUNZY3hIRmJNakVHZ0YxdWdSY3JVazRqYk4yWVhmLWx6S3ZkaG5jbkx3TFFyd21jVkxabDdONVhXT1FHUFcybUVxNXB1RW4zd29SQ2V0SS1qdndLTU5BZzQzWFoxT3FRc3lLelBYeTA4bDk0LUpKd0Nma0U?oc=5",
    "data": "2026-11-26T08:00:00+00:00"
   },
   {
