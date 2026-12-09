@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T18:50:21Z",
+ "atualizado": "2026-12-09T19:20:21Z",
  "busca": "(greve OR paralisação OR paralisacao) (caminhoneiros OR \"transportadores autônomos\" OR CNTA OR Abrava OR CNTTL OR \"Sindicato dos caminhoneiros\") when:14d",
  "itens": [
   {
@@ -27,12 +27,6 @@
    "data": "2026-12-09T14:54:37+00:00"
   },
   {
-   "titulo": "Indústrias relatam alta de cerca de 16% no custo do frete após adoção do piso mínimo",
-   "fonte": "Studio Notícias",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSXpSU1ZjODZEZC1IRGVtb09DSmRodVYtNm43ZEliV2k5SERQVGt4SUMwQjFuWkNNUlJuUnNCT09WQTlVd2Z4RlpFM3hKQmF1MXhBZnZ0dC1QNExfT0FkOUVwMTNlQzE2YWpNSUNQQzNNRHduLVpZYi1LUm1fYmJLdmFRRlR6WGtjbGVnQi1UMGo5dG1GOE5TQjFKUnJGVUJDZ2Y4R0tMb1Y0UFZCTlBLX2tNWmlfVjUz?oc=5",
-   "data": "2026-12-09T14:33:32+00:00"
-  },
-  {
    "titulo": "Jornada excessiva e envelhecimento agravam saúde de motoristas",
    "fonte": "Estradas",
    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNZzF1OVJDU2t4dTREVjF3dmZidWM3RGxfOFIzbklRM1k4STM2WkxXT1B1N3JuMkpXV0owcEpDUXdfMHp6eUdKTmp3bVhLSGdUNlNfYlVoUE5qelVPczNVYm5mMl9fdzRuTi1CeWd3MnV6eHBXV3A5cUQ3WF9UMGcwNGdnbm1kamhmR3BTQnVfYmFWU3E2NU1yUU5vOWZpSU5vNUt6UGlpaTFoVlBiREY4OXk3UXBoZDU2cjdNSjhhb2VERDgxMGtYZ0NNWVNSUXVSQ3daUjdvZw?oc=5",
@@ -43,6 +37,12 @@
    "fonte": "Brasil do Trecho",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQU2NGYU56WU0teHR1T25Uc3c3cnlnbzkxbFAyS21MQVdhazFJQUVxUFg4TzY3ZllGbEhoRjlmT3ZVUy12MDJQd18xSlljVmNsSmJTcXhEbGxEaXJGdVlSVHJQY2YtbjB4Uk5NdFZZX1pYUHM0cXBIel90QTFCWXBTcElUX3pGMGhfeTZMMTRlNTcxQUk?oc=5",
    "data": "2026-12-09T13:52:39+00:00"
+  },
+  {
+   "titulo": "Prefeito de Rio Bonito é morto a tiros",
+   "fonte": "JORNAL DA REGIÃO",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8zS1loMW1LbDVydzRCQ2l2eEljQXBDQ0ZpZ2FwMXhoSHFJUEtmVU5VdzRRUXBmMk5OQzFyaFVVeENLZ2VQR0NkeVpGWWpfa2NlbEZkcmJEcU5HY2VaRkZNOWRjOFFOaGlobFdIY1lkbnM4ZV9mczNn?oc=5",
+   "data": "2026-12-09T11:46:57+00:00"
   },
   {
    "titulo": "Polícia Civil de SP investiga causas do acidente na SP-052 com 15 feridos, em Cruzeiro",
@@ -183,12 +183,6 @@
    "data": "2026-12-07T17:25:22+00:00"
   },
   {
-   "titulo": "Rodovias da Motiva Sorocabana têm obras e interdições até domingo (13)",
-   "fonte": "Estradas",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZ1ZhV3hlcV9yRVRFcXNOcHVvZHM1aE1RUHV3ekg5dnNULXc5bjNCOGlTQUdfVmR2aVZGRWlqaUEtNEVSbnJlSTZ2a2dMSlU1RjlIaG9BQ3NoTEE2VjZXVTJ6UVQ3NmtzS2cxODhsbXlrV2VqTzBDX1J4SXdsaGxqaElzUi1Qb01HRG5Sb3ZSemc5U1poeHg4eQ?oc=5",
-   "data": "2026-12-07T15:56:12+00:00"
-  },
-  {
    "titulo": "Fronteira entre Argentina e Chile completa quase um mês fechada e prende caminhoneiros brasileiros na neve",
    "fonte": "Revista Caminhoneiro",
    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPTW9KWndsYUhjbHhiVTZnb2hNQ0RUT01fdWxZVmRSbWJCdGVrdjRHc2tPWUxRWmJBVlRQc013Uk1vM0gtV2NKWWlQQUVGUzdON3JMOUVLeF9tYlR2a1dWNVRORllEdDZkZnZWcHNZRFkxcGp3emUzZ2M3TmpJOVBhek9CNTVxVUwtOFB4RmZMVUtYZ3BtQ19jaGc2OW9Nai12c3g5d05VdTY5bG1JLWt3a3VLeW1LM1hYNVFIaklwS3gwb2FqS2x5dnJDTHpQY2dNSlVib3Zla0Z5LWs2TkE?oc=5",
@@ -303,6 +297,12 @@
    "data": "2026-11-27T19:33:34+00:00"
   },
   {
+   "titulo": "Felina Cris revela gastos com caminhão e desabafa: “A conta já não dá para pagar mais”",
+   "fonte": "Brasil do Trecho",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1QY1Q2OG1GUGNiemNnTjNwclVrUjRCRjlUY3U4ME5RTXdzOXJwWDhwTlB5VGFTd1FOVGY5LThVb09VUVpMS19ZWjNRUHU4YzFtN21CMU1HUHZIalJuWWxiQmkxSGlxT3lZT3BLZEVaVEhEQXZv?oc=5",
+   "data": "2026-11-27T14:05:57+00:00"
+  },
+  {
    "titulo": "JCARRION promete voltar ao Brasil para contratar novos caminhoneiros para trabalhar na Europa",
    "fonte": "Brasil do Trecho",
    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBybzZwZ3lONjdMZk9Hemx1enVkZ2RkTlZ6UGxURzVDUHRseXIyc0h4czVsOE5Lcnc1X09yczlUdEpNeGtCR080c0F5MGhlcDdycjRDRkJMbm1rQTNpNkhSSHRmc2hqVkJrMm9PUHozNDRRdlBnQ3NIVVpCQk1qZw?oc=5",
@@ -333,6 +333,12 @@
    "data": "2026-11-26T14:02:41+00:00"
   },
   {
+   "titulo": "BR-153/GO recebe serviços de drenagem na região de Itumbiara",
+   "fonte": "Estradas",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQYTJNWTRfUTdLb2FqTmJNUG9wY3BVVHVLR1MxTWgxanBQUldQNjJHRUNqNTQ2Sm52Z2UzenhrOGx6NHBVNHNreDhsN3lpZ0VOMGZ0OXZNZ0NRMEhpZmIwVHllZk0wbXZkMnZpeEVaMkFRMHhtZVVVcW5sdHkyd3lDSU9qb1YtUHUtck95YzJ3?oc=5",
+   "data": "2026-11-26T12:37:16+00:00"
+  },
+  {
    "titulo": "Caminhoneiros e patrões não chagam a acordo; greve segue suspensa por decisão judicial",
    "fonte": "G1",
    "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQZDlaQ0xhYUhHX3p6NXVxM2JzdVg1WHBETUt4dXY0R0V6SERHcTh2TUtXY29YX2g0OVRPLUsyTHlaUm04RVpxUExiZFhGRVNDUDhkNFplM18tQ20wUkFyb2tybWVjQmtTLVRfREFmX1ZJcWpiSFRCS1c1ZzZneGRnMHMzZWJYMG1HSThWMnh3QmsxUmZLRUEwZnRyOXVTWVpUY0tPTUFlYm93QzhUM3Y4RUhpQ1JXbzRDMUhkUjFjcWNUZ1JMNlFGVWtFU2ZYb05fLVZJTXp0cjA0dXB5YVpKSGhsRDVncHJlajZldnkwSkJPbGhMeUdiYkItVUlqNGZj0gGPAkFVX3lxTE82N0hKZHdrRjFwZk13c3lxT3RzbGlpU0QxY3M0bjY1d2xTcXpCWFd0M19NLTlobWh3QjltdHhGZXVoNWZlZHk3dzFBWFQzcmExSzdmYU1kR0ZvN1ptMnBtUS1CbUg5RE8xeVlsak9VVTdaMm9QMGpRRVNSUUYtM2kyZW9makcteFFyOHZDSjFwcGdqMlExS2VBcXY0UUdqLXR5SFRld3E1dlJYdEs2bXgyYWtfUXFEd3BxRHRXS052RW14dXphWnJOWEJMVEx3cUVKOGc2aFZkekg2amZwNXExSUtZdmNwNURUUGdTbndGd0U4dFhkZG9PNzRQa1NKTnE0VTJ4OC1RcGhKQ29ZMVk?oc=5",
@@ -357,15 +363,15 @@
    "data": "2026-11-26T08:00:00+00:00"
   },
   {
-   "titulo": "Rio Grande do Norte tem terceira pior cobertura de coleta seletiva do Nordeste; apenas 41 municípios oferecem o serviço",
-   "fonte": "Natal em Foco",
-   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOWnlQY1d6MEFZOGFYcWM2ZDZsdFl6eWw4V0doQ0h6cGg3N0lBdmZ6QktPYjNUcnZLa0pVVjJqSnpHUmEtQWYtNnd2Mmd5a1ZHNThuTVlJZC1lY0dHODgxN19pclJXVmpFdTVzaFJ6dG9CUEFuVG93TnQ3cEIwRWJrSk5URTk5MVkwUXJ1ZWJ5T1kyNEdyVjQzRWxBWk51aXNCN3Zzb0wyWTh0TExiSEtEdTZ4bHdjVFJHRG9xQTRST3pjSUJpSExLZ3RDaXZCX0oxNHJ2YUJxVzQ1bW5fZ0thMWtjLWc0Q0d4UGhobXFJbjg?oc=5",
-   "data": "2026-11-26T08:00:00+00:00"
-  },
-  {
    "titulo": "BR-040 terá ponto de descanso para caminhoneiros em Minas; veja onde",
    "fonte": "Rádio Itatiaia",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPa0ZwMlNKdkpYeGV1SEVpYWJ3UGdpcU5hbGVSUEJfbGI3UmhwVHlRZW1WWjhxZDdSVTBySVRWbkdobUNZY3hIRmJNakVHZ0YxdWdSY3JVazRqYk4yWVhmLWx6S3ZkaG5jbkx3TFFyd21jVkxabDdONVhXT1FHUFcybUVxNXB1RW4zd29SQ2V0SS1qdndLTU5BZzQzWFoxT3FRc3lLelBYeTA4bDk0LUpKd0Nma0U?oc=5",
+   "data": "2026-11-26T08:00:00+00:00"
+  },
+  {
+   "titulo": "Rio Grande do Norte tem terceira pior cobertura de coleta seletiva do Nordeste; apenas 41 municípios oferecem o serviço",
+   "fonte": "Natal em Foco",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOWnlQY1d6MEFZOGFYcWM2ZDZsdFl6eWw4V0doQ0h6cGg3N0lBdmZ6QktPYjNUcnZLa0pVVjJqSnpHUmEtQWYtNnd2Mmd5a1ZHNThuTVlJZC1lY0dHODgxN19pclJXVmpFdTVzaFJ6dG9CUEFuVG93TnQ3cEIwRWJrSk5URTk5MVkwUXJ1ZWJ5T1kyNEdyVjQzRWxBWk51aXNCN3Zzb0wyWTh0TExiSEtEdTZ4bHdjVFJHRG9xQTRST3pjSUJpSExLZ3RDaXZCX0oxNHJ2YUJxVzQ1bW5fZ0thMWtjLWc0Q0d4UGhobXFJbjg?oc=5",
    "data": "2026-11-26T08:00:00+00:00"
   }
  ]
