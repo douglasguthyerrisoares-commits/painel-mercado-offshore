@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T18:20:27Z",
+ "atualizado": "2026-12-10T18:50:24Z",
  "busca": "(greve OR paralisação OR paralisacao) (caminhoneiros OR \"transportadores autônomos\" OR CNTA OR Abrava OR CNTTL OR \"Sindicato dos caminhoneiros\") when:14d",
  "itens": [
   {
@@ -213,6 +213,12 @@
    "data": "2026-12-07T09:47:50+00:00"
   },
   {
+   "titulo": "Dois policiais ficam feridos em acidente na Bandeirantes",
+   "fonte": "JORNAL DA REGIÃO",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZWtvWDlXa0E1YVZMYmxpU0pCSEFjd3plQWoyQmNLc2M5bEV2Z0tQSWNfMFFMMmEyWHM4MmppaEZpWDVNeThuSkNYeUdHaFZUcjR4enE0OGVSSFdTNnJmSDd4bXkySm5JWGZ6d2lndlpoS1VfencxVWlkY0tIcnlXRGhVOVRrYngtQTNJX0VRSQ?oc=5",
+   "data": "2026-12-06T20:13:37+00:00"
+  },
+  {
    "titulo": "Caminhoneiros recebem óculos de grau em ponto de parada da BR-040 em Carandaí",
    "fonte": "Rádio Itatiaia",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSHplZHR0UjhOaTllQVBUSmg0cURRRGpBLUJQUHdnbVVKTmZFcDV0d1RxRVJ2Y1hRaGdNX1F5RnY1MXpxS2JkYks1bjYyUUxCa1Zoc3VhNmJzMy1YNEVvT2F2VlJMVFp0UVhzbWI4UmVXUGZ3X0s5NHpFOFBfYUN5ZjlIVk1CUlQ0NElkTi1mSWREM1hKazhILWpDQ0RlbmxpWGlvX2s5S3d0TjItUjVNRHJ6ZnlMcjhK?oc=5",
@@ -321,12 +327,6 @@
    "data": "2026-11-29T20:59:21+00:00"
   },
   {
-   "titulo": "Ônibus da Penha fabricado em 1986 volta às estradas e impressiona pelo estado de conservação",
-   "fonte": "Brasil do Trecho",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9peVlYb3oxTWNGVElXTGdFcmhTYTVTWG5Qd3pVb205N2xibmxvbzAyOVhuenM5MUoxenBlaFVSNGVGRlZ5UFVtc0lLRUFCMXlNeGh3MWRaTWxoNWFFRktKSXRJU09fQlE4eXI1OWIzaVpTY2IwZEE?oc=5",
-   "data": "2026-11-29T12:41:10+00:00"
-  },
-  {
    "titulo": "Morte Segundo sargento da FAB morre após passar mal na Praia de Cotovelo",
    "fonte": "NOVO Notícias",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZU9WZjFCTWZBX1RpdlpNcy1OOHpuM3pjajVCS2h5QkZpYW9zNWp2cUR0cU5XWVRYdFlJdE01bGllUnVBaHV5Q01neVQyME9MZ3VVWG1sLUkxdGJScmJZUVlvdVpZVERiUmNWOEdSVjJrMDNETWpiUXFZYjBKN1NvNWRpcno0OENMMmVTTzdrWjhiYWJVSWhWWVItWQ?oc=5",
@@ -345,21 +345,9 @@
    "data": "2026-11-27T19:33:34+00:00"
   },
   {
-   "titulo": "SEGURANÇA PRF leva campanha contra violência contra a mulher e alerta de trânsito à rodoviária",
-   "fonte": "NOVO Notícias",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONFEyTDk1NEVFWE5kZVVKZmxicXlNZkJORkphLTNIMTVkbGdyRTBMeTM2UklOWkhaeThoa0p1VUNJMTAtcXFEUUNneWNEckwyS19ZMHpIVU1QTzVqQlJrM3lMZy1telFsbGc5cDROU1VTQUd6aF91dU00TWRVenFfbFpVMGp4V2lXaHhNYWxzZlZnbkFJbUhiSGJPcl9iS3dNYTgyV3JnWS1HdkZzLVpQWE1paw?oc=5",
-   "data": "2026-11-27T18:22:00+00:00"
-  },
-  {
    "titulo": "Greve na Caixa prejudicou quem dependia de financiamento de imóveis",
    "fonte": "JORNAL DA REGIÃO",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQanFOT0RKYjhqanhaalpJRGV3enMzNGFMc3lyTVZSWm9PR1Y4Vk1RejFNdFlUYnpoSzhlSkdnOUxWSDk2OXRDUkFldXRONHZYMWpoNWJ2QjFlX25pb3JzOVBEQmRMTDI0bWVpcEJuUkFIMmJnMXZHbFFrbHJyZWZpUE1jVDZEQTJkVDhaUnpMa1piVVhOY2ZFZ2JrdnpXdw?oc=5",
-   "data": "2026-11-27T08:00:00+00:00"
-  },
-  {
-   "titulo": "JCARRION promete voltar ao Brasil para contratar novos caminhoneiros para trabalhar na Europa",
-   "fonte": "Brasil do Trecho",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBybzZwZ3lONjdMZk9Hemx1enVkZ2RkTlZ6UGxURzVDUHRseXIyc0h4czVsOE5Lcnc1X09yczlUdEpNeGtCR080c0F5MGhlcDdycjRDRkJMbm1rQTNpNkhSSHRmc2hqVkJrMm9PUHozNDRRdlBnQ3NIVVpCQk1qZw?oc=5",
    "data": "2026-11-27T08:00:00+00:00"
   },
   {
@@ -369,10 +357,22 @@
    "data": "2026-11-27T08:00:00+00:00"
   },
   {
+   "titulo": "JCARRION promete voltar ao Brasil para contratar novos caminhoneiros para trabalhar na Europa",
+   "fonte": "Brasil do Trecho",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBybzZwZ3lONjdMZk9Hemx1enVkZ2RkTlZ6UGxURzVDUHRseXIyc0h4czVsOE5Lcnc1X09yczlUdEpNeGtCR080c0F5MGhlcDdycjRDRkJMbm1rQTNpNkhSSHRmc2hqVkJrMm9PUHozNDRRdlBnQ3NIVVpCQk1qZw?oc=5",
+   "data": "2026-11-27T08:00:00+00:00"
+  },
+  {
    "titulo": "Sem acordo, caminhoneiros e empresas vão a dissídio coletivo",
    "fonte": "Tribuna do Norte",
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQkV3RE9FNVJPblMzSFNOa0dKSHd4MkQzRGszOHJfVUQtWkhmeW9DaEQtWjd2a3ZfdWVoeHhFeWlaWXhLVWJhQjV3ZmplR29KVXYwVk1JVDNGZF80dTFjQWk0cDZZbExYWEhYTUVQREMyX2NZU3hyRUhiOGU2TkVMQlZrUnIyVkI3bmVjaklCajZPQUpkX3lXRldmZXQ?oc=5",
    "data": "2026-11-27T03:00:00+00:00"
+  },
+  {
+   "titulo": "Greve dos caminhoneiros no RN continua após audiência sem acordo no TRT",
+   "fonte": "Blog do Jasão",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdkNVYVJmdUZlZ1IxXy0yeTNsSFlabGEtaTFpeVZPTVd3YzRSbnJvRlVkYW1keTBFdjJmNXYxdGQxanZKTHBFOXJ3ajhBdmVvVUNjVUktQ0JIUHEydjl5Q2N3OEFwdjRyTUJuZWwydml3QnB4dTk5dUF4ZEduMFp4RFRtd1RZdUtOcmc?oc=5",
+   "data": "2026-11-26T22:11:00+00:00"
   },
   {
    "titulo": "Sem acordo sobre plano de saúde, greve dos caminhoneiros no RN vai parar na Justiça",
