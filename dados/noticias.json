@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T09:20:22Z",
+ "atualizado": "2026-12-10T09:50:20Z",
  "busca": "(greve OR paralisação OR paralisacao) (caminhoneiros OR \"transportadores autônomos\" OR CNTA OR Abrava OR CNTTL OR \"Sindicato dos caminhoneiros\") when:14d",
  "itens": [
   {
@@ -75,6 +75,12 @@
    "data": "2026-12-08T16:32:00+00:00"
   },
   {
+   "titulo": "Ação de segurança viária em avenida de Osasco (SP) distribuirá antenas corta-pipa",
+   "fonte": "Estradas",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPOVdsd0RVVXRpZEZabUgzdFBrM2JvQUl0aDBJZEVLR2F2RGVTWWNYVU1ONVROTzltM2ZqOFVrM1lpc0lMSklZTnJkUFRrOWZMWFdUZm9LWG5qUDhzMkZieGloX1dySFgtQXA5WGdaN2tXelhCdkhkUWo4SFMzaXRTUlNaSkFpc2tadGxhQjlQbFdqOWxzVW5CdXBieXB6a3p5OU53UVBLMA?oc=5",
+   "data": "2026-12-08T15:53:17+00:00"
+  },
+  {
    "titulo": "Arteris capacita equipes para atendimento a pessoas com autismo nas rodovias",
    "fonte": "Estradas",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQcWxNNWxNVm5USEZlc2lXSjhsU1lFTThPZndWNEpyV2VwQWI4UlR0UU5nOHFHRnh3TVN4OGMzYWlBbEw4eDJFLUpJUDdYUVpBN29ja3RQemhMd3NrWXlCdXowNXhqa0dzUXBsUFg5VGxxQVJLdWh3UzNxYUYzQnBTTmowbDdfVWdSZnQwUkE5ZVZ3bW9uODRzX1pKQUxlMXY3a08w?oc=5",
@@ -85,12 +91,6 @@
    "fonte": "Gazeta de São Paulo",
    "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOOTIwRjlzVWo5N3VPUnZydUtQalduZmZCby1tLTktSHZYQkhFa2xDalVpZFAwZ2thSURMeTN1NmNYTnR1UC04c3EzOFZjS1gwU2xUNm01ZW5BTG1nNnl4RVV1TFVoS3czNnhQY2g2X3lVSUk0TmFIRnRRa3FHc1BwVHRnV1c1OFR4eTRiR19RaFMxc2c5NDVoVjFldk00ZFZZUWhqODE2dWVVaXRHU1BZR05SZ1BnS1JXRzlKdGp0djgxVkV1LVNiM2h0QlhTOUFrS2pNLU81VjkyVzY2WEtTNWc0eFZXODhfQl9VLXFFMlVwZHNoTzN6UHF3ZkFjUmRzR05LbWVVZ2N4a3pvZW5KRjRTX2o?oc=5",
    "data": "2026-12-08T14:30:00+00:00"
-  },
-  {
-   "titulo": "Tradicional Coral nas Janelas começa nesta terça (08)",
-   "fonte": "JORNAL DA REGIÃO",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWEdsT2R5QmIyQ2V5NjBzczdYQnNmeDJQUXA0RERsX05MQ1RJVlFqZmFYaF9HOHJxN2Z6MXZMLUNPRnJKUmRXd1pkLTFZMXZacUU2N1FfbkZTVkczZG5wRVJyQkNQanpfSTM3ZllpT3Z2VXVIVXh6d1dxcHBmcWVHSEtueVhWeGFK?oc=5",
-   "data": "2026-12-08T14:21:25+00:00"
   },
   {
    "titulo": "BR-101/SC terá alça interditada no km 263, acesso a Paulo Lopes, até julho de 2027",
@@ -351,10 +351,10 @@
    "data": "2026-11-27T08:00:00+00:00"
   },
   {
-   "titulo": "Greve dos caminhoneiros no RN continua após audiência sem acordo no TRT",
-   "fonte": "Blog do Jasão",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdkNVYVJmdUZlZ1IxXy0yeTNsSFlabGEtaTFpeVZPTVd3YzRSbnJvRlVkYW1keTBFdjJmNXYxdGQxanZKTHBFOXJ3ajhBdmVvVUNjVUktQ0JIUHEydjl5Q2N3OEFwdjRyTUJuZWwydml3QnB4dTk5dUF4ZEduMFp4RFRtd1RZdUtOcmc?oc=5",
-   "data": "2026-11-26T22:11:00+00:00"
+   "titulo": "Serviços da PRODESP começam a voltar ao normal",
+   "fonte": "JORNAL DA REGIÃO",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNemNmYVU2cF8zcUNFN1pKaWoxSmNmblFSRTczZVlPcDh1OUVFZmlIUWFRRnlVOFg2VFZ1YUtwOUEtUEZGVFVXRjlBNThQNHFyRXJsZ1dPRDVKN1htbzBSanhLd1BJdkY1OUhBc3R2Qm54UTc0cFFKeC1xd20xQ0hNNDFR?oc=5",
+   "data": "2026-11-27T08:00:00+00:00"
   },
   {
    "titulo": "Sem acordo sobre plano de saúde, greve dos caminhoneiros no RN vai parar na Justiça",
@@ -367,12 +367,6 @@
    "fonte": "O Regional Net",
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNXdUN1R5T25MaDJweXhqdE54d3BFZFhMY1liYS1KMlQ3VTk2Q1N2Skg2bllUNVdlRFAtc0RmNDVhV19MYTVXZWZKaG4yV1pKbHRFTndWdkt5Yk9qeWs2V29FYzFkd0Nrb1libXRYM00zcGQyRFJINW5yS3JOVDNlQlAzR0ltUUhxWXVKb3RTOFIyckt6ZHRZM283b1BYQXBzZVhGc3A4NjJoUFZSTjVHU3JSTWpLT2kzWXhIMQ?oc=5",
    "data": "2026-11-26T14:02:41+00:00"
-  },
-  {
-   "titulo": "ANTT prevê 50 novas balanças para pesar caminhões em movimento",
-   "fonte": "Brasil do Trecho",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9hbW9FVkQ3SklJLXpHMlhRMlRiQVRHbWQ0LW1MRUE4UGczV3B6N01mNFFuUzRXRlpEcGRFRzJ0M2ZkbGM5dXhCa1hHNWw5Sk1Vdm0zU3VmRjlyV0I5N0RpbUpRSmd5Q0R1VzFYamhLaGJJY21t?oc=5",
-   "data": "2026-11-26T09:38:09+00:00"
   }
  ]
 }
