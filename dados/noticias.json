@@ -1,5 +1,384 @@
 {
- "atualizado": "2026-12-10T19:20:26Z",
+ "atualizado": "2026-12-10T19:50:21Z",
  "busca": "(greve OR paralisação OR paralisacao) (caminhoneiros OR \"transportadores autônomos\" OR CNTA OR Abrava OR CNTTL OR \"Sindicato dos caminhoneiros\") when:14d",
- "itens": []
+ "itens": [
+  {
+   "titulo": "Obras na Ponte Internacional de Uruguaiana (BR-290/RS) seguem sem previsão de bloqueio até maio de 2027",
+   "fonte": "Estradas",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQeDNJNmc2OVV3dHJrb3M4a3I0RHlybU9CMXZKMEstcTlqaUJQTVUwN25YcjBOeGVVWkx0Sy1IUTdpOURUZFRLRzNQYXFxQWFUQnhDMThWdXlZWS1Kemxvb1ZDVXdGa29iSy1EQ3dkZzVzUDItMHZ3Z2hJaXVwWnUyZU12Q0lRSlQ1MzhDXzM0ZTk1N1dBemxET2c2b1NPUjFtd1c3aGhqQ2prazBOdVpOSWpCbmRKQWg2VURlcVdSM3lWSXBY?oc=5",
+   "data": "2026-12-10T15:19:12+00:00"
+  },
+  {
+   "titulo": "Acidente entre carreta e camionete deixa cinco mortos na BR-158/MT, em Vila Rica",
+   "fonte": "Estradas",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOeFQ1WVJZcjdTbGNkWW81bjlXRVdBSEFZcWVNR09SeUFVZlh3UDFUY1RTOXJyNWJ5M2Nob2dRVUpMZWlSXzMyR2dybW9HZW5QUkwta19wWXd5X0w4TW9YVkRia0prajZCNWF1M2dnRUdRZkVlQnhrTHR3N2dpcDNvYjR2VjJ5RzZmVWxORFZvVTh2V0VHYW9nM0czQmliSGlGTGdOb05yVQ?oc=5",
+   "data": "2026-12-10T14:59:18+00:00"
+  },
+  {
+   "titulo": "OPERAÇÃO PF faz operação contra grupo criminoso no RN e RJ e bloqueia R$ 2,45 milhões",
+   "fonte": "NOVO Notícias",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMVc4NTg4dmwxZ285X3pZX1FicWViRHV1djFwcWlvOFVzQzh4MkEtWGQxOW9kTEZCbUVwVlA4UVVJWllYclZmbXNBUF9BTUZDb2UyMzJMQ1B5UmFhRHZ5MG1JcWlYTTZDYkdOcTl4WjlpNkFVN09PdG15Qkd5VFdldXlZSm9iOUpGY1JWNmRRYlNrOWY0YU5lTVlxSkZtMjlPUm1lQU9B?oc=5",
+   "data": "2026-12-10T11:22:00+00:00"
+  },
+  {
+   "titulo": "Rio Grande do Norte acumula R$ 1,73 bilhão em despesas não pagas, alta de 21,1% em um ano",
+   "fonte": "Natal em Foco",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQNTBCSEF2VkUyYk9Zc3ZmSk5pQllVd3R4d1FiMWtsM2piX2RUY0tGLTIweFpRalpNSGZNa1hYcnJaVF9QelRNLXBwaFdVMmpBM1dYekdyMy1VdHVqR3I3bm9YcVRDekR6QWFqb3BwQUFmQWkwbkpyUXJlemVJNmdpRDJQSEpPQ3J4VHNvaks5QnJrWkhnN0hRb3hldUxCVDkwSjBLa3czRm43enJTN1N5ZVZVWjlhMHg2SW9Da0xDS1JYaXJkeFE?oc=5",
+   "data": "2026-12-10T10:29:46+00:00"
+  },
+  {
+   "titulo": "Primeiro ponto de parada e descanso para motoristas na BR-163 começa a operar em São Gabriel do Oeste",
+   "fonte": "Veja Folha",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMjQtVTV5MVZrU3F5bC1lMUxvSFVialZMa1ZwZWNNaXZXSTd0X2RPYkotMExTa0FZVXI0bGEySS0zc0V4Q0xIYXhfRWpLbjVMcGpVOG96b1hMSHpxYkphUWhBNnpKbkdDeWs2VThvQ0N3VmlESU96ZGhmT20tR0tvX0xUTFFVazRHMVcwZEFNcU9tczJteWFYYmY2YjQ2eGVoNE1xQTlqMkZhM3F1VmZJU0FISzZ2YjhMeDlzejBrbHFCTUVHTVVISXlOdncyRS1YdHc?oc=5",
+   "data": "2026-12-10T02:36:56+00:00"
+  },
+  {
+   "titulo": "Mega-Sena acumula para R$ 7 milhões; confira os números sorteados",
+   "fonte": "JORNAL DA REGIÃO",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQajlfbmFBX1N1bUlBYkVnUkpIb2U3ODFoSXp3cTVpemlydGR0cXNTVnVDaHBrU296aWRZWV9MeXd3YmhVcjVVYXFmZ0lFQWZWQXpjVm9BOElLMmlXMGR6SzJOSlZaUWVLUFVoSEhiempIN2ZpdWliLUluX0tVNUIxMkxGUFMtclI0cVIyTEg1dFVIRVpoUlg4SQ?oc=5",
+   "data": "2026-12-09T17:22:40+00:00"
+  },
+  {
+   "titulo": "Trabalhos em prol da ONG O Valor de Uma Vida chegam ao Espaço Maxi Comunidade",
+   "fonte": "JORNAL DA REGIÃO",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTGhxVzMzRW1xWEVpTnF5RmZMdE9KeGctN3ZpZHB2aGI1eVM0a0FUMUk5MTNjd0E0VXRFRTRDWmRFZVRSamNhZC1Rbm1JUzM1dkFjb0xUbTR3WENuZWpVN0EtNmM1d2g0MC1VenJKdV9WNldweVh4ODNYa25KWDRjVDB2OTA4RHNib1FzejBwbjJPRllmVi1sSGxJbnA4bGF4YUhCT1FuUW55WTA?oc=5",
+   "data": "2026-12-09T17:17:27+00:00"
+  },
+  {
+   "titulo": "Novo ponto de parada para caminhoneiros na BR-381 terá vagas para bitrem, tomadas para frigorífico e área para cargas perigosas",
+   "fonte": "Blog do Caminhoneiro",
+   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPZTRqSmk2R1hVem1wM2NuQ29Zc2tjMEpScmJhMVFqdHlEOS1oNEFVQlh2VUkzdUZJY2ZPUzhXNmFwU3BWVUQ0TEttZl9mV1c3WEljbDExQmd3aG1VcnJyS05NTUl3bE12cWkyVHNCR0NGeFp4UnBhY01zRXVzRXRCOUZBRWhWZEw4aUhjdi1STkFCaXFyVXNkbVhDZWZkcTNBZGZjaG9LNDNEYzVNZ1hVSlhlZWJnQ1VrNEVaSWVYOFlhRWhWWXBiMFRrR21ianNZNy1kdklJU2hUZm93WWZJWXJNaldublJiV0QyR0JPcDBYVFJlTUFaT0ln?oc=5",
+   "data": "2026-12-09T14:54:37+00:00"
+  },
+  {
+   "titulo": "Jornada excessiva e envelhecimento agravam saúde de motoristas",
+   "fonte": "Estradas",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNZzF1OVJDU2t4dTREVjF3dmZidWM3RGxfOFIzbklRM1k4STM2WkxXT1B1N3JuMkpXV0owcEpDUXdfMHp6eUdKTmp3bVhLSGdUNlNfYlVoUE5qelVPczNVYm5mMl9fdzRuTi1CeWd3MnV6eHBXV3A5cUQ3WF9UMGcwNGdnbm1kamhmR3BTQnVfYmFWU3E2NU1yUU5vOWZpSU5vNUt6UGlpaTFoVlBiREY4OXk3UXBoZDU2cjdNSjhhb2VERDgxMGtYZ0NNWVNSUXVSQ3daUjdvZw?oc=5",
+   "data": "2026-12-09T13:54:43+00:00"
+  },
+  {
+   "titulo": "57,3% dos caminhoneiros aceitam fretes abaixo do piso mínimo por necessidade, revela pesquisa",
+   "fonte": "Brasil do Trecho",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQU2NGYU56WU0teHR1T25Uc3c3cnlnbzkxbFAyS21MQVdhazFJQUVxUFg4TzY3ZllGbEhoRjlmT3ZVUy12MDJQd18xSlljVmNsSmJTcXhEbGxEaXJGdVlSVHJQY2YtbjB4Uk5NdFZZX1pYUHM0cXBIel90QTFCWXBTcElUX3pGMGhfeTZMMTRlNTcxQUk?oc=5",
+   "data": "2026-12-09T13:52:39+00:00"
+  },
+  {
+   "titulo": "Rodovias brasileiras têm ao menos 4 mortes e 2 feridos graves em sinistros em 14 horas",
+   "fonte": "Estradas",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVWZzTVlac0wxOGt5R29JTW9JbmctUHNueTR2b091VHFoNEt1VmE5VGlPTHE3TkRIaGMwV2w1eVkzUDVncjA2ZzRIUnJBalFhMmJGRlpUTEhEbmVkdTktU2o1cU16TGx5Q3pzc0tvNmczcW11VEZfZ1NZZkJfRGxEcUY4TGRyaE1tVWlqbGZZU045UWphRENDVGdnUnhDTHppcGtmaE4wNmhJQTBJa2xUcg?oc=5",
+   "data": "2026-12-09T11:47:10+00:00"
+  },
+  {
+   "titulo": "Polícia Civil de SP investiga causas do acidente na SP-052 com 15 feridos, em Cruzeiro",
+   "fonte": "Estradas",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTU03Y3JPMTgxU2V1VlpfX25DQW92dGtFeHBTRzRxOFJmUlNRZ3FpOW4zb3lTWTlYVzVLNmExRlVkTjM4MzFWUk1oendDYnllOFFDdzJWc2JyRzRoYVVOVjBuLTdlZHhKbDdmV0JPd09RWTRoYlQ0dXpWTXgtVVhRUUp6SlVZS0VxY3RIMnpRVHhIaURsTVAzV3RubTg0N1BhOTdlT2hfOVlvOTNpQzhF?oc=5",
+   "data": "2026-12-09T11:08:16+00:00"
+  },
+  {
+   "titulo": "GAECO faz Operação Quebrando a Banca e alvos são bicheiros",
+   "fonte": "JORNAL DA REGIÃO",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNaWh3NlIxOTd2Yk1DZnVHckVfdnM2eXFtcmxKYkE2THZHSnRzR1NBT1pfVkpTWFAwMGFic0wxSW5lMm9JeDhjUGY1OU5xQXdEZjV5SnJMd1RUeGpZai1nbUNqMjcxRkxDMnpfdjRRZ0plVE9Bd2ROT0syMXIzSjRSd3hBcjNZWlN5X3ZiVmgwN3VpZw?oc=5",
+   "data": "2026-12-09T10:58:07+00:00"
+  },
+  {
+   "titulo": "Ponto de parada na Dutra vira atração turística pela iluminação natalina",
+   "fonte": "Estradas",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRUNvM3doOUJRM0ZIV29LQ0hNMXo2WnUyMGtRNWRHakhxSGQtb0lST1Z2bjF0b2VhMVdyNE1WbEFXNVNLcXZFQmNZV18wRGhKQTlyZHVTSWlmeXNmWXNaR2ZqTVB2MHdWMVB2ODBOSDNBUTczZDNVellFUmhHa1d5OVZKMi1iOHhMOExsazRCWkt3ZTR0TTdKVU5BLTBNZw?oc=5",
+   "data": "2026-12-09T10:41:30+00:00"
+  },
+  {
+   "titulo": "Amigos e familiares de caminhoneiro que morreu na MS-382 protestam por mudanças em rotatória",
+   "fonte": "G1",
+   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNQ1NYaW45X2h3c3JYV284bVdYd1ltLUdIYklRM1dZck5PMEk0b3R6N2pmYkFoNDJHOHE0U08zd3UxSjZpeW50S3RJSm9LYWtDYVhPSUNFbXk0eUZmUk11a2l3LS05SXdIdGJkUXZEXzk3XzRKUUdKdmpYZ09ZaHNYSXM1MzdTNnF0TFd2UGZzb20yWVlfNkQ4TDdFemVSZEdQZU44NWhIQThOT1hqNFRMWDBRRXhpdXhvNHBiOHRCSzBqanh4aFRyZG56MThfeWFpbE1oZzNMdGxlWDd4WjFQclhHeFNENElid09nQWQxMUk5WDE5cVV4cmgzM3hobjUt0gGAAkFVX3lxTE1DU1hpbjlfaHdzclhXbzhtV1h3WW0tR0hiSVEzV1lyTk8wSTRvdHo3amZiQWg0Mkc4cTRTTzN3dTFKNml5bnRLdElKb0tha0NhWE9JQ0VteTR5RmZSTXVraXctLTlJd0h0YmRRdkRfOTdfNEpRR0p2alhnT1loc1hJczUzN1M2cXRMV3ZQZnNvbTJZWV82RDhMN0V6ZVJkR1BlTjg1aEhBOE5PWGo0VExYMFFFeGl1eG80cGI4dEJLMGpqeHhoVHJkbnoxOF95YWlsTWhnM0x0bGVYN3haMVByWEd4U0Q0SWJ3T2dBZDExSTlYMTlxVXhyaDMzeGhuNS0?oc=5",
+   "data": "2026-12-08T18:03:31+00:00"
+  },
+  {
+   "titulo": "Caos nas rodovias de acesso ao Porto de Santos leva caminhoneiros a ameaçar greve por tempo indeterminado",
+   "fonte": "Diário do Litoral",
+   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPcXhheUZzMTRXS1FGT3RvS1U5OU1faWpZTGs1a2FXT2s0N295Q1F5WFJaVW9PcXM1RnpDb0V2X1RscnRBM1RZS1hZNkU2RFI0UVRDcVJqNnAxZ25Ob1FyR0lqT3VNZnUwTUtRY1FYbExnZWZTb1AyOGlKaS1jTHlCSUFFN0o4MGJpSFFIQzctbTYzYk5ubVFxWndYNm9wZDVoZDNabjlSWlFmRWtCVUpmNEJCMzluTzBESzVURVZMOU5LMkphc1hKZFNmbVByeFFEdUxNN1Bkem93T1lpck1VQnU1MmpVMmxRQm9ZY0JpNXByYWoyN3hxeV9fZWg1QzEt?oc=5",
+   "data": "2026-12-08T18:00:00+00:00"
+  },
+  {
+   "titulo": "Filas quilométricas e buracos na pista fazem sindicato dos caminhoneiros buscar solução com prefeitura de ...",
+   "fonte": "Costa Norte",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPdnhLTFdyaFNsTUgwMVNDTlhha3NJNFZBRlBpQUtFSDROenduNURvOV9Od1I2QTRrMGdPQWRfbDlORHM4QlpsNFVxT09zbFBBMzRsb19Oa3pNMW1Sa3FsODBVMmwyZ3BOQ3dKT1RqSWxzbXFISGRsRFFWRm5KbHdpTkhHdmEzRXZ4aGM1d18tMzQwUk5qSGs1X1RHME11RnQyaGRTSWp2RmducE53dkdja1VtcGJwaVNGZ0JRVVhUX0VUNnVaRHJuazdrZzl6RnRydHRPUTYyZXJxTGdqV1JLR3cwOUprUdIB6wFBVV95cUxQMHB2RXBjbVh1ZXpkLXdlbHV0cWxYaWprN2tMQVMtNFQteVpyNzdILUtRLVVDcmRaYmJwWGRqS1Z2S0dnT1FLbHhhMEZsVDBzQ29DUU01RDV6TkxIaGpieTVPT205Z0tlN3JKbHgwU2wxc2w4Y1p0YUJDNzVJYWlWY0dvYndGQ1ZyN2otLXduQW1JQk10Qmk0N04yODhVYTU5bnU4TmEyVXNfOXNzSlZ2WkpUQVBYeDJhd1RHVEVxNWh6TkFvSXp6MlF1dUUyS3F2TnBQNDF5UnRqZ1d1ZnFHREtMeWlaOEtoempF?oc=5",
+   "data": "2026-12-08T16:32:00+00:00"
+  },
+  {
+   "titulo": "Ação de segurança viária em avenida de Osasco (SP) distribuirá antenas corta-pipa",
+   "fonte": "Estradas",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPOVdsd0RVVXRpZEZabUgzdFBrM2JvQUl0aDBJZEVLR2F2RGVTWWNYVU1ONVROTzltM2ZqOFVrM1lpc0lMSklZTnJkUFRrOWZMWFdUZm9LWG5qUDhzMkZieGloX1dySFgtQXA5WGdaN2tXelhCdkhkUWo4SFMzaXRTUlNaSkFpc2tadGxhQjlQbFdqOWxzVW5CdXBieXB6a3p5OU53UVBLMA?oc=5",
+   "data": "2026-12-08T15:53:17+00:00"
+  },
+  {
+   "titulo": "Greve de caminhoneiros pode afetar o Porto de Santos por tempo indeterminado após categoria denunciar congestionamentos e condições precárias nas vias",
+   "fonte": "Gazeta de São Paulo",
+   "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOOTIwRjlzVWo5N3VPUnZydUtQalduZmZCby1tLTktSHZYQkhFa2xDalVpZFAwZ2thSURMeTN1NmNYTnR1UC04c3EzOFZjS1gwU2xUNm01ZW5BTG1nNnl4RVV1TFVoS3czNnhQY2g2X3lVSUk0TmFIRnRRa3FHc1BwVHRnV1c1OFR4eTRiR19RaFMxc2c5NDVoVjFldk00ZFZZUWhqODE2dWVVaXRHU1BZR05SZ1BnS1JXRzlKdGp0djgxVkV1LVNiM2h0QlhTOUFrS2pNLU81VjkyVzY2WEtTNWc0eFZXODhfQl9VLXFFMlVwZHNoTzN6UHF3ZkFjUmRzR05LbWVVZ2N4a3pvZW5KRjRTX2o?oc=5",
+   "data": "2026-12-08T14:30:00+00:00"
+  },
+  {
+   "titulo": "BR-101/SC terá alça interditada no km 263, acesso a Paulo Lopes, até julho de 2027",
+   "fonte": "Estradas",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWktFMlh1UW40UlE3eldRX2NHTG9aaWpwUlJTVWtlOU1melBnWWVRQ205N1RoVGRsNDdvZlJQd1VZWkpfUlFBR0gySTZnRzQ5UmJZM0d4UUZqakl4TmFJa1RSeXdVbFZ6d0p1UTl0T3A5QWFZWGxTQkltNXlKam9KVXZQcnlKMFNMOGJKZHpyNGpxbXpwbHVBbGR1UkVxaElsdUI5Q1AzTFU?oc=5",
+   "data": "2026-12-08T12:51:28+00:00"
+  },
+  {
+   "titulo": "Pontos de Parada da SP-294 na região registram mais de 9,3 mil atendimentos a caminhoneiros",
+   "fonte": "Siga Mais",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSDBSNDd2M19EUEVnMGZzNy1wX1M4Nmd4RnNTZmdIeHZKRTJiZWtVVWJvQ21DbUNuZm1hM2IzaXczd25zMzBvT1pETXh3OFNHdG1DTl9ZbWhEN3FZYmJuTlBsekFzaUJfdjZJaDBSUmFLNW4wakE0eGVXTVg0TlZzTGJDVENNLXZlTmZIUlhoMDNmUVZHSFZZY0lpSlYwQS04QnlFVVZSdlZVY3NVZ0VXNXpzOEhNNC1WRHVrdV9CN2FuSkF2NGlvWWhn?oc=5",
+   "data": "2026-12-08T11:36:55+00:00"
+  },
+  {
+   "titulo": "Escala 5x2: Empresas devem cumprir a lei e manter conquistas, destaca CNTTL",
+   "fonte": "Confederação Nacional Dos Trabalhadores Em Transportes e Logística",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcGxhWW1VXzFaN01SdlZUc2haLVd5ZHFkZEktU05iR2JabWxBYkYxaTJRUW80bS1WTUY2dlZlWVprOVBMbUdfNl9ib0hHaVZYWGZfNVJYUnBUZlpNLXdILTBOZDlRTk8zdS1hb2JTR1I1QlZZdW9HMmdZbmJYdmg4RXk0QnpzdVNrcGlEdFZRMXdiam0xcFpMSDU2MngxbEludXlDVnlTenhsM2s1?oc=5",
+   "data": "2026-12-08T06:06:39+00:00"
+  },
+  {
+   "titulo": "Fenda de 50 metros interdita SP-191 na região de Botucatu (SP)",
+   "fonte": "Estradas",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPamNHS3ZFbDJTeXloZVYtMWdyUXpzem9vWnNoMlF0VUI4bXY0ZHlvcDlSQTdwUzZiMVpiZ3lsRnhkYXRpd3BwVmZ2ZHdEZDYybFJyQTA1SlI4Ym16WmNvZFo4aHRHUFpsV1pYU2Y3Rzc1Yl9rYkhkNXNZUFc4bXZidEFRdUVGZG8wQ1ZzRTN3?oc=5",
+   "data": "2026-12-08T03:28:47+00:00"
+  },
+  {
+   "titulo": "CAMINHONEIROS ANUNCIAM PARALISAÇÃO DO PORTO DE SANTOS",
+   "fonte": "JORNAL DA REGIÃO",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSjJBSGY1VDctUklaZE5GaTVncnhSTmloTUx5a2dTUGFjNFRyRjd3R0xPVkVmU09FSHJXZmFCbUZwV0psSG1NVXI5bU9ZemJQMEJRUU5PeDdqeUdOT2pCdlpSeXhOU1ZBVWZPTDRzR3NxN05pVDV6b0xLeURyU2g2S1pWLUpvN1dFMWhF?oc=5",
+   "data": "2026-12-08T01:23:34+00:00"
+  },
+  {
+   "titulo": "Carreta trava no trevo do Quartel, em Jundiaí",
+   "fonte": "JORNAL DA REGIÃO",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0zWEp0Slo4YTlIVlVQZWJ4Qk5uaWZ1WnhEUkExaUxkc1dUZko5RzZTU0tuU3VOb0wwMDgyVGF5V2gtY3FLakExWTRvZkhsV0xVdDhNZjVyZVQ1V29PSnpkYXlkM19kVC1aMUpWMTZrczEwOV8zNHRoSGtoWGh4VEk?oc=5",
+   "data": "2026-12-07T22:31:44+00:00"
+  },
+  {
+   "titulo": "Terça-feira terá chuvas e a instabilidade perde a força",
+   "fonte": "JORNAL DA REGIÃO",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNOVhvUk55Si1sMkNyT2tudlBaa3FZTW5STnNtelVjXzZqdGN6UFVGYTF6dldTQkt5M1ZxcGZoQ1N6NTI4aUlqUGtJQ0s2eVdkcVQzbXZTRWlkS3dkbnA0bTdjdmE3bUt0cWRvTlVBQ3htc0tmQ003UGtPN0NpMm5POFV4SG9ONFcwellFRXZn?oc=5",
+   "data": "2026-12-07T20:47:31+00:00"
+  },
+  {
+   "titulo": "Anhanguera-Bandeirantes terá obras e interdições entre os dias 7 e 13 de dezembro",
+   "fonte": "Estradas",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQd1JPbTFpX0tsY09pY0xMUFd5b3NfUklpbUJaREItcXdaMk8xRG5vTDVTZ0o0Vks3aEN6T3lFUENWLTlTZ25tbW9QRmxKM1lPeE53ZklqUG9oT1JHUjJYc1ZHRmpxZG52RnhCRlZkXzBmdVdSTjBua05HdzBtX3k1UmFOQW9yZ2U2VFhYSkp3NU1HaGctcmUzQXBTWlU4M1JGbWtBRWpQV2thQQ?oc=5",
+   "data": "2026-12-07T20:24:35+00:00"
+  },
+  {
+   "titulo": "Contorno Norte de Caraguatatuba(SP) será bloqueado de terça até sexta-feira",
+   "fonte": "Estradas",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbHZIcER1b2MtRGt4VDFDVEpHcTVySUhERUxjYkJOQ18xMzR5OGhfOGpnM2stZlBFTEg5UXlYZmRoQzlCTkhEMmY2Y1RJWUNlZG1td3BRXzFJS2hYQnRlVFV3U2tldWxrSFdUSW5nV2kzODhhX0hHY2hhbWVzNU1ycmFpeGwybXdUSnBadDVYc3U0RUtTSUVBVm1OLUN5Qjg?oc=5",
+   "data": "2026-12-07T19:53:14+00:00"
+  },
+  {
+   "titulo": "Caminhoneiros ameaçam paralisação por conta de congestionamentos no acesso ao Porto de Santos",
+   "fonte": "THMais",
+   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNQ1FXVGJnUlRWZWY1UlIwQTh4cVVGajRkc1ZhZG1tbk01WTVsN1VBbm9Ka1hPNV9pc3JNTzZlMHhwSW85c3ItYXBjbVdIRVF4QklvcDJXanVTLWQwWkN4YkhFVmVZWVF6ZjRpSko3TFZzQ1A4VEMtcGNSZzgwOTUxSmdwdmFSYjFUeERDVVFFam42cElmVGNJR0NtWWluYzFNVDF0WmEwaEYyQWswcC1LTXFCRGJrWmhHVWFSUFlKWDVoY3ZRS19Ka0pSRldycXFnSW1FTFQyV196YzlNLS10UTdEUzNCRWdhZHp6V19Fc0UyVDV4eVhObTd0Q0xOdk91bEN3?oc=5",
+   "data": "2026-12-07T19:22:16+00:00"
+  },
+  {
+   "titulo": "DER trabalha em dois deslizamentos em rodovias de Jundiaí",
+   "fonte": "JORNAL DA REGIÃO",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVWNERGVkemp3WkNabGV0a1pKdGFPYXFyZHloZC1jTm12ancyUS1vUTdwUXR4cDRfV0FKWEIyM0o2VUs3VzZQbm45a3Y5OEgycUVQc00zTjFpQWRNQkZwMC1rMW0yUy1IUXdRTmVkNEx4VGxxYjB1X29jNWlRUHhTYXRUZG9HUzBFd1U1T0VNUkw?oc=5",
+   "data": "2026-12-07T19:06:47+00:00"
+  },
+  {
+   "titulo": "Caminhoneiros ameaçam paralisação devido a congestionamentos no acesso ao Porto de Santos",
+   "fonte": "Santa Portal",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNUlRSSlZyaldTRmJMcjAwRkRWSlpDNGc1MG5oWlNHcFpwelZIUzdUSmcyMDluRDJKV0pXd29NS3c4UzNyOFk0d0ZyVTRvMERkRHlnT3pmeV9heFJEUlZxWFNpbkdyYkFLOUNoTGgtVzFoUUhqb2p5ekV6TFpMR0VRMzBYa0FmR05lb2FDcVZ1Q0ZuTjJaSzRSa2RPQ3B0V3phYU9uQ0NjeFhRZkpCd2labXBOTWlsa012UmF3eGdKcW5WZEJYeWNwQlhIM0VvV1E?oc=5",
+   "data": "2026-12-07T18:00:00+00:00"
+  },
+  {
+   "titulo": "Programa gratuito oferece 3 mil vagas para médicos e estudantes de Medicina no Rio Grande do Norte",
+   "fonte": "Natal em Foco",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxONzdoY2NOanhrOHJpc1RJbkZqSTBjbHhMdFUwdXVxSktxdWhqaFhoZTdIckVGM1U3cTV1dzg3WF9zc2Zfd2hZZzJfWm1Jc0lFbXFDQ0tORFJPTEU1QnE4Z2VhTi1US0haVUdRQzRibkFLLWdhVjN1WlJCWlNfU0NYc2NmMVNBMHRYY0lQRlNaSVlya0ZhRTA2VXNmeTdVNmE3QUZKLWhXYjlfZ0JyVEhDR0x2akdzdmw0THZudGhxZklsU1FobGtzQmhYa3lLRlNhdGZIY1hB?oc=5",
+   "data": "2026-12-07T17:35:20+00:00"
+  },
+  {
+   "titulo": "Vasco sofre goleada na final da Libertadores de Futebol de Praia",
+   "fonte": "THMais",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQcW5RYzBzZ0xnakh1ZDBaX0hVYjlUWW43SWViVVFmSHROa3ZGUkJHS0gzVDRpbkI1MnZqdXpEMkFSRW9pNHhnMDVBbmNVMTU4eHJ4LV9ReGhsZXdPN0ViSFRPcHU4RTlkakFYaFZSR2o1LUZDaVBiOXlpemdXZ2otRkd3NXNWZGRYV3RwQ1ppZExhWEMzVTFWOWpIVjRvaWhRTGp6eWJnLUwwN19EeGNHUFJGRml3dUxpbEp2UzFRbjcxSzgy?oc=5",
+   "data": "2026-12-07T17:25:22+00:00"
+  },
+  {
+   "titulo": "Rodovias da Motiva Sorocabana têm obras e interdições até domingo (13)",
+   "fonte": "Estradas",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZ1ZhV3hlcV9yRVRFcXNOcHVvZHM1aE1RUHV3ekg5dnNULXc5bjNCOGlTQUdfVmR2aVZGRWlqaUEtNEVSbnJlSTZ2a2dMSlU1RjlIaG9BQ3NoTEE2VjZXVTJ6UVQ3NmtzS2cxODhsbXlrV2VqTzBDX1J4SXdsaGxqaElzUi1Qb01HRG5Sb3ZSemc5U1poeHg4eQ?oc=5",
+   "data": "2026-12-07T15:56:12+00:00"
+  },
+  {
+   "titulo": "Carro derruba poste na Avenida Antônio Pincinato, sentido Eloy para o Centro",
+   "fonte": "JORNAL DA REGIÃO",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUG9ZeThKdXB1NUFxamplMWpUTVpaZnJrWnhRRGVWX3hYOHpkRk1xSjR6Y2lxdzRUaXNvcy1ISUxhb2FhWGRUU0hUdVpKaURKWC1WdS1fNlZ1VEFsdjN6Wkp0UTlRM3RCQndjeTVoNFdWZ3E5bGNEZEhaQXl0OE4zNDU5RjNzTF9Idlc2eUtDMDRYXzVWeU5tdVZUQVFBazZxejF2RWhESm0?oc=5",
+   "data": "2026-12-07T09:47:50+00:00"
+  },
+  {
+   "titulo": "Dois policiais ficam feridos em acidente na Bandeirantes",
+   "fonte": "JORNAL DA REGIÃO",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZWtvWDlXa0E1YVZMYmxpU0pCSEFjd3plQWoyQmNLc2M5bEV2Z0tQSWNfMFFMMmEyWHM4MmppaEZpWDVNeThuSkNYeUdHaFZUcjR4enE0OGVSSFdTNnJmSDd4bXkySm5JWGZ6d2lndlpoS1VfencxVWlkY0tIcnlXRGhVOVRrYngtQTNJX0VRSQ?oc=5",
+   "data": "2026-12-06T20:13:37+00:00"
+  },
+  {
+   "titulo": "Caminhoneiros recebem óculos de grau em ponto de parada da BR-040 em Carandaí",
+   "fonte": "Rádio Itatiaia",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSHplZHR0UjhOaTllQVBUSmg0cURRRGpBLUJQUHdnbVVKTmZFcDV0d1RxRVJ2Y1hRaGdNX1F5RnY1MXpxS2JkYks1bjYyUUxCa1Zoc3VhNmJzMy1YNEVvT2F2VlJMVFp0UVhzbWI4UmVXUGZ3X0s5NHpFOFBfYUN5ZjlIVk1CUlQ0NElkTi1mSWREM1hKazhILWpDQ0RlbmxpWGlvX2s5S3d0TjItUjVNRHJ6ZnlMcjhK?oc=5",
+   "data": "2026-12-06T18:03:40+00:00"
+  },
+  {
+   "titulo": "Com metade das passarelas prevista só para 2027, obras na BR-101/SE avançam a passos lentos",
+   "fonte": "Estradas",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSVBDd1kzVDRidGpiNnRXc2xDN2szdzE5ZVJJWG9ZTmR4M1EzaWswaHJqUGZxUVJsdXhOaHdHRG56eWZCUTdDMDlheEV6enQ4YXdqSTN0d3ZrMjRzZGRSQ0NQeEpaY1FwM2gtOXp2d1B4QXpVSlBsTmJCMy00Uk5VWFF6dG52dUhneUlNUXJOM0pYVE1HTUxjY1dETlNkWkd3Zm5LU0NLbkxwLWFyb1lMNjZXU1AxSVZsZ2xBMGdTSmQwRUppaUJoaQ?oc=5",
+   "data": "2026-12-06T15:45:09+00:00"
+  },
+  {
+   "titulo": "EPR Litoral Pioneiro finaliza serviços de içamento de vigas em pontes e viadutos na BR-277/PR",
+   "fonte": "Estradas",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOU1hYa0N4cmpCdzFNYjdySWprTXNPN0MzUk1Uc2d4dmRIMEpwLVJKSVBzZEtZS0NoMUtnY2x4bmhVblJsdHBwS01TTHBnY2FVV3lfSVFwQ2ItMW5oQW5ldHM1SVNKLTZsWVhzQm1YNDNuVnFQSnBaSWZIQkdGVks4RzcyVG55SFhTSHJuX2NQbV9yVll5SVNybUJrZjFPMEZoYmg4bXVNS0gyV3BmdEl1R1RUZ0t2U3dLOUE?oc=5",
+   "data": "2026-12-06T14:36:38+00:00"
+  },
+  {
+   "titulo": "Antigamente, caminhoneiros eram mais respeitados nas estradas: o que mudou?",
+   "fonte": "Brasil do Trecho",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9PNlc5elF1MEVKOFFRRUNPQy0zSkk5OWNfOXB5UzFnajEyTHNjR1BuQTgzZ2gyaDZQUTZfb2lqdVd5Z2FDanBGSmtWSlphRGQ2Y0QxVWJCN2tKVmRXLUxMQU42UzNQMUw4RUNJODlqdHFSSFl1UmFJMnNWNnpOQQ?oc=5",
+   "data": "2026-12-06T10:10:19+00:00"
+  },
+  {
+   "titulo": "Fim da escala 6×1: veja o que muda para caminhoneiros e motoristas de ônibus",
+   "fonte": "Estradas",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWDI3ZmZfOTB2TUdFRV9ESk5JMnZMeFNjYUdRUXVhLTdBdjFNaXVHYjdkOGtiLWhnSVBodGFVNWVIQUpjY3N6RkZjZHFqclp4N2x4SUVjeFFmZkMxTmx4NWpycFZaOHJIa1FHc044RE5VMmViZE1MZzNlVUFYeVhydmkxTjFnUHoyaUthRXdqR1lWbUFrX2htanJ1Z0RmTzEwYmc?oc=5",
+   "data": "2026-12-05T14:46:08+00:00"
+  },
+  {
+   "titulo": "Trechos da duplicação do Contorno Norte de Caxias do Sul na ERS-122 são liberados ao tráfego",
+   "fonte": "Estradas",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMlB0SFRjWkFRSkVGc1JSaWhmMGw2VElQRVBRV3Z2SWQ2MFFsbmd0UFVhRmJoZWRvQnBtcDhkUExtZDZEeVp4VFFRSzk0QXZmRFJnWHRBdEt2WEQ2NHFSOUNMcTI2YmJ5d25OMnNpZEdtR245aVF3ZXB3ZU9pdEJTbzIzZzh6VFU5dGZiZWJSTVNIODhGTWd1OGdCWERIUTNfNGFEdFdKbmt2ZDhFeXlzYXhsV2JWemFC?oc=5",
+   "data": "2026-12-05T14:28:47+00:00"
+  },
+  {
+   "titulo": "Caminhoneiros poderão administrar a própria proteção veicular sem intermediários, prevê projeto de lei",
+   "fonte": "Brasil do Trecho",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPejg0dU4wZ2hyOWZ0WnZzS08zR2VYcFJDd0pIR1Y0c25Oa3cxT2MtZEEzU2ZjZTgteGlDSFE4RUlXdlM5WDY3QkpGaWczZkh1akVHVmZBc1MtTW5WOU10dmZNLVc2N3hXOGVLOVUwQmhaWDdTVzZYQm5oV0tlZV9ac3ZoSTdIclE2?oc=5",
+   "data": "2026-12-05T13:46:22+00:00"
+  },
+  {
+   "titulo": "PM captura procurado por tráfico no Ivoturucaia",
+   "fonte": "JORNAL DA REGIÃO",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRE5RWnhFLUJPRHhreksybkZKMGtFNjd1VDZZSjlpMU50WHpmTnpPNGlfdEZJbjlFd3o1ZG9GNDJsbHNHOXZSSmxITHhScHJZSG5lanhIa3pCdUZEYzN4clpHd3kxR1YwOE1uT1hlTDdEd3NJSUw0ZGdqVjYxWjZ4UlgyOA?oc=5",
+   "data": "2026-12-05T11:21:16+00:00"
+  },
+  {
+   "titulo": "DESPEDIDAS - 05.12.26",
+   "fonte": "JORNAL DA REGIÃO",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBYMzUzZncyc1FqODFnLUNHXzVCTXlMWkRXbnhSNG8zbEQ2Q3YzeTh4bkljTGxiRXdfWjFENjc1Q3ZFR2dlY2taQ0tiSmdHWGVUNk5mTUR2YmkyQWhVVmc?oc=5",
+   "data": "2026-12-05T10:41:20+00:00"
+  },
+  {
+   "titulo": "Bombeiros do RN possuem plataforma aérea para incêndios em prédios altos; equipamento passou por contratação de manutenção de R$ 390 mil",
+   "fonte": "Natal em Foco",
+   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQWEN2X0tjYkQ5QTJBdjl0TjZXSmI5cmdnWVI0cHFVNG1DaWxkMnBXUl9jVV83TS01YldhNUEwdE9fZjJfTmZWdGh3TkFXbkxwT0Nmd2VCbXZ1ZEVCN3JucDFTRG1Ta2ltclY3TG5fbkhhUVhsQ3JxRzkwV3lxUGZ3M3ZiY2VNZHFHTFhwMklWYW42aDBvX0piSW5DaDd5OWFGdW9tMUx3eUZXWC1sbDc1MVRveDZqNGZfbC15VDFRX1NGTGZxYlh2bmRLV3pocS1kY21vQThGUGo3X19PaGhudkQza001QndJSnMwSVNWa2FNVGpsaFRkaVJQY2V5RDFwZ3pzN1ZB?oc=5",
+   "data": "2026-12-05T10:28:37+00:00"
+  },
+  {
+   "titulo": "Desvio de tráfego será implantado na BR-101/SC, em Paulo Lopes",
+   "fonte": "Estradas",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcy0zaTg5SkpXVjFxVGlEaEwyaDYwZ0I4STROeUZTY0FWQjJ6UmdBS0oyeHRlUmRSdFN1WkN5VUkxYzVTMnVfbkJrUTVZUl9lLUxpZjNVcGh0NUYzSjU4ZlNkTHhvRDV2R21MN2p6bmdHTHVQMUdsMnVZUUVYNFMxZlpfQXBXY1ZWZ2xFdmdkMA?oc=5",
+   "data": "2026-12-05T04:00:06+00:00"
+  },
+  {
+   "titulo": "Sindicato dos Rodoviários e empresas voltarão a se reunir em 7/12 sobre escala 5x2",
+   "fonte": "Confederação Nacional Dos Trabalhadores Em Transportes e Logística",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUnpBakJ4M2kzM0hhQ1psaVpMSXJ6THIya1UxOHV4SXhZWm02X0RETFRZX0plRFRnQkh3Q3NpVGZhMk9rLUZPc2hBTzlFWkRBa1p2NHFwUVY5WGVGclBiNG1qcHJOTGtQSDI1M0FvQ2dXeEZSMnBCZWhYakJocVhBb2E2MENkdXhRS1Q5T04zbmd6LUpCd3BOZG5rdkNlUVlhczRIbVRQMi1aNXdfLTlyT0VPM1RlTzhN?oc=5",
+   "data": "2026-12-04T22:22:55+00:00"
+  },
+  {
+   "titulo": "Uma pessoa morre em acidente com cinco veículos na BR-381/MG, em Sabará",
+   "fonte": "Estradas",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMUVQWVRHcVYtSDVyVGNQYnpZSFBxLWNmNjhQcm1sTkZiZ2I3aVl6RWN6b1VNc0QwSTdlZHJXRjhRX0dRVFdyalcwTXVSdm01T2JibXBPMi1wdUFKYnNoeEg2cF9xM29LcVRkV3VnQ0NRcDFqazdDX2M2WEhqSHBYTDVwX28wVGk3eV9iQzJON2liRW1QTzFUMHoxcw?oc=5",
+   "data": "2026-12-04T12:32:43+00:00"
+  },
+  {
+   "titulo": "Veja quais dias evitar a Dutra (BR-116) no trecho da Serra das Araras(RJ)",
+   "fonte": "Estradas",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbFFvYWJXTVVvVm9lU2NUUkZNM2c4SzJzcXhtaEFFZlhCVmxocVB1UmdhREdqeHQ1UkhNVGxKN2E3RHVGdHlMOTk5T0dpLWhFMUZfVzJ0RUc5ZUVhWmZxVU9tRVdueFp1d2RpLVgtSDVWYmlWV2RqcHdXRzhWMkxtTUxvR3k4czRpSlNZN19GeXlhYjhJTGNMUG5n?oc=5",
+   "data": "2026-12-04T03:18:07+00:00"
+  },
+  {
+   "titulo": "Nenhum direito a menos: Todo apoio à greve dos rodoviários de Vitória",
+   "fonte": "Confederação Nacional Dos Trabalhadores Em Transportes e Logística",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcV9OQzh1VVM1TThJN2lHWDBfQVg4dTNUQkdWeEp4dU80M05WY2hIZUsyMFJGcTV6R1JHMGRldXFXUDBJUWk2cGt3ZXBTcmlVZHJRRVQzZTBlblBkaE1mNkpPd1RkeVg4VjFVeEI3LUhtX2ZzRnlLNTNHVjM5OHVybUdzRGhVX1BhcDBuOUlMUWtXbnAxODFnQ2E5emxWaHhBdnhsMkJB?oc=5",
+   "data": "2026-12-03T22:08:45+00:00"
+  },
+  {
+   "titulo": "Caminhoneiro realiza sonho da casa própria após mobilização que arrecadou quase R$ 1 milhão",
+   "fonte": "Brasil do Trecho",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUG5jTTRsN3B3TG5yVUxwZXJCTElRbTRoVVU3MXplaXFUbHV5VE1wdkhlbDNlUFlLckducE1jakZrb2RUZmRtM2V6TWJzUENwUkJNamxmSElVQmNneHlCblAxXzBrdEJPYmNFZS1uc2ZyQ05waEREYnp5SlByU3ZvN3VEOHNQQQ?oc=5",
+   "data": "2026-12-02T13:13:39+00:00"
+  },
+  {
+   "titulo": "IRREGULAR Justiça suspende contrato de R$ 2,8 milhões da limpeza urbana em Galinhos",
+   "fonte": "NOVO Notícias",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQaV9kYUpTTmlIT0lybnplWWxsTjkwXzE4RnNaLWlUNnhLWVlic1VqZEtqbnRKeEtEQmhGX2wxMXBZN0lQYXRpYjAtdmxSb0U2QW1oMEQzeVJKc0xOOUlKMGRjOWd6SHpWZVpPYjNsdlV4WEw3M0x1XzZjNjZ4TndaemplRHpJQ2U1bGo5eXJNZ1dWMXdybmpJYU8xNFBVNGttWFE?oc=5",
+   "data": "2026-11-30T16:05:00+00:00"
+  },
+  {
+   "titulo": "Convenção 193: motoristas e entregadores farão ação nas redes nesta terça-feira (1º)",
+   "fonte": "Confederação Nacional Dos Trabalhadores Em Transportes e Logística",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMDZtcGFEOUozbmpOQXlnd3pQSUZyX0pxVW9DLTF2al9ta01jVC0xTi10X0lUTEtsaVFoQTNBX0FWQy1KaEkxc1JSQmR1OUpxWkVMVWFGN3RhV2ZxS2VkdnB5WFpMSVFndjFQMFJGTnh1OVpxcFNld0hkcnkyN0ZXOGNRZ3dVUEtvNzY3TE5HNUtiX0MwNndoRy16R1pOSFZhWlJsSmk4VWlsMnQ5bE1pVnVPZVVwUQ?oc=5",
+   "data": "2026-11-30T08:00:00+00:00"
+  },
+  {
+   "titulo": "ANTT autoriza obra de parada gratuita para caminhoneiros na BR-101 em Linhares",
+   "fonte": "ES Fala",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNa2MxT1puYl9hMkpUaF9EME9xT0V5cW9FV0dSTGxSRVV0UzhXcjdoa2NEWlpNdDRfcVk4bGhDcTR2ZFF0d2tHYVhfdEtncVotXy1KZGNaZXZtS2dwdDBES1hnMHVxM2tvZy0xbWN2ODlfMDg1aWR1aUk4ZTlWa3RoMVRKZ1E5dm1xUW9VRmloZ1lYZjFkYk4zS2ZRc3U4SVVHSUV1SVczRGk3cDg?oc=5",
+   "data": "2026-11-29T20:59:21+00:00"
+  },
+  {
+   "titulo": "Morte Segundo sargento da FAB morre após passar mal na Praia de Cotovelo",
+   "fonte": "NOVO Notícias",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZU9WZjFCTWZBX1RpdlpNcy1OOHpuM3pjajVCS2h5QkZpYW9zNWp2cUR0cU5XWVRYdFlJdE01bGllUnVBaHV5Q01neVQyME9MZ3VVWG1sLUkxdGJScmJZUVlvdVpZVERiUmNWOEdSVjJrMDNETWpiUXFZYjBKN1NvNWRpcno0OENMMmVTTzdrWjhiYWJVSWhWWVItWQ?oc=5",
+   "data": "2026-11-28T22:39:00+00:00"
+  },
+  {
+   "titulo": "5x2 JÁ: Rodoviários de Sorocaba e Votorantim aprovam greve pelo cumprimento da lei",
+   "fonte": "Confederação Nacional Dos Trabalhadores Em Transportes e Logística",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZjdYQWxyUGJEd1N5NkJhb3FSNk56OFlPSC0zdVU1UUxSWnhRMlU4WWdFa20za19TWmhXLWd2bndIY1VSaF91aW90Ul9xd1lNWWxlU00wcHhYZ3VYeHNjSWVYX09OWEFPMTNJZzJwYjlEUFpudk9QUGd4SjAyV1BUWnZPNDhtM3RtMWtkQ05OckU0d1BwVVJOVDY5LU9ST3NHOUVMSkN0eUg0LVNXN2FHLW1XcFlXSFk?oc=5",
+   "data": "2026-11-28T08:00:00+00:00"
+  },
+  {
+   "titulo": "Caminhoneiros do RN anunciam greve a partir de segunda-feira (23)",
+   "fonte": "Blog do Wallace",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbGxDZEpST3Rwd0dMTEtpN2IweHVUclVDRlF5dl9aaVp5OE13RndOZkFPUnIyWDJ5dXFvZnVpNmlscjVYVWF4ZnlXWXVlRHluUDQwV2lla0FrVUU1YVlZb3ZRa0xQUFhMcWpfZlJnSzNsMU1oVEtZYkNwcUpUa285bWM5Y2hBRGVOUy12YS1SZVdFc1pn?oc=5",
+   "data": "2026-11-27T19:33:34+00:00"
+  },
+  {
+   "titulo": "Greve na Caixa prejudicou quem dependia de financiamento de imóveis",
+   "fonte": "JORNAL DA REGIÃO",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQanFOT0RKYjhqanhaalpJRGV3enMzNGFMc3lyTVZSWm9PR1Y4Vk1RejFNdFlUYnpoSzhlSkdnOUxWSDk2OXRDUkFldXRONHZYMWpoNWJ2QjFlX25pb3JzOVBEQmRMTDI0bWVpcEJuUkFIMmJnMXZHbFFrbHJyZWZpUE1jVDZEQTJkVDhaUnpMa1piVVhOY2ZFZ2JrdnpXdw?oc=5",
+   "data": "2026-11-27T08:00:00+00:00"
+  },
+  {
+   "titulo": "JCARRION promete voltar ao Brasil para contratar novos caminhoneiros para trabalhar na Europa",
+   "fonte": "Brasil do Trecho",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBybzZwZ3lONjdMZk9Hemx1enVkZ2RkTlZ6UGxURzVDUHRseXIyc0h4czVsOE5Lcnc1X09yczlUdEpNeGtCR080c0F5MGhlcDdycjRDRkJMbm1rQTNpNkhSSHRmc2hqVkJrMm9PUHozNDRRdlBnQ3NIVVpCQk1qZw?oc=5",
+   "data": "2026-11-27T08:00:00+00:00"
+  },
+  {
+   "titulo": "Serviços da PRODESP começam a voltar ao normal",
+   "fonte": "JORNAL DA REGIÃO",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNemNmYVU2cF8zcUNFN1pKaWoxSmNmblFSRTczZVlPcDh1OUVFZmlIUWFRRnlVOFg2VFZ1YUtwOUEtUEZGVFVXRjlBNThQNHFyRXJsZ1dPRDVKN1htbzBSanhLd1BJdkY1OUhBc3R2Qm54UTc0cFFKeC1xd20xQ0hNNDFR?oc=5",
+   "data": "2026-11-27T08:00:00+00:00"
+  },
+  {
+   "titulo": "Sem acordo, caminhoneiros e empresas vão a dissídio coletivo",
+   "fonte": "Tribuna do Norte",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQkV3RE9FNVJPblMzSFNOa0dKSHd4MkQzRGszOHJfVUQtWkhmeW9DaEQtWjd2a3ZfdWVoeHhFeWlaWXhLVWJhQjV3ZmplR29KVXYwVk1JVDNGZF80dTFjQWk0cDZZbExYWEhYTUVQREMyX2NZU3hyRUhiOGU2TkVMQlZrUnIyVkI3bmVjaklCajZPQUpkX3lXRldmZXQ?oc=5",
+   "data": "2026-11-27T03:00:00+00:00"
+  },
+  {
+   "titulo": "Sem acordo sobre plano de saúde, greve dos caminhoneiros no RN vai parar na Justiça",
+   "fonte": "BNews RN",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYXhiMmJDRnVuNV9YZ2NhR3pESXpXeHpPNFE2cjQ0OTJDaWNLQy1qZ1hSVzVUZDhFb3RvU19QNXhXdTIwM0RObkpwQmcxMG50MHI2UlU3d3FkakRrLTBiOXdPSlJWM0hTUEZQZUt0dHRidi1YNkJLOUJtb0Jjd29aT3VQTy1fdmtVM2xXZUtLZjB2TUoxTG0wQmRKQlBwZWZXWF9QN2thXzdEc3ZzR3ZyZ2JoQ2c3QXprMm5mMXJoMWhjdHZVNTE0ZdIBzgFBVV95cUxPb2wzRk9XWlBvRFlpdDQ4R050ZjZXX1RST1hrdkdPS3RMTmxfUDdyOTB3a25vT0s0S21OVHJndHBsbk8wbEQ2MkVqMTNZQ2VhX3hDbktrVExPampoQmRmN09FMmNZa0tHUVdDZy02VFhWVU5KcFdnc1FuTHpQSExkQnB0V2VqQkxES0EzbGhxU1dlLU4yWlFLd3IzRlhvSEpGeEFtWXdkUHFObWl3b3dacmNMYmJNZnJLeE1jTFUxY25lSzBPdUpxQy11NmI3Zw?oc=5",
+   "data": "2026-11-26T22:09:50+00:00"
+  }
+ ]
 }
