@@ -1,13 +1,7 @@
 {
- "atualizado": "2026-12-10T04:50:20Z",
+ "atualizado": "2026-12-10T05:20:19Z",
  "busca": "(greve OR paralisação OR paralisacao) (caminhoneiros OR \"transportadores autônomos\" OR CNTA OR Abrava OR CNTTL OR \"Sindicato dos caminhoneiros\") when:14d",
  "itens": [
-  {
-   "titulo": "Primeiro ponto de parada e descanso para motoristas na BR-163 começa a operar em São Gabriel do Oeste",
-   "fonte": "Veja Folha",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMjQtVTV5MVZrU3F5bC1lMUxvSFVialZMa1ZwZWNNaXZXSTd0X2RPYkotMExTa0FZVXI0bGEySS0zc0V4Q0xIYXhfRWpLbjVMcGpVOG96b1hMSHpxYkphUWhBNnpKbkdDeWs2VThvQ0N3VmlESU96ZGhmT20tR0tvX0xUTFFVazRHMVcwZEFNcU9tczJteWFYYmY2YjQ2eGVoNE1xQTlqMkZhM3F1VmZJU0FISzZ2YjhMeDlzejBrbHFCTUVHTVVISXlOdncyRS1YdHc?oc=5",
-   "data": "2026-12-10T02:36:56+00:00"
-  },
   {
    "titulo": "Mega-Sena acumula para R$ 7 milhões; confira os números sorteados",
    "fonte": "JORNAL DA REGIÃO",
@@ -213,6 +207,12 @@
    "data": "2026-12-05T14:28:47+00:00"
   },
   {
+   "titulo": "Caminhoneiros poderão administrar a própria proteção veicular sem intermediários, prevê projeto de lei",
+   "fonte": "Brasil do Trecho",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPejg0dU4wZ2hyOWZ0WnZzS08zR2VYcFJDd0pIR1Y0c25Oa3cxT2MtZEEzU2ZjZTgteGlDSFE4RUlXdlM5WDY3QkpGaWczZkh1akVHVmZBc1MtTW5WOU10dmZNLVc2N3hXOGVLOVUwQmhaWDdTVzZYQm5oV0tlZV9ac3ZoSTdIclE2?oc=5",
+   "data": "2026-12-05T13:46:22+00:00"
+  },
+  {
    "titulo": "PM captura procurado por tráfico no Ivoturucaia",
    "fonte": "JORNAL DA REGIÃO",
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRE5RWnhFLUJPRHhreksybkZKMGtFNjd1VDZZSjlpMU50WHpmTnpPNGlfdEZJbjlFd3o1ZG9GNDJsbHNHOXZSSmxITHhScHJZSG5lanhIa3pCdUZEYzN4clpHd3kxR1YwOE1uT1hlTDdEd3NJSUw0ZGdqVjYxWjZ4UlgyOA?oc=5",
@@ -303,12 +303,6 @@
    "data": "2026-11-27T08:00:00+00:00"
   },
   {
-   "titulo": "Sem acordo, caminhoneiros e empresas vão a dissídio coletivo",
-   "fonte": "Tribuna do Norte",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQkV3RE9FNVJPblMzSFNOa0dKSHd4MkQzRGszOHJfVUQtWkhmeW9DaEQtWjd2a3ZfdWVoeHhFeWlaWXhLVWJhQjV3ZmplR29KVXYwVk1JVDNGZF80dTFjQWk0cDZZbExYWEhYTUVQREMyX2NZU3hyRUhiOGU2TkVMQlZrUnIyVkI3bmVjaklCajZPQUpkX3lXRldmZXQ?oc=5",
-   "data": "2026-11-27T03:00:00+00:00"
-  },
-  {
    "titulo": "Greve dos caminhoneiros no RN continua após audiência sem acordo no TRT",
    "fonte": "Blog do Jasão",
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdkNVYVJmdUZlZ1IxXy0yeTNsSFlabGEtaTFpeVZPTVd3YzRSbnJvRlVkYW1keTBFdjJmNXYxdGQxanZKTHBFOXJ3ajhBdmVvVUNjVUktQ0JIUHEydjl5Q2N3OEFwdjRyTUJuZWwydml3QnB4dTk5dUF4ZEduMFp4RFRtd1RZdUtOcmc?oc=5",
@@ -327,10 +321,10 @@
    "data": "2026-11-26T14:02:41+00:00"
   },
   {
-   "titulo": "Governo prorroga subsídio de R$ 2,12 ao diesel por mais 30 dias",
-   "fonte": "Agência Brasil",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORlg1NEsyOUhJOVdIUWhkUWh5RFhjdGVfcndyTl9Wa1hhNkYwbm9GdHliSUhLc3Nac0Q4T1JUalRSbmZXcDZYcTlUY3hEM1JCYzl5VWhaeEl3cjg5eTJmZktLcUF6U1hBUXVCWEFxMEhyNVFndkVDUXNfaTY2dlVwMzhKUmh2ZG9xSGJGRWJoMnlpUE1sU081NEF5WUxad0k0a3JxdHpUSzhZOWY1eWphR3BWQnM5TXpyVHhv?oc=5",
-   "data": "2026-11-26T08:00:00+00:00"
+   "titulo": "ANTT prevê 50 novas balanças para pesar caminhões em movimento",
+   "fonte": "Brasil do Trecho",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9hbW9FVkQ3SklJLXpHMlhRMlRiQVRHbWQ0LW1MRUE4UGczV3B6N01mNFFuUzRXRlpEcGRFRzJ0M2ZkbGM5dXhCa1hHNWw5Sk1Vdm0zU3VmRjlyV0I5N0RpbUpRSmd5Q0R1VzFYamhLaGJJY21t?oc=5",
+   "data": "2026-11-26T09:38:09+00:00"
   },
   {
    "titulo": "Caminhoneiros e patrões não chagam a acordo; greve segue suspensa por decisão judicial",
@@ -339,9 +333,21 @@
    "data": "2026-11-26T08:00:00+00:00"
   },
   {
+   "titulo": "Governo prorroga subsídio de R$ 2,12 ao diesel por mais 30 dias",
+   "fonte": "Agência Brasil",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORlg1NEsyOUhJOVdIUWhkUWh5RFhjdGVfcndyTl9Wa1hhNkYwbm9GdHliSUhLc3Nac0Q4T1JUalRSbmZXcDZYcTlUY3hEM1JCYzl5VWhaeEl3cjg5eTJmZktLcUF6U1hBUXVCWEFxMEhyNVFndkVDUXNfaTY2dlVwMzhKUmh2ZG9xSGJGRWJoMnlpUE1sU081NEF5WUxad0k0a3JxdHpUSzhZOWY1eWphR3BWQnM5TXpyVHhv?oc=5",
+   "data": "2026-11-26T08:00:00+00:00"
+  },
+  {
    "titulo": "Greve: caminhoneiros e empresas não chegam a acordo sobre plano de saúde no RN",
    "fonte": "Ponta Negra News",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNR3g1a01yYkJhWGM5UHFnbGFFWVl6VFhpOWJKamZLVlYzNi1mSlpyaVgzOG1FQS12NFI1R21DckY2WnlGUWNpTnZZeFZ0Y2k1R2c2UHAxaWtQQ1BfUmtiejd0cDdiTE1JZU45R1E1US1XS0RJcF9rZ3pDaHVDb242R01TU3JOTU9PNzRhREhzSkVWZ9IBlwFBVV95cUxQbHRWUkVWUlZZcHBhUFJvbkNjRnJoeHNFcHZxRU92SUhlODd4bVRKWUJ5a3JCOVZfZTlNalltczBfZXlCNzQ4RDFHQUZleTh0Z3ZkUWtkRjdYSV9zYWRCRVV5UGxDRkN4VXYtaVZ6dVVGUHQ0eGtpY21yWWNmeVFqMGhhaWNiZEowSjVYTndUeERZclA1STlN?oc=5",
+   "data": "2026-11-26T08:00:00+00:00"
+  },
+  {
+   "titulo": "Sem acordo sobre plano de saúde, empresas e caminhoneiros mantêm impasse no TRT-RN",
+   "fonte": "Tribuna do Norte",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSFMxdWV0WXB4MG1UNUE4RHpfY1pDNng3bWVqM2xuM2Z4V3lBanEyeldHOU9WV3JsMzVmMkRsZkNtekE0Sk5WZ1ZkbVdYZ1A1ZVg2TjNlM1RnZWhmbWp5VTl5Q2JPRlRrZE03a0JZM0ViY3l6RnNGSDBvaUdkenlXUUNYdC03bzNTMU5qX18wNEMxY1hyVVRnY1NCWVZfQlU4UWJLNTFkai1id0ZtQ2M4d05IRXJ6XzFuNDJhZWtkTUJXQXo0cHRraDdxd0g?oc=5",
    "data": "2026-11-26T08:00:00+00:00"
   },
   {
