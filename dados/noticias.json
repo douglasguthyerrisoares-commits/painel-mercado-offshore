@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T23:20:23Z",
+ "atualizado": "2026-12-11T23:50:26Z",
  "busca": "(greve OR paralisação OR paralisacao) (caminhoneiros OR \"transportadores autônomos\" OR CNTA OR Abrava OR CNTTL OR \"Sindicato dos caminhoneiros\") when:14d",
  "itens": [
   {
@@ -115,12 +115,6 @@
    "fonte": "NOVO Notícias",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUVhNZlV1ekd0a3Y5bjd1QTRPQzQ0MmNvTTNPQVQ0Qkp6WWFEN2xVVHBLNXAwZ0pJY3dzS29DN05FejJZNzFncWpHNjc2WE9YTTJOUUdYM3hsVmpTd1dkcGloTzYwcHpYQTI2VS00NVhKZGstRC1xbkNlRWdBUmh4bkpvNWEzV1kxQmJsV2pjcjZUVlRYLUFCWGROVFNiZjh6cEZvVDdjUTJXN2p0ZXI0?oc=5",
    "data": "2026-12-08T22:30:00+00:00"
-  },
-  {
-   "titulo": "Caminhoneiros Cobram Melhorias Após Tragédia em Rotatória Perigosa",
-   "fonte": "MT em Foco",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeUEzN0g1ZjFEcVA5dm1XMEFzMkw4dGZULVNNdWV1cVhpTVF3dllLS285QUlIU1BKal9tR1FVdzFnX1FWRjlobUF1WXU4YTdnU0pfcEJKQ2c0WExHa0NsRkYwSHlRN01vcW1PRFRvRlhfRWd4U0R2aElhNkFiZERxbmN6dm04eGkyUzEwNFltQndrY2tjYWU2cmttV2hlTFE1NWhySW9RRk9fR0Qy?oc=5",
-   "data": "2026-12-08T19:04:01+00:00"
   },
   {
    "titulo": "Amigos e familiares de caminhoneiro que morreu na MS-382 protestam por mudanças em rotatória",
@@ -247,6 +241,18 @@
    "fonte": "Estradas",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZ1ZhV3hlcV9yRVRFcXNOcHVvZHM1aE1RUHV3ekg5dnNULXc5bjNCOGlTQUdfVmR2aVZGRWlqaUEtNEVSbnJlSTZ2a2dMSlU1RjlIaG9BQ3NoTEE2VjZXVTJ6UVQ3NmtzS2cxODhsbXlrV2VqTzBDX1J4SXdsaGxqaElzUi1Qb01HRG5Sb3ZSemc5U1poeHg4eQ?oc=5",
    "data": "2026-12-07T15:56:12+00:00"
+  },
+  {
+   "titulo": "Túneis da Tamoios (SP-099) serão fechados para manutenção noturna",
+   "fonte": "Estradas",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTUc4YjhLZEpsUDMzZUR4UzhqcjJJbVV0d3RJdWpPNUlITzJvN0ZIcWFBZFN4VUN4U0hIcllVc05KMjVCcThtaC1IT1hGNVRQN3Q3cGpJRGxyS3g5NW00SG84bjRmUkhPMjFkN05jbnNpRjVxSFM4NG51QmJWUGcwSFRFWk1hVUk2UVEwbEhoWHAwb3lS?oc=5",
+   "data": "2026-12-07T15:33:27+00:00"
+  },
+  {
+   "titulo": "Operação Rodovida 2026/2027 é lançada com foco na fiscalização.",
+   "fonte": "Estradas",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNMkxIODJmcHYxOEpPcjFTSlF2NHMtN0NsdEprZXVJNFFhWXMtaTBVQ3p3eExwZ2ZuMmpJT0I4N2ZOdG8wd0xEOVQtNDA5S0ZpQ0c4LWxDd1o1LVc1MFZnMEQxVHFyQTJrcjJuTlVlVUlweV9WdklhSkZyb3U5enMtVkFBQm56elAxVWE3Y2Q2TVBDUjRoSzJON2JQZVVHaVJoS0hISVhXcGQ4cm9mQzljSUlPZ0MwWWNVS0FiamdTRDRlWF80R0d2ZXpneGNMWG1NX2hYZ1JvcDZRVlRzQ21JSWl6NExEZw?oc=5",
+   "data": "2026-12-07T14:39:57+00:00"
   },
   {
    "titulo": "Carro derruba poste na Avenida Antônio Pincinato, sentido Eloy para o Centro",
