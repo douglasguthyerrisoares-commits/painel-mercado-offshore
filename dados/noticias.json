@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T05:20:21Z",
+ "atualizado": "2026-12-11T05:50:28Z",
  "busca": "(greve OR paralisação OR paralisacao) (caminhoneiros OR \"transportadores autônomos\" OR CNTA OR Abrava OR CNTTL OR \"Sindicato dos caminhoneiros\") when:14d",
  "itens": [
   {
@@ -75,18 +75,6 @@
    "data": "2026-12-09T13:52:39+00:00"
   },
   {
-   "titulo": "Rodovias brasileiras têm ao menos 4 mortes e 2 feridos graves em sinistros em 14 horas",
-   "fonte": "Estradas",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVWZzTVlac0wxOGt5R29JTW9JbmctUHNueTR2b091VHFoNEt1VmE5VGlPTHE3TkRIaGMwV2w1eVkzUDVncjA2ZzRIUnJBalFhMmJGRlpUTEhEbmVkdTktU2o1cU16TGx5Q3pzc0tvNmczcW11VEZfZ1NZZkJfRGxEcUY4TGRyaE1tVWlqbGZZU045UWphRENDVGdnUnhDTHppcGtmaE4wNmhJQTBJa2xUcg?oc=5",
-   "data": "2026-12-09T11:47:10+00:00"
-  },
-  {
-   "titulo": "Polícia Civil de SP investiga causas do acidente na SP-052 com 15 feridos, em Cruzeiro",
-   "fonte": "Estradas",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTU03Y3JPMTgxU2V1VlpfX25DQW92dGtFeHBTRzRxOFJmUlNRZ3FpOW4zb3lTWTlYVzVLNmExRlVkTjM4MzFWUk1oendDYnllOFFDdzJWc2JyRzRoYVVOVjBuLTdlZHhKbDdmV0JPd09RWTRoYlQ0dXpWTXgtVVhRUUp6SlVZS0VxY3RIMnpRVHhIaURsTVAzV3RubTg0N1BhOTdlT2hfOVlvOTNpQzhF?oc=5",
-   "data": "2026-12-09T11:08:16+00:00"
-  },
-  {
    "titulo": "GAECO faz Operação Quebrando a Banca e alvos são bicheiros",
    "fonte": "JORNAL DA REGIÃO",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNaWh3NlIxOTd2Yk1DZnVHckVfdnM2eXFtcmxKYkE2THZHSnRzR1NBT1pfVkpTWFAwMGFic0wxSW5lMm9JeDhjUGY1OU5xQXdEZjV5SnJMd1RUeGpZai1nbUNqMjcxRkxDMnpfdjRRZ0plVE9Bd2ROT0syMXIzSjRSd3hBcjNZWlN5X3ZiVmgwN3VpZw?oc=5",
@@ -101,7 +89,7 @@
   {
    "titulo": "Amigos e familiares de caminhoneiro que morreu na MS-382 protestam por mudanças em rotatória",
    "fonte": "G1",
-   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNQ1NYaW45X2h3c3JYV284bVdYd1ltLUdIYklRM1dZck5PMEk0b3R6N2pmYkFoNDJHOHE0U08zd3UxSjZpeW50S3RJSm9LYWtDYVhPSUNFbXk0eUZmUk11a2l3LS05SXdIdGJkUXZEXzk3XzRKUUdKdmpYZ09ZaHNYSXM1MzdTNnF0TFd2UGZzb20yWVlfNkQ4TDdFemVSZEdQZU44NWhIQThOT1hqNFRMWDBRRXhpdXhvNHBiOHRCSzBqanh4aFRyZG56MThfeWFpbE1oZzNMdGxlWDd4WjFQclhHeFNENElid09nQWQxMUk5WDE5cVV4cmgzM3hobjUt0gGAAkFVX3lxTE1DU1hpbjlfaHdzclhXbzhtV1h3WW0tR0hiSVEzV1lyTk8wSTRvdHo3amZiQWg0Mkc4cTRTTzN3dTFKNml5bnRLdElKb0tha0NhWE9JQ0VteTR5RmZSTXVraXctLTlJd0h0YmRRdkRfOTdfNEpRR0p2alhnT1loc1hJczUzN1M2cXRMV3ZQZnNvbTJZWV82RDhMN0V6ZVJkR1BlTjg1aEhBOE5PWGo0VExYMFFFeGl1eG80cGI4dEJLMGpqeHhoVHJkbnoxOF95YWlsTWhnM0x0bGVYN3haMVByWEd4U0Q0SWJ3T2dBZDExSTlYMTlxVXhyaDMzeGhuNS0?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOYXdCcnllVXA1UGJySU1Jckgwd3RodGxOZTViWFdUcjU3YVVFMWZ1WGVmbGZDNFdzaThoMHJRZEdDZURqQ19CNTNhaXI5a2JLRU9iUHM3VENoUDRsN1V6QUNESHlaejU4RVh4dHhiRTRPd0pxM2FCaHJzWXF2YXFEVlp1MC1wX0h3SVdBemJvOU1qSTFCY1pkSU1BWlE3RWo4elZ0bTFmR3ZCNHRRSVFqUHR2eFNhQ19GNk8wc2RRVThtdmxBYVRMa3pzdFdVdWQwc1JHNUVIZlA4NjNsUWRCUnk3S1gxMjdPa2s5VWZzRHY3UdIBgAJBVV95cUxNQ1NYaW45X2h3c3JYV284bVdYd1ltLUdIYklRM1dZck5PMEk0b3R6N2pmYkFoNDJHOHE0U08zd3UxSjZpeW50S3RJSm9LYWtDYVhPSUNFbXk0eUZmUk11a2l3LS05SXdIdGJkUXZEXzk3XzRKUUdKdmpYZ09ZaHNYSXM1MzdTNnF0TFd2UGZzb20yWVlfNkQ4TDdFemVSZEdQZU44NWhIQThOT1hqNFRMWDBRRXhpdXhvNHBiOHRCSzBqanh4aFRyZG56MThfeWFpbE1oZzNMdGxlWDd4WjFQclhHeFNENElid09nQWQxMUk5WDE5cVV4cmgzM3hobjUt?oc=5",
    "data": "2026-12-08T18:03:31+00:00"
   },
   {
@@ -355,6 +343,12 @@
    "fonte": "Blog do Wallace",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbGxDZEpST3Rwd0dMTEtpN2IweHVUclVDRlF5dl9aaVp5OE13RndOZkFPUnIyWDJ5dXFvZnVpNmlscjVYVWF4ZnlXWXVlRHluUDQwV2lla0FrVUU1YVlZb3ZRa0xQUFhMcWpfZlJnSzNsMU1oVEtZYkNwcUpUa285bWM5Y2hBRGVOUy12YS1SZVdFc1pn?oc=5",
    "data": "2026-11-27T19:33:34+00:00"
+  },
+  {
+   "titulo": "SEGURANÇA PRF leva campanha contra violência contra a mulher e alerta de trânsito à rodoviária",
+   "fonte": "NOVO Notícias",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONFEyTDk1NEVFWE5kZVVKZmxicXlNZkJORkphLTNIMTVkbGdyRTBMeTM2UklOWkhaeThoa0p1VUNJMTAtcXFEUUNneWNEckwyS19ZMHpIVU1QTzVqQlJrM3lMZy1telFsbGc5cDROU1VTQUd6aF91dU00TWRVenFfbFpVMGp4V2lXaHhNYWxzZlZnbkFJbUhiSGJPcl9iS3dNYTgyV3JnWS1HdkZzLVpQWE1paw?oc=5",
+   "data": "2026-11-27T18:22:00+00:00"
   },
   {
    "titulo": "Greve na Caixa prejudicou quem dependia de financiamento de imóveis",
