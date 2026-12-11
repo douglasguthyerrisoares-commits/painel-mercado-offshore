@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T05:50:28Z",
+ "atualizado": "2026-12-11T06:20:21Z",
  "busca": "(greve OR paralisação OR paralisacao) (caminhoneiros OR \"transportadores autônomos\" OR CNTA OR Abrava OR CNTTL OR \"Sindicato dos caminhoneiros\") when:14d",
  "itens": [
   {
@@ -103,6 +103,12 @@
    "fonte": "Costa Norte",
    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPdnhLTFdyaFNsTUgwMVNDTlhha3NJNFZBRlBpQUtFSDROenduNURvOV9Od1I2QTRrMGdPQWRfbDlORHM4QlpsNFVxT09zbFBBMzRsb19Oa3pNMW1Sa3FsODBVMmwyZ3BOQ3dKT1RqSWxzbXFISGRsRFFWRm5KbHdpTkhHdmEzRXZ4aGM1d18tMzQwUk5qSGs1X1RHME11RnQyaGRTSWp2RmducE53dkdja1VtcGJwaVNGZ0JRVVhUX0VUNnVaRHJuazdrZzl6RnRydHRPUTYyZXJxTGdqV1JLR3cwOUprUdIB6wFBVV95cUxQMHB2RXBjbVh1ZXpkLXdlbHV0cWxYaWprN2tMQVMtNFQteVpyNzdILUtRLVVDcmRaYmJwWGRqS1Z2S0dnT1FLbHhhMEZsVDBzQ29DUU01RDV6TkxIaGpieTVPT205Z0tlN3JKbHgwU2wxc2w4Y1p0YUJDNzVJYWlWY0dvYndGQ1ZyN2otLXduQW1JQk10Qmk0N04yODhVYTU5bnU4TmEyVXNfOXNzSlZ2WkpUQVBYeDJhd1RHVEVxNWh6TkFvSXp6MlF1dUUyS3F2TnBQNDF5UnRqZ1d1ZnFHREtMeWlaOEtoempF?oc=5",
    "data": "2026-12-08T16:32:00+00:00"
+  },
+  {
+   "titulo": "Arteris capacita equipes para atendimento a pessoas com autismo nas rodovias",
+   "fonte": "Estradas",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQcWxNNWxNVm5USEZlc2lXSjhsU1lFTThPZndWNEpyV2VwQWI4UlR0UU5nOHFHRnh3TVN4OGMzYWlBbEw4eDJFLUpJUDdYUVpBN29ja3RQemhMd3NrWXlCdXowNXhqa0dzUXBsUFg5VGxxQVJLdWh3UzNxYUYzQnBTTmowbDdfVWdSZnQwUkE5ZVZ3bW9uODRzX1pKQUxlMXY3a08w?oc=5",
+   "data": "2026-12-08T14:50:52+00:00"
   },
   {
    "titulo": "Greve de caminhoneiros pode afetar o Porto de Santos por tempo indeterminado após categoria denunciar congestionamentos e condições precárias nas vias",
@@ -339,16 +345,10 @@
    "data": "2026-11-28T08:00:00+00:00"
   },
   {
-   "titulo": "Caminhoneiros do RN anunciam greve a partir de segunda-feira (23)",
-   "fonte": "Blog do Wallace",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbGxDZEpST3Rwd0dMTEtpN2IweHVUclVDRlF5dl9aaVp5OE13RndOZkFPUnIyWDJ5dXFvZnVpNmlscjVYVWF4ZnlXWXVlRHluUDQwV2lla0FrVUU1YVlZb3ZRa0xQUFhMcWpfZlJnSzNsMU1oVEtZYkNwcUpUa285bWM5Y2hBRGVOUy12YS1SZVdFc1pn?oc=5",
-   "data": "2026-11-27T19:33:34+00:00"
-  },
-  {
-   "titulo": "SEGURANÇA PRF leva campanha contra violência contra a mulher e alerta de trânsito à rodoviária",
-   "fonte": "NOVO Notícias",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONFEyTDk1NEVFWE5kZVVKZmxicXlNZkJORkphLTNIMTVkbGdyRTBMeTM2UklOWkhaeThoa0p1VUNJMTAtcXFEUUNneWNEckwyS19ZMHpIVU1QTzVqQlJrM3lMZy1telFsbGc5cDROU1VTQUd6aF91dU00TWRVenFfbFpVMGp4V2lXaHhNYWxzZlZnbkFJbUhiSGJPcl9iS3dNYTgyV3JnWS1HdkZzLVpQWE1paw?oc=5",
-   "data": "2026-11-27T18:22:00+00:00"
+   "titulo": "Sem acordo, caminhoneiros e empresas vão a dissídio coletivo",
+   "fonte": "Tribuna do Norte",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQkV3RE9FNVJPblMzSFNOa0dKSHd4MkQzRGszOHJfVUQtWkhmeW9DaEQtWjd2a3ZfdWVoeHhFeWlaWXhLVWJhQjV3ZmplR29KVXYwVk1JVDNGZF80dTFjQWk0cDZZbExYWEhYTUVQREMyX2NZU3hyRUhiOGU2TkVMQlZrUnIyVkI3bmVjaklCajZPQUpkX3lXRldmZXQ?oc=5",
+   "data": "2026-11-27T08:00:00+00:00"
   },
   {
    "titulo": "Greve na Caixa prejudicou quem dependia de financiamento de imóveis",
@@ -357,15 +357,15 @@
    "data": "2026-11-27T08:00:00+00:00"
   },
   {
-   "titulo": "JCARRION promete voltar ao Brasil para contratar novos caminhoneiros para trabalhar na Europa",
-   "fonte": "Brasil do Trecho",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBybzZwZ3lONjdMZk9Hemx1enVkZ2RkTlZ6UGxURzVDUHRseXIyc0h4czVsOE5Lcnc1X09yczlUdEpNeGtCR080c0F5MGhlcDdycjRDRkJMbm1rQTNpNkhSSHRmc2hqVkJrMm9PUHozNDRRdlBnQ3NIVVpCQk1qZw?oc=5",
-   "data": "2026-11-27T08:00:00+00:00"
-  },
-  {
    "titulo": "Serviços da PRODESP começam a voltar ao normal",
    "fonte": "JORNAL DA REGIÃO",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNemNmYVU2cF8zcUNFN1pKaWoxSmNmblFSRTczZVlPcDh1OUVFZmlIUWFRRnlVOFg2VFZ1YUtwOUEtUEZGVFVXRjlBNThQNHFyRXJsZ1dPRDVKN1htbzBSanhLd1BJdkY1OUhBc3R2Qm54UTc0cFFKeC1xd20xQ0hNNDFR?oc=5",
+   "data": "2026-11-27T08:00:00+00:00"
+  },
+  {
+   "titulo": "JCARRION promete voltar ao Brasil para contratar novos caminhoneiros para trabalhar na Europa",
+   "fonte": "Brasil do Trecho",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBybzZwZ3lONjdMZk9Hemx1enVkZ2RkTlZ6UGxURzVDUHRseXIyc0h4czVsOE5Lcnc1X09yczlUdEpNeGtCR080c0F5MGhlcDdycjRDRkJMbm1rQTNpNkhSSHRmc2hqVkJrMm9PUHozNDRRdlBnQ3NIVVpCQk1qZw?oc=5",
    "data": "2026-11-27T08:00:00+00:00"
   }
  ]
