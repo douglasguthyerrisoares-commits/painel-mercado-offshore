@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T04:50:26Z",
+ "atualizado": "2026-12-11T05:20:21Z",
  "busca": "(greve OR paralisação OR paralisacao) (caminhoneiros OR \"transportadores autônomos\" OR CNTA OR Abrava OR CNTTL OR \"Sindicato dos caminhoneiros\") when:14d",
  "itens": [
   {
@@ -63,12 +63,6 @@
    "data": "2026-12-09T14:54:37+00:00"
   },
   {
-   "titulo": "Caminhoneiros protestam e pedem retirada de rotatória em Bonito",
-   "fonte": "Jornal Notícias do Estado",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZWZlaXlYOWw1eFlOMEJ0c2NndlJXcFpNU2JUc2hRaEJfZzhicGZKeEJUc1F3MkZNWE5HdGtJM3NOWGdZX0dZWVEzRzRLRUFFaTZKMm9hMGctY0M2eHF2QXJlMVZtT3FiN3F6UW51R0NrNDVOWUduU25vZUFxLVRWSUZsSFVidkpyWXpIdUhzaURxMjZfdUJLMkdKOXNhV3lYUDNjaDNXVQ?oc=5",
-   "data": "2026-12-09T14:41:48+00:00"
-  },
-  {
    "titulo": "Jornada excessiva e envelhecimento agravam saúde de motoristas",
    "fonte": "Estradas",
    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNZzF1OVJDU2t4dTREVjF3dmZidWM3RGxfOFIzbklRM1k4STM2WkxXT1B1N3JuMkpXV0owcEpDUXdfMHp6eUdKTmp3bVhLSGdUNlNfYlVoUE5qelVPczNVYm5mMl9fdzRuTi1CeWd3MnV6eHBXV3A5cUQ3WF9UMGcwNGdnbm1kamhmR3BTQnVfYmFWU3E2NU1yUU5vOWZpSU5vNUt6UGlpaTFoVlBiREY4OXk3UXBoZDU2cjdNSjhhb2VERDgxMGtYZ0NNWVNSUXVSQ3daUjdvZw?oc=5",
@@ -105,15 +99,9 @@
    "data": "2026-12-09T10:41:30+00:00"
   },
   {
-   "titulo": "Caminhoneiros protestam e pedem retirada de rotatória após morte em Bonito",
-   "fonte": "Campo Grande News",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRVZ2Y2I3YXFsQWpFNXgxa3g2bW1qczEyVVUwMHdHVE5laDJGc3JmZGNIdFRZYVUzbVlmYzdNOXBYdnh5bnJNb2s3VTRlMTJoV1JGcS1aMG1iY2Y0ZVJOVm55OVpyZWtOZWpwOFQteDFwbUhVbjhLZjJOTEpmMV9GVzhRZDNVZ2NIUGwxcDNiXy1NQ2dIY3R6bUNWZkhFbGh3Q3lnd1JVZ1k2UjBGMmt6SHRaT2ttMEd2cjJFQy1LRm9MNXla?oc=5",
-   "data": "2026-12-08T19:57:00+00:00"
-  },
-  {
    "titulo": "Amigos e familiares de caminhoneiro que morreu na MS-382 protestam por mudanças em rotatória",
    "fonte": "G1",
-   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOYXdCcnllVXA1UGJySU1Jckgwd3RodGxOZTViWFdUcjU3YVVFMWZ1WGVmbGZDNFdzaThoMHJRZEdDZURqQ19CNTNhaXI5a2JLRU9iUHM3VENoUDRsN1V6QUNESHlaejU4RVh4dHhiRTRPd0pxM2FCaHJzWXF2YXFEVlp1MC1wX0h3SVdBemJvOU1qSTFCY1pkSU1BWlE3RWo4elZ0bTFmR3ZCNHRRSVFqUHR2eFNhQ19GNk8wc2RRVThtdmxBYVRMa3pzdFdVdWQwc1JHNUVIZlA4NjNsUWRCUnk3S1gxMjdPa2s5VWZzRHY3UdIBgAJBVV95cUxNQ1NYaW45X2h3c3JYV284bVdYd1ltLUdIYklRM1dZck5PMEk0b3R6N2pmYkFoNDJHOHE0U08zd3UxSjZpeW50S3RJSm9LYWtDYVhPSUNFbXk0eUZmUk11a2l3LS05SXdIdGJkUXZEXzk3XzRKUUdKdmpYZ09ZaHNYSXM1MzdTNnF0TFd2UGZzb20yWVlfNkQ4TDdFemVSZEdQZU44NWhIQThOT1hqNFRMWDBRRXhpdXhvNHBiOHRCSzBqanh4aFRyZG56MThfeWFpbE1oZzNMdGxlWDd4WjFQclhHeFNENElid09nQWQxMUk5WDE5cVV4cmgzM3hobjUt?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNQ1NYaW45X2h3c3JYV284bVdYd1ltLUdIYklRM1dZck5PMEk0b3R6N2pmYkFoNDJHOHE0U08zd3UxSjZpeW50S3RJSm9LYWtDYVhPSUNFbXk0eUZmUk11a2l3LS05SXdIdGJkUXZEXzk3XzRKUUdKdmpYZ09ZaHNYSXM1MzdTNnF0TFd2UGZzb20yWVlfNkQ4TDdFemVSZEdQZU44NWhIQThOT1hqNFRMWDBRRXhpdXhvNHBiOHRCSzBqanh4aFRyZG56MThfeWFpbE1oZzNMdGxlWDd4WjFQclhHeFNENElid09nQWQxMUk5WDE5cVV4cmgzM3hobjUt0gGAAkFVX3lxTE1DU1hpbjlfaHdzclhXbzhtV1h3WW0tR0hiSVEzV1lyTk8wSTRvdHo3amZiQWg0Mkc4cTRTTzN3dTFKNml5bnRLdElKb0tha0NhWE9JQ0VteTR5RmZSTXVraXctLTlJd0h0YmRRdkRfOTdfNEpRR0p2alhnT1loc1hJczUzN1M2cXRMV3ZQZnNvbTJZWV82RDhMN0V6ZVJkR1BlTjg1aEhBOE5PWGo0VExYMFFFeGl1eG80cGI4dEJLMGpqeHhoVHJkbnoxOF95YWlsTWhnM0x0bGVYN3haMVByWEd4U0Q0SWJ3T2dBZDExSTlYMTlxVXhyaDMzeGhuNS0?oc=5",
    "data": "2026-12-08T18:03:31+00:00"
   },
   {
@@ -273,6 +261,12 @@
    "data": "2026-12-05T11:21:16+00:00"
   },
   {
+   "titulo": "DESPEDIDAS - 05.12.26",
+   "fonte": "JORNAL DA REGIÃO",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBYMzUzZncyc1FqODFnLUNHXzVCTXlMWkRXbnhSNG8zbEQ2Q3YzeTh4bkljTGxiRXdfWjFENjc1Q3ZFR2dlY2taQ0tiSmdHWGVUNk5mTUR2YmkyQWhVVmc?oc=5",
+   "data": "2026-12-05T10:41:20+00:00"
+  },
+  {
    "titulo": "Bombeiros do RN possuem plataforma aérea para incêndios em prédios altos; equipamento passou por contratação de manutenção de R$ 390 mil",
    "fonte": "Natal em Foco",
    "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQWEN2X0tjYkQ5QTJBdjl0TjZXSmI5cmdnWVI0cHFVNG1DaWxkMnBXUl9jVV83TS01YldhNUEwdE9fZjJfTmZWdGh3TkFXbkxwT0Nmd2VCbXZ1ZEVCN3JucDFTRG1Ta2ltclY3TG5fbkhhUVhsQ3JxRzkwV3lxUGZ3M3ZiY2VNZHFHTFhwMklWYW42aDBvX0piSW5DaDd5OWFGdW9tMUx3eUZXWC1sbDc1MVRveDZqNGZfbC15VDFRX1NGTGZxYlh2bmRLV3pocS1kY21vQThGUGo3X19PaGhudkQza001QndJSnMwSVNWa2FNVGpsaFRkaVJQY2V5RDFwZ3pzN1ZB?oc=5",
@@ -295,6 +289,12 @@
    "fonte": "Estradas",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMUVQWVRHcVYtSDVyVGNQYnpZSFBxLWNmNjhQcm1sTkZiZ2I3aVl6RWN6b1VNc0QwSTdlZHJXRjhRX0dRVFdyalcwTXVSdm01T2JibXBPMi1wdUFKYnNoeEg2cF9xM29LcVRkV3VnQ0NRcDFqazdDX2M2WEhqSHBYTDVwX28wVGk3eV9iQzJON2liRW1QTzFUMHoxcw?oc=5",
    "data": "2026-12-04T12:32:43+00:00"
+  },
+  {
+   "titulo": "Veja quais dias evitar a Dutra (BR-116) no trecho da Serra das Araras(RJ)",
+   "fonte": "Estradas",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbFFvYWJXTVVvVm9lU2NUUkZNM2c4SzJzcXhtaEFFZlhCVmxocVB1UmdhREdqeHQ1UkhNVGxKN2E3RHVGdHlMOTk5T0dpLWhFMUZfVzJ0RUc5ZUVhWmZxVU9tRVdueFp1d2RpLVgtSDVWYmlWV2RqcHdXRzhWMkxtTUxvR3k4czRpSlNZN19GeXlhYjhJTGNMUG5n?oc=5",
+   "data": "2026-12-04T03:18:07+00:00"
   },
   {
    "titulo": "Nenhum direito a menos: Todo apoio à greve dos rodoviários de Vitória",
@@ -331,6 +331,12 @@
    "fonte": "ES Fala",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNa2MxT1puYl9hMkpUaF9EME9xT0V5cW9FV0dSTGxSRVV0UzhXcjdoa2NEWlpNdDRfcVk4bGhDcTR2ZFF0d2tHYVhfdEtncVotXy1KZGNaZXZtS2dwdDBES1hnMHVxM2tvZy0xbWN2ODlfMDg1aWR1aUk4ZTlWa3RoMVRKZ1E5dm1xUW9VRmloZ1lYZjFkYk4zS2ZRc3U4SVVHSUV1SVczRGk3cDg?oc=5",
    "data": "2026-11-29T20:59:21+00:00"
+  },
+  {
+   "titulo": "Ônibus da Penha fabricado em 1986 volta às estradas e impressiona pelo estado de conservação",
+   "fonte": "Brasil do Trecho",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9peVlYb3oxTWNGVElXTGdFcmhTYTVTWG5Qd3pVb205N2xibmxvbzAyOVhuenM5MUoxenBlaFVSNGVGRlZ5UFVtc0lLRUFCMXlNeGh3MWRaTWxoNWFFRktKSXRJU09fQlE4eXI1OWIzaVpTY2IwZEE?oc=5",
+   "data": "2026-11-29T12:41:10+00:00"
   },
   {
    "titulo": "5x2 JÁ: Rodoviários de Sorocaba e Votorantim aprovam greve pelo cumprimento da lei",
