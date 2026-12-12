@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T16:20:20Z",
+ "atualizado": "2026-12-12T16:50:22Z",
  "busca": "(greve OR paralisação OR paralisacao) (caminhoneiros OR \"transportadores autônomos\" OR CNTA OR Abrava OR CNTTL OR \"Sindicato dos caminhoneiros\") when:14d",
  "itens": [
   {
@@ -73,12 +73,6 @@
    "fonte": "JORNAL DA REGIÃO",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQajlfbmFBX1N1bUlBYkVnUkpIb2U3ODFoSXp3cTVpemlydGR0cXNTVnVDaHBrU296aWRZWV9MeXd3YmhVcjVVYXFmZ0lFQWZWQXpjVm9BOElLMmlXMGR6SzJOSlZaUWVLUFVoSEhiempIN2ZpdWliLUluX0tVNUIxMkxGUFMtclI0cVIyTEg1dFVIRVpoUlg4SQ?oc=5",
    "data": "2026-12-09T17:22:40+00:00"
-  },
-  {
-   "titulo": "Trabalhos em prol da ONG O Valor de Uma Vida chegam ao Espaço Maxi Comunidade",
-   "fonte": "JORNAL DA REGIÃO",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTGhxVzMzRW1xWEVpTnF5RmZMdE9KeGctN3ZpZHB2aGI1eVM0a0FUMUk5MTNjd0E0VXRFRTRDWmRFZVRSamNhZC1Rbm1JUzM1dkFjb0xUbTR3WENuZWpVN0EtNmM1d2g0MC1VenJKdV9WNldweVh4ODNYa25KWDRjVDB2OTA4RHNib1FzejBwbjJPRllmVi1sSGxJbnA4bGF4YUhCT1FuUW55WTA?oc=5",
-   "data": "2026-12-09T17:17:27+00:00"
   },
   {
    "titulo": "Engavetamento de caminhões interdita quatro faixas da Bandeirantes",
@@ -159,10 +153,10 @@
    "data": "2026-12-08T21:30:00+00:00"
   },
   {
-   "titulo": "Caminhoneiros protestam e pedem retirada de rotatória após morte em Bonito",
-   "fonte": "Campo Grande News",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRVZ2Y2I3YXFsQWpFNXgxa3g2bW1qczEyVVUwMHdHVE5laDJGc3JmZGNIdFRZYVUzbVlmYzdNOXBYdnh5bnJNb2s3VTRlMTJoV1JGcS1aMG1iY2Y0ZVJOVm55OVpyZWtOZWpwOFQteDFwbUhVbjhLZjJOTEpmMV9GVzhRZDNVZ2NIUGwxcDNiXy1NQ2dIY3R6bUNWZkhFbGh3Q3lnd1JVZ1k2UjBGMmt6SHRaT2ttMEd2cjJFQy1LRm9MNXla?oc=5",
-   "data": "2026-12-08T19:57:00+00:00"
+   "titulo": "Caminhoneiros Cobram Melhorias Após Tragédia em Rotatória Perigosa",
+   "fonte": "MT em Foco",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeUEzN0g1ZjFEcVA5dm1XMEFzMkw4dGZULVNNdWV1cVhpTVF3dllLS285QUlIU1BKal9tR1FVdzFnX1FWRjlobUF1WXU4YTdnU0pfcEJKQ2c0WExHa0NsRkYwSHlRN01vcW1PRFRvRlhfRWd4U0R2aElhNkFiZERxbmN6dm04eGkyUzEwNFltQndrY2tjYWU2cmttV2hlTFE1NWhySW9RRk9fR0Qy?oc=5",
+   "data": "2026-12-08T19:04:01+00:00"
   },
   {
    "titulo": "Amigos e familiares de caminhoneiro que morreu na MS-382 protestam por mudanças em rotatória",
@@ -223,6 +217,12 @@
    "fonte": "JORNAL DA REGIÃO",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNOVhvUk55Si1sMkNyT2tudlBaa3FZTW5STnNtelVjXzZqdGN6UFVGYTF6dldTQkt5M1ZxcGZoQ1N6NTI4aUlqUGtJQ0s2eVdkcVQzbXZTRWlkS3dkbnA0bTdjdmE3bUt0cWRvTlVBQ3htc0tmQ003UGtPN0NpMm5POFV4SG9ONFcwellFRXZn?oc=5",
    "data": "2026-12-07T20:47:31+00:00"
+  },
+  {
+   "titulo": "Caminhoneiros ameaçam paralisação por conta de congestionamentos no acesso ao Porto de Santos",
+   "fonte": "THMais",
+   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNQ1FXVGJnUlRWZWY1UlIwQTh4cVVGajRkc1ZhZG1tbk01WTVsN1VBbm9Ka1hPNV9pc3JNTzZlMHhwSW85c3ItYXBjbVdIRVF4QklvcDJXanVTLWQwWkN4YkhFVmVZWVF6ZjRpSko3TFZzQ1A4VEMtcGNSZzgwOTUxSmdwdmFSYjFUeERDVVFFam42cElmVGNJR0NtWWluYzFNVDF0WmEwaEYyQWswcC1LTXFCRGJrWmhHVWFSUFlKWDVoY3ZRS19Ka0pSRldycXFnSW1FTFQyV196YzlNLS10UTdEUzNCRWdhZHp6V19Fc0UyVDV4eVhObTd0Q0xOdk91bEN3?oc=5",
+   "data": "2026-12-07T19:22:16+00:00"
   },
   {
    "titulo": "DER trabalha em dois deslizamentos em rodovias de Jundiaí",
