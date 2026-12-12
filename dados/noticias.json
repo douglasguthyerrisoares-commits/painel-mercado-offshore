@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T15:50:21Z",
+ "atualizado": "2026-12-12T16:20:20Z",
  "busca": "(greve OR paralisação OR paralisacao) (caminhoneiros OR \"transportadores autônomos\" OR CNTA OR Abrava OR CNTTL OR \"Sindicato dos caminhoneiros\") when:14d",
  "itens": [
   {
@@ -75,6 +75,12 @@
    "data": "2026-12-09T17:22:40+00:00"
   },
   {
+   "titulo": "Trabalhos em prol da ONG O Valor de Uma Vida chegam ao Espaço Maxi Comunidade",
+   "fonte": "JORNAL DA REGIÃO",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTGhxVzMzRW1xWEVpTnF5RmZMdE9KeGctN3ZpZHB2aGI1eVM0a0FUMUk5MTNjd0E0VXRFRTRDWmRFZVRSamNhZC1Rbm1JUzM1dkFjb0xUbTR3WENuZWpVN0EtNmM1d2g0MC1VenJKdV9WNldweVh4ODNYa25KWDRjVDB2OTA4RHNib1FzejBwbjJPRllmVi1sSGxJbnA4bGF4YUhCT1FuUW55WTA?oc=5",
+   "data": "2026-12-09T17:17:27+00:00"
+  },
+  {
    "titulo": "Engavetamento de caminhões interdita quatro faixas da Bandeirantes",
    "fonte": "JORNAL DA REGIÃO",
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZzVubVJVa2JfOS1wZ0RYd1hDcHJoeDJBNnJjYlVFVVhlZEJXZmFKc1poTXBCVjFrVWswTjRtUWRrYTYtbzVyQ092LWJtYXJOUmtuTVREWTlPQWZEekVINVR4MlhZNzBLcThuQ3hnNHBkN0dVYmRGWXdXNHY4MnRoSkItd3NWeFFsbW9ETE9yUm5qQWpJbkZkRm9kNU4?oc=5",
@@ -103,6 +109,12 @@
    "fonte": "Brasil do Trecho",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQU2NGYU56WU0teHR1T25Uc3c3cnlnbzkxbFAyS21MQVdhazFJQUVxUFg4TzY3ZllGbEhoRjlmT3ZVUy12MDJQd18xSlljVmNsSmJTcXhEbGxEaXJGdVlSVHJQY2YtbjB4Uk5NdFZZX1pYUHM0cXBIel90QTFCWXBTcElUX3pGMGhfeTZMMTRlNTcxQUk?oc=5",
    "data": "2026-12-09T13:52:39+00:00"
+  },
+  {
+   "titulo": "SEGURANÇA Ataque de pitbulls deixa menino de 8 anos em estado grave no RN",
+   "fonte": "NOVO Notícias",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNaDBBeFhWR0xSc1lkU1hybUJvdFlSTmh3UmkxX0RPQk41UENGSUtTdG9EWTRBeGJzMFoycEZ3TlE5bEF0Vmtkb19vb2tCd2dGajBrUFdFWlJRdXFPNFJueFFnVTVlUWFLVXF4OVhObF9iQXMtZFp5ZnpKaTdlbk9IZS0yLXNKbnF5a1NtMWNpZDdqNE9XU0I0?oc=5",
+   "data": "2026-12-09T13:22:00+00:00"
   },
   {
    "titulo": "ATENÇÃO, MOTORISTAS! Rodovias na Região de Marília (SP) têm desvios provisórios",
@@ -151,12 +163,6 @@
    "fonte": "Campo Grande News",
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRVZ2Y2I3YXFsQWpFNXgxa3g2bW1qczEyVVUwMHdHVE5laDJGc3JmZGNIdFRZYVUzbVlmYzdNOXBYdnh5bnJNb2s3VTRlMTJoV1JGcS1aMG1iY2Y0ZVJOVm55OVpyZWtOZWpwOFQteDFwbUhVbjhLZjJOTEpmMV9GVzhRZDNVZ2NIUGwxcDNiXy1NQ2dIY3R6bUNWZkhFbGh3Q3lnd1JVZ1k2UjBGMmt6SHRaT2ttMEd2cjJFQy1LRm9MNXla?oc=5",
    "data": "2026-12-08T19:57:00+00:00"
-  },
-  {
-   "titulo": "Caminhoneiros Cobram Melhorias Após Tragédia em Rotatória Perigosa",
-   "fonte": "MT em Foco",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeUEzN0g1ZjFEcVA5dm1XMEFzMkw4dGZULVNNdWV1cVhpTVF3dllLS285QUlIU1BKal9tR1FVdzFnX1FWRjlobUF1WXU4YTdnU0pfcEJKQ2c0WExHa0NsRkYwSHlRN01vcW1PRFRvRlhfRWd4U0R2aElhNkFiZERxbmN6dm04eGkyUzEwNFltQndrY2tjYWU2cmttV2hlTFE1NWhySW9RRk9fR0Qy?oc=5",
-   "data": "2026-12-08T19:04:01+00:00"
   },
   {
    "titulo": "Amigos e familiares de caminhoneiro que morreu na MS-382 protestam por mudanças em rotatória",
@@ -211,12 +217,6 @@
    "fonte": "Estradas",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPamNHS3ZFbDJTeXloZVYtMWdyUXpzem9vWnNoMlF0VUI4bXY0ZHlvcDlSQTdwUzZiMVpiZ3lsRnhkYXRpd3BwVmZ2ZHdEZDYybFJyQTA1SlI4Ym16WmNvZFo4aHRHUFpsV1pYU2Y3Rzc1Yl9rYkhkNXNZUFc4bXZidEFRdUVGZG8wQ1ZzRTN3?oc=5",
    "data": "2026-12-08T03:28:47+00:00"
-  },
-  {
-   "titulo": "Obras na pista da Rio-Santos (BR-101) alteram o tráfego até este sábado (12)",
-   "fonte": "Estradas",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTUk4QkQtQ2NWUExOSVZqOEhBZ1V2d29QX1VHSEU4VlhSZlhpTlZtN3ZFa3BUR0pMMXZJbDQzcFdMQ3F5UGZaUDZZRFBkWjlSQ01GLXZfRnBrbmtCOHlTdWJEZUFkU2E3QTNBOW01cjFBWjE0ZjY5Z212M09UbmRPaUo5N3pVMFVuWHFjeGFFNWlBNzMtQjBZTjYxR2VCQQ?oc=5",
-   "data": "2026-12-08T03:17:51+00:00"
   },
   {
    "titulo": "Terça-feira terá chuvas e a instabilidade perde a força",
