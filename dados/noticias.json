@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T13:50:20Z",
+ "atualizado": "2026-12-12T14:20:20Z",
  "busca": "(greve OR paralisação OR paralisacao) (caminhoneiros OR \"transportadores autônomos\" OR CNTA OR Abrava OR CNTTL OR \"Sindicato dos caminhoneiros\") when:14d",
  "itens": [
   {
@@ -39,12 +39,6 @@
    "data": "2026-12-10T21:23:21+00:00"
   },
   {
-   "titulo": "Obras na Ponte Internacional de Uruguaiana (BR-290/RS) seguem sem previsão de bloqueio até maio de 2027",
-   "fonte": "Estradas",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQeDNJNmc2OVV3dHJrb3M4a3I0RHlybU9CMXZKMEstcTlqaUJQTVUwN25YcjBOeGVVWkx0Sy1IUTdpOURUZFRLRzNQYXFxQWFUQnhDMThWdXlZWS1Kemxvb1ZDVXdGa29iSy1EQ3dkZzVzUDItMHZ3Z2hJaXVwWnUyZU12Q0lRSlQ1MzhDXzM0ZTk1N1dBemxET2c2b1NPUjFtd1c3aGhqQ2prazBOdVpOSWpCbmRKQWg2VURlcVdSM3lWSXBY?oc=5",
-   "data": "2026-12-10T15:19:12+00:00"
-  },
-  {
    "titulo": "Acidente entre carreta e camionete deixa cinco mortos na BR-158/MT, em Vila Rica",
    "fonte": "Estradas",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOeFQ1WVJZcjdTbGNkWW81bjlXRVdBSEFZcWVNR09SeUFVZlh3UDFUY1RTOXJyNWJ5M2Nob2dRVUpMZWlSXzMyR2dybW9HZW5QUkwta19wWXd5X0w4TW9YVkRia0prajZCNWF1M2dnRUdRZkVlQnhrTHR3N2dpcDNvYjR2VjJ5RzZmVWxORFZvVTh2V0VHYW9nM0czQmliSGlGTGdOb05yVQ?oc=5",
@@ -79,6 +73,12 @@
    "fonte": "JORNAL DA REGIÃO",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQajlfbmFBX1N1bUlBYkVnUkpIb2U3ODFoSXp3cTVpemlydGR0cXNTVnVDaHBrU296aWRZWV9MeXd3YmhVcjVVYXFmZ0lFQWZWQXpjVm9BOElLMmlXMGR6SzJOSlZaUWVLUFVoSEhiempIN2ZpdWliLUluX0tVNUIxMkxGUFMtclI0cVIyTEg1dFVIRVpoUlg4SQ?oc=5",
    "data": "2026-12-09T17:22:40+00:00"
+  },
+  {
+   "titulo": "Trabalhos em prol da ONG O Valor de Uma Vida chegam ao Espaço Maxi Comunidade",
+   "fonte": "JORNAL DA REGIÃO",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTGhxVzMzRW1xWEVpTnF5RmZMdE9KeGctN3ZpZHB2aGI1eVM0a0FUMUk5MTNjd0E0VXRFRTRDWmRFZVRSamNhZC1Rbm1JUzM1dkFjb0xUbTR3WENuZWpVN0EtNmM1d2g0MC1VenJKdV9WNldweVh4ODNYa25KWDRjVDB2OTA4RHNib1FzejBwbjJPRllmVi1sSGxJbnA4bGF4YUhCT1FuUW55WTA?oc=5",
+   "data": "2026-12-09T17:17:27+00:00"
   },
   {
    "titulo": "Engavetamento de caminhões interdita quatro faixas da Bandeirantes",
@@ -153,10 +153,10 @@
    "data": "2026-12-08T21:30:00+00:00"
   },
   {
-   "titulo": "Caminhoneiros Cobram Melhorias Após Tragédia em Rotatória Perigosa",
-   "fonte": "MT em Foco",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeUEzN0g1ZjFEcVA5dm1XMEFzMkw4dGZULVNNdWV1cVhpTVF3dllLS285QUlIU1BKal9tR1FVdzFnX1FWRjlobUF1WXU4YTdnU0pfcEJKQ2c0WExHa0NsRkYwSHlRN01vcW1PRFRvRlhfRWd4U0R2aElhNkFiZERxbmN6dm04eGkyUzEwNFltQndrY2tjYWU2cmttV2hlTFE1NWhySW9RRk9fR0Qy?oc=5",
-   "data": "2026-12-08T19:04:01+00:00"
+   "titulo": "Caminhoneiros protestam e pedem retirada de rotatória após morte em Bonito",
+   "fonte": "Campo Grande News",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRVZ2Y2I3YXFsQWpFNXgxa3g2bW1qczEyVVUwMHdHVE5laDJGc3JmZGNIdFRZYVUzbVlmYzdNOXBYdnh5bnJNb2s3VTRlMTJoV1JGcS1aMG1iY2Y0ZVJOVm55OVpyZWtOZWpwOFQteDFwbUhVbjhLZjJOTEpmMV9GVzhRZDNVZ2NIUGwxcDNiXy1NQ2dIY3R6bUNWZkhFbGh3Q3lnd1JVZ1k2UjBGMmt6SHRaT2ttMEd2cjJFQy1LRm9MNXla?oc=5",
+   "data": "2026-12-08T19:57:00+00:00"
   },
   {
    "titulo": "Amigos e familiares de caminhoneiro que morreu na MS-382 protestam por mudanças em rotatória",
@@ -219,12 +219,6 @@
    "data": "2026-12-08T03:17:51+00:00"
   },
   {
-   "titulo": "CAMINHONEIROS ANUNCIAM PARALISAÇÃO DO PORTO DE SANTOS",
-   "fonte": "JORNAL DA REGIÃO",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSjJBSGY1VDctUklaZE5GaTVncnhSTmloTUx5a2dTUGFjNFRyRjd3R0xPVkVmU09FSHJXZmFCbUZwV0psSG1NVXI5bU9ZemJQMEJRUU5PeDdqeUdOT2pCdlpSeXhOU1ZBVWZPTDRzR3NxN05pVDV6b0xLeURyU2g2S1pWLUpvN1dFMWhF?oc=5",
-   "data": "2026-12-08T01:23:34+00:00"
-  },
-  {
    "titulo": "Terça-feira terá chuvas e a instabilidade perde a força",
    "fonte": "JORNAL DA REGIÃO",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNOVhvUk55Si1sMkNyT2tudlBaa3FZTW5STnNtelVjXzZqdGN6UFVGYTF6dldTQkt5M1ZxcGZoQ1N6NTI4aUlqUGtJQ0s2eVdkcVQzbXZTRWlkS3dkbnA0bTdjdmE3bUt0cWRvTlVBQ3htc0tmQ003UGtPN0NpMm5POFV4SG9ONFcwellFRXZn?oc=5",
@@ -273,10 +267,10 @@
    "data": "2026-12-07T12:38:11+00:00"
   },
   {
-   "titulo": "Dois policiais ficam feridos em acidente na Bandeirantes",
-   "fonte": "JORNAL DA REGIÃO",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZWtvWDlXa0E1YVZMYmxpU0pCSEFjd3plQWoyQmNLc2M5bEV2Z0tQSWNfMFFMMmEyWHM4MmppaEZpWDVNeThuSkNYeUdHaFZUcjR4enE0OGVSSFdTNnJmSDd4bXkySm5JWGZ6d2lndlpoS1VfencxVWlkY0tIcnlXRGhVOVRrYngtQTNJX0VRSQ?oc=5",
-   "data": "2026-12-06T20:13:37+00:00"
+   "titulo": "DER-RJ deve liberar meia pista da RJ-157 nesta segunda-feira(7)",
+   "fonte": "Estradas",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYnBYd2txTk4zS0dUWFdJNTlqRVFzRXZiQXRLaHJmUDZKUzRLcHo5WkpTWFAwUmM2aDVldWhfT3N4OEFLaUVyRm1GR0NGbTAzaEpLc1dneE5NWllVOVMzRHgzaWRjdWR3aUVKenNLU1BRa292b2tvVm9ZZmlWRllsaVFyazdiUTBzLTEzRS1GRQ?oc=5",
+   "data": "2026-12-07T03:37:07+00:00"
   },
   {
    "titulo": "Caminhoneiros recebem óculos de grau em ponto de parada da BR-040 em Carandaí",
@@ -355,6 +349,12 @@
    "fonte": "Brasil do Trecho",
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdHVFQTl5WHdVMWQwdlNUVVBydDBHRkhHcEZkUGZiOU0yWW93V0JzUHJGZHBaWnBsbXBQVEZNRk5YaWI4OEZQcEhOMGRyWlc3eF90aHZmQlBGaWpyUXpQM1JMaFhqX2dWU1hLN0JHd2dRMVo3cDFlN1RHMEFZbzBWQ0YwQQ?oc=5",
    "data": "2026-12-01T13:25:24+00:00"
+  },
+  {
+   "titulo": "Justiça suspende contrato de R$ 2,8 milhões da limpeza urbana em Galinhos",
+   "fonte": "Blog do Jasão",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRmFDUkF6em1WV2ZvZ25FdE5fckdDSF9fdDJjbFE4MmlZdGdnNF82YWRPM3RKQUx5WEpXSGpnQkkwbUUzSHM0UFVUVFB4a2NHNExtSUtRT2UxV1V2WHdXd1d2Z1ZTVFg4XzgxZ28yMXVkRXBicWkzVXZnUkl5ZjdacDliVQ?oc=5",
+   "data": "2026-11-30T19:04:00+00:00"
   },
   {
    "titulo": "IRREGULAR Justiça suspende contrato de R$ 2,8 milhões da limpeza urbana em Galinhos",
