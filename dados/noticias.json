@@ -1,7 +1,13 @@
 {
- "atualizado": "2026-12-12T02:20:19Z",
+ "atualizado": "2026-12-12T02:50:19Z",
  "busca": "(greve OR paralisação OR paralisacao) (caminhoneiros OR \"transportadores autônomos\" OR CNTA OR Abrava OR CNTTL OR \"Sindicato dos caminhoneiros\") when:14d",
  "itens": [
+  {
+   "titulo": "Rodoviários do Espírito Santo encerram greve e garantem manutenção de direitos",
+   "fonte": "Confederação Nacional Dos Trabalhadores Em Transportes e Logística",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVzVaSXhOSjdBQ1RQWFlRSkotZUN2czNWcUpxcGMzVm1Md20yZnV6bjJGc2hjbE95YlNvYXR0ZktPQVJLejQ3ZUJPbDVQUVVCelBGTGlpcFBOUjJsQm5NME90c19tZlRQQWdQSGNZNFNZbnpOZHNCcVV3eTdVWEpoVzVON1p0ZkFJdmU5VVM4d1JNUWZvcW1TR0J6Q1RQNVQybnJ2aUhhQV9wRDRSem1Cd1Rn?oc=5",
+   "data": "2026-12-12T02:40:51+00:00"
+  },
   {
    "titulo": "CULTURA Parada da Diversidade terá shows gratuitos na Ribeira neste sábado (12)",
    "fonte": "NOVO Notícias",
@@ -75,12 +81,6 @@
    "data": "2026-12-09T17:17:27+00:00"
   },
   {
-   "titulo": "Engavetamento de caminhões interdita quatro faixas da Bandeirantes",
-   "fonte": "JORNAL DA REGIÃO",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZzVubVJVa2JfOS1wZ0RYd1hDcHJoeDJBNnJjYlVFVVhlZEJXZmFKc1poTXBCVjFrVWswTjRtUWRrYTYtbzVyQ092LWJtYXJOUmtuTVREWTlPQWZEekVINVR4MlhZNzBLcThuQ3hnNHBkN0dVYmRGWXdXNHY4MnRoSkItd3NWeFFsbW9ETE9yUm5qQWpJbkZkRm9kNU4?oc=5",
-   "data": "2026-12-09T16:13:56+00:00"
-  },
-  {
    "titulo": "Novo ponto de parada para caminhoneiros na BR-381 terá vagas para bitrem, tomadas para frigorífico e área para cargas perigosas",
    "fonte": "Blog do Caminhoneiro",
    "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPZTRqSmk2R1hVem1wM2NuQ29Zc2tjMEpScmJhMVFqdHlEOS1oNEFVQlh2VUkzdUZJY2ZPUzhXNmFwU3BWVUQ0TEttZl9mV1c3WEljbDExQmd3aG1VcnJyS05NTUl3bE12cWkyVHNCR0NGeFp4UnBhY01zRXVzRXRCOUZBRWhWZEw4aUhjdi1STkFCaXFyVXNkbVhDZWZkcTNBZGZjaG9LNDNEYzVNZ1hVSlhlZWJnQ1VrNEVaSWVYOFlhRWhWWXBiMFRrR21ianNZNy1kdklJU2hUZm93WWZJWXJNaldublJiV0QyR0JPcDBYVFJlTUFaT0ln?oc=5",
@@ -99,12 +99,6 @@
    "data": "2026-12-09T13:52:39+00:00"
   },
   {
-   "titulo": "ATENÇÃO, MOTORISTAS! Rodovias na Região de Marília (SP) têm desvios provisórios",
-   "fonte": "Estradas",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSFNFX2MzZkk5Zkdjdm5LWDJ2eG9fMUowT3RHU1VDNk9VdDFVaF9KTmQ5em5WYzZKRjlxWkJXbzB1VU5kR3M2azViUmxqR1lfX2dWd0JQU1pIQXpjQTdYVVU4NkpsV2RUSjcwZm82UkdWSTR4YlM5amdLaWx5dS10ZGNaZlBRcmNBSWJXZGEtV1NPQ2VDZ2dQZDFOdHUxcnJ6Z0E?oc=5",
-   "data": "2026-12-09T13:10:33+00:00"
-  },
-  {
    "titulo": "Ponto de parada na Dutra vira atração turística pela iluminação natalina",
    "fonte": "Estradas",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRUNvM3doOUJRM0ZIV29LQ0hNMXo2WnUyMGtRNWRHakhxSGQtb0lST1Z2bjF0b2VhMVdyNE1WbEFXNVNLcXZFQmNZV18wRGhKQTlyZHVTSWlmeXNmWXNaR2ZqTVB2MHdWMVB2ODBOSDNBUTczZDNVellFUmhHa1d5OVZKMi1iOHhMOExsazRCWkt3ZTR0TTdKVU5BLTBNZw?oc=5",
@@ -115,6 +109,12 @@
    "fonte": "NOVO Notícias",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUVhNZlV1ekd0a3Y5bjd1QTRPQzQ0MmNvTTNPQVQ0Qkp6WWFEN2xVVHBLNXAwZ0pJY3dzS29DN05FejJZNzFncWpHNjc2WE9YTTJOUUdYM3hsVmpTd1dkcGloTzYwcHpYQTI2VS00NVhKZGstRC1xbkNlRWdBUmh4bkpvNWEzV1kxQmJsV2pjcjZUVlRYLUFCWGROVFNiZjh6cEZvVDdjUTJXN2p0ZXI0?oc=5",
    "data": "2026-12-08T22:30:00+00:00"
+  },
+  {
+   "titulo": "Caminhoneiros Cobram Melhorias Após Tragédia em Rotatória Perigosa",
+   "fonte": "MT em Foco",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeUEzN0g1ZjFEcVA5dm1XMEFzMkw4dGZULVNNdWV1cVhpTVF3dllLS285QUlIU1BKal9tR1FVdzFnX1FWRjlobUF1WXU4YTdnU0pfcEJKQ2c0WExHa0NsRkYwSHlRN01vcW1PRFRvRlhfRWd4U0R2aElhNkFiZERxbmN6dm04eGkyUzEwNFltQndrY2tjYWU2cmttV2hlTFE1NWhySW9RRk9fR0Qy?oc=5",
+   "data": "2026-12-08T19:04:01+00:00"
   },
   {
    "titulo": "Amigos e familiares de caminhoneiro que morreu na MS-382 protestam por mudanças em rotatória",
@@ -153,12 +153,6 @@
    "data": "2026-12-08T14:21:25+00:00"
   },
   {
-   "titulo": "ATENÇÃO, MOTORISTAS! Desvio na ponte sobre o Rio Porongos altera tráfego na BR-386, de Soledade a Tio Hugo",
-   "fonte": "Estradas",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNaEo3amRLbEJrb2lCSnhHUWdhck5xT2RzUlV4bzVrTGlkOF9WU0hDb1JXbzFGQ0U3M25ZTTR6eE1hV2R6dDhMTFRnclJ0Q3BjUmxNa3RXeXhzcVJHbnk3am10ZzN1U1R5UUd6ZEJZUjdNNFI5R2U4LTlHSnBRSDNvOUNZWmRVdUQ2S1FZejZONk9aaEtCcUxVNFM0M3ZqRjdiNWU5TXZUYTBnczBNTkFLWGZfdzcwN3BSV0RpVDJzaFB1STdFZ19N?oc=5",
-   "data": "2026-12-08T13:36:57+00:00"
-  },
-  {
    "titulo": "BR-101/SC terá alça interditada no km 263, acesso a Paulo Lopes, até julho de 2027",
    "fonte": "Estradas",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWktFMlh1UW40UlE3eldRX2NHTG9aaWpwUlJTVWtlOU1melBnWWVRQ205N1RoVGRsNDdvZlJQd1VZWkpfUlFBR0gySTZnRzQ5UmJZM0d4UUZqakl4TmFJa1RSeXdVbFZ6d0p1UTl0T3A5QWFZWGxTQkltNXlKam9KVXZQcnlKMFNMOGJKZHpyNGpxbXpwbHVBbGR1UkVxaElsdUI5Q1AzTFU?oc=5",
@@ -193,12 +187,6 @@
    "fonte": "JORNAL DA REGIÃO",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNOVhvUk55Si1sMkNyT2tudlBaa3FZTW5STnNtelVjXzZqdGN6UFVGYTF6dldTQkt5M1ZxcGZoQ1N6NTI4aUlqUGtJQ0s2eVdkcVQzbXZTRWlkS3dkbnA0bTdjdmE3bUt0cWRvTlVBQ3htc0tmQ003UGtPN0NpMm5POFV4SG9ONFcwellFRXZn?oc=5",
    "data": "2026-12-07T20:47:31+00:00"
-  },
-  {
-   "titulo": "Anhanguera-Bandeirantes terá obras e interdições entre os dias 7 e 13 de dezembro",
-   "fonte": "Estradas",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQd1JPbTFpX0tsY09pY0xMUFd5b3NfUklpbUJaREItcXdaMk8xRG5vTDVTZ0o0Vks3aEN6T3lFUENWLTlTZ25tbW9QRmxKM1lPeE53ZklqUG9oT1JHUjJYc1ZHRmpxZG52RnhCRlZkXzBmdVdSTjBua05HdzBtX3k1UmFOQW9yZ2U2VFhYSkp3NU1HaGctcmUzQXBTWlU4M1JGbWtBRWpQV2thQQ?oc=5",
-   "data": "2026-12-07T20:24:35+00:00"
   },
   {
    "titulo": "Contorno Norte de Caraguatatuba(SP) será bloqueado de terça até sexta-feira",
@@ -355,6 +343,12 @@
    "fonte": "ES Fala",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNa2MxT1puYl9hMkpUaF9EME9xT0V5cW9FV0dSTGxSRVV0UzhXcjdoa2NEWlpNdDRfcVk4bGhDcTR2ZFF0d2tHYVhfdEtncVotXy1KZGNaZXZtS2dwdDBES1hnMHVxM2tvZy0xbWN2ODlfMDg1aWR1aUk4ZTlWa3RoMVRKZ1E5dm1xUW9VRmloZ1lYZjFkYk4zS2ZRc3U4SVVHSUV1SVczRGk3cDg?oc=5",
    "data": "2026-11-29T20:59:21+00:00"
+  },
+  {
+   "titulo": "Ônibus da Penha fabricado em 1986 volta às estradas e impressiona pelo estado de conservação",
+   "fonte": "Brasil do Trecho",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9peVlYb3oxTWNGVElXTGdFcmhTYTVTWG5Qd3pVb205N2xibmxvbzAyOVhuenM5MUoxenBlaFVSNGVGRlZ5UFVtc0lLRUFCMXlNeGh3MWRaTWxoNWFFRktKSXRJU09fQlE4eXI1OWIzaVpTY2IwZEE?oc=5",
+   "data": "2026-11-29T12:41:10+00:00"
   },
   {
    "titulo": "Futebol Em jogo que só teve um tempo, União aproveita e vence o Globo no Estadual Feminino",
