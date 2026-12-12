@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T00:20:21Z",
+ "atualizado": "2026-12-12T00:50:29Z",
  "busca": "(greve OR paralisação OR paralisacao) (caminhoneiros OR \"transportadores autônomos\" OR CNTA OR Abrava OR CNTTL OR \"Sindicato dos caminhoneiros\") when:14d",
  "itens": [
   {
@@ -91,12 +91,6 @@
    "fonte": "Brasil do Trecho",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQU2NGYU56WU0teHR1T25Uc3c3cnlnbzkxbFAyS21MQVdhazFJQUVxUFg4TzY3ZllGbEhoRjlmT3ZVUy12MDJQd18xSlljVmNsSmJTcXhEbGxEaXJGdVlSVHJQY2YtbjB4Uk5NdFZZX1pYUHM0cXBIel90QTFCWXBTcElUX3pGMGhfeTZMMTRlNTcxQUk?oc=5",
    "data": "2026-12-09T13:52:39+00:00"
-  },
-  {
-   "titulo": "GAECO faz Operação Quebrando a Banca e alvos são bicheiros",
-   "fonte": "JORNAL DA REGIÃO",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNaWh3NlIxOTd2Yk1DZnVHckVfdnM2eXFtcmxKYkE2THZHSnRzR1NBT1pfVkpTWFAwMGFic0wxSW5lMm9JeDhjUGY1OU5xQXdEZjV5SnJMd1RUeGpZai1nbUNqMjcxRkxDMnpfdjRRZ0plVE9Bd2ROT0syMXIzSjRSd3hBcjNZWlN5X3ZiVmgwN3VpZw?oc=5",
-   "data": "2026-12-09T10:58:07+00:00"
   },
   {
    "titulo": "Ponto de parada na Dutra vira atração turística pela iluminação natalina",
@@ -243,6 +237,12 @@
    "data": "2026-12-07T15:33:27+00:00"
   },
   {
+   "titulo": "Operação Rodovida 2026/2027 é lançada com foco na fiscalização.",
+   "fonte": "Estradas",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNMkxIODJmcHYxOEpPcjFTSlF2NHMtN0NsdEprZXVJNFFhWXMtaTBVQ3p3eExwZ2ZuMmpJT0I4N2ZOdG8wd0xEOVQtNDA5S0ZpQ0c4LWxDd1o1LVc1MFZnMEQxVHFyQTJrcjJuTlVlVUlweV9WdklhSkZyb3U5enMtVkFBQm56elAxVWE3Y2Q2TVBDUjRoSzJON2JQZVVHaVJoS0hISVhXcGQ4cm9mQzljSUlPZ0MwWWNVS0FiamdTRDRlWF80R0d2ZXpneGNMWG1NX2hYZ1JvcDZRVlRzQ21JSWl6NExEZw?oc=5",
+   "data": "2026-12-07T14:39:57+00:00"
+  },
+  {
    "titulo": "Carro derruba poste na Avenida Antônio Pincinato, sentido Eloy para o Centro",
    "fonte": "JORNAL DA REGIÃO",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUG9ZeThKdXB1NUFxamplMWpUTVpaZnJrWnhRRGVWX3hYOHpkRk1xSjR6Y2lxdzRUaXNvcy1ISUxhb2FhWGRUU0hUdVpKaURKWC1WdS1fNlZ1VEFsdjN6Wkp0UTlRM3RCQndjeTVoNFdWZ3E5bGNEZEhaQXl0OE4zNDU5RjNzTF9Idlc2eUtDMDRYXzVWeU5tdVZUQVFBazZxejF2RWhESm0?oc=5",
@@ -295,6 +295,12 @@
    "fonte": "Natal em Foco",
    "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQWEN2X0tjYkQ5QTJBdjl0TjZXSmI5cmdnWVI0cHFVNG1DaWxkMnBXUl9jVV83TS01YldhNUEwdE9fZjJfTmZWdGh3TkFXbkxwT0Nmd2VCbXZ1ZEVCN3JucDFTRG1Ta2ltclY3TG5fbkhhUVhsQ3JxRzkwV3lxUGZ3M3ZiY2VNZHFHTFhwMklWYW42aDBvX0piSW5DaDd5OWFGdW9tMUx3eUZXWC1sbDc1MVRveDZqNGZfbC15VDFRX1NGTGZxYlh2bmRLV3pocS1kY21vQThGUGo3X19PaGhudkQza001QndJSnMwSVNWa2FNVGpsaFRkaVJQY2V5RDFwZ3pzN1ZB?oc=5",
    "data": "2026-12-05T10:28:37+00:00"
+  },
+  {
+   "titulo": "Desvio de tráfego será implantado na BR-101/SC, em Paulo Lopes",
+   "fonte": "Estradas",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcy0zaTg5SkpXVjFxVGlEaEwyaDYwZ0I4STROeUZTY0FWQjJ6UmdBS0oyeHRlUmRSdFN1WkN5VUkxYzVTMnVfbkJrUTVZUl9lLUxpZjNVcGh0NUYzSjU4ZlNkTHhvRDV2R21MN2p6bmdHTHVQMUdsMnVZUUVYNFMxZlpfQXBXY1ZWZ2xFdmdkMA?oc=5",
+   "data": "2026-12-05T04:00:06+00:00"
   },
   {
    "titulo": "Sindicato dos Rodoviários e empresas voltarão a se reunir em 7/12 sobre escala 5x2",
