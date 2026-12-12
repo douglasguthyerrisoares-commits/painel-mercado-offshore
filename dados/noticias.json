@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T18:20:23Z",
+ "atualizado": "2026-12-12T18:50:20Z",
  "busca": "(greve OR paralisação OR paralisacao) (caminhoneiros OR \"transportadores autônomos\" OR CNTA OR Abrava OR CNTTL OR \"Sindicato dos caminhoneiros\") when:14d",
  "itens": [
   {
@@ -75,6 +75,12 @@
    "data": "2026-12-09T17:22:40+00:00"
   },
   {
+   "titulo": "Trabalhos em prol da ONG O Valor de Uma Vida chegam ao Espaço Maxi Comunidade",
+   "fonte": "JORNAL DA REGIÃO",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTGhxVzMzRW1xWEVpTnF5RmZMdE9KeGctN3ZpZHB2aGI1eVM0a0FUMUk5MTNjd0E0VXRFRTRDWmRFZVRSamNhZC1Rbm1JUzM1dkFjb0xUbTR3WENuZWpVN0EtNmM1d2g0MC1VenJKdV9WNldweVh4ODNYa25KWDRjVDB2OTA4RHNib1FzejBwbjJPRllmVi1sSGxJbnA4bGF4YUhCT1FuUW55WTA?oc=5",
+   "data": "2026-12-09T17:17:27+00:00"
+  },
+  {
    "titulo": "Engavetamento de caminhões interdita quatro faixas da Bandeirantes",
    "fonte": "JORNAL DA REGIÃO",
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZzVubVJVa2JfOS1wZ0RYd1hDcHJoeDJBNnJjYlVFVVhlZEJXZmFKc1poTXBCVjFrVWswTjRtUWRrYTYtbzVyQ092LWJtYXJOUmtuTVREWTlPQWZEekVINVR4MlhZNzBLcThuQ3hnNHBkN0dVYmRGWXdXNHY4MnRoSkItd3NWeFFsbW9ETE9yUm5qQWpJbkZkRm9kNU4?oc=5",
@@ -147,12 +153,6 @@
    "data": "2026-12-08T21:30:00+00:00"
   },
   {
-   "titulo": "Caminhoneiros protestam e pedem retirada de rotatória após morte em Bonito",
-   "fonte": "Campo Grande News",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRVZ2Y2I3YXFsQWpFNXgxa3g2bW1qczEyVVUwMHdHVE5laDJGc3JmZGNIdFRZYVUzbVlmYzdNOXBYdnh5bnJNb2s3VTRlMTJoV1JGcS1aMG1iY2Y0ZVJOVm55OVpyZWtOZWpwOFQteDFwbUhVbjhLZjJOTEpmMV9GVzhRZDNVZ2NIUGwxcDNiXy1NQ2dIY3R6bUNWZkhFbGh3Q3lnd1JVZ1k2UjBGMmt6SHRaT2ttMEd2cjJFQy1LRm9MNXla?oc=5",
-   "data": "2026-12-08T19:57:00+00:00"
-  },
-  {
    "titulo": "Caminhoneiros Cobram Melhorias Após Tragédia em Rotatória Perigosa",
    "fonte": "MT em Foco",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeUEzN0g1ZjFEcVA5dm1XMEFzMkw4dGZULVNNdWV1cVhpTVF3dllLS285QUlIU1BKal9tR1FVdzFnX1FWRjlobUF1WXU4YTdnU0pfcEJKQ2c0WExHa0NsRkYwSHlRN01vcW1PRFRvRlhfRWd4U0R2aElhNkFiZERxbmN6dm04eGkyUzEwNFltQndrY2tjYWU2cmttV2hlTFE1NWhySW9RRk9fR0Qy?oc=5",
@@ -163,12 +163,6 @@
    "fonte": "G1",
    "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOYXdCcnllVXA1UGJySU1Jckgwd3RodGxOZTViWFdUcjU3YVVFMWZ1WGVmbGZDNFdzaThoMHJRZEdDZURqQ19CNTNhaXI5a2JLRU9iUHM3VENoUDRsN1V6QUNESHlaejU4RVh4dHhiRTRPd0pxM2FCaHJzWXF2YXFEVlp1MC1wX0h3SVdBemJvOU1qSTFCY1pkSU1BWlE3RWo4elZ0bTFmR3ZCNHRRSVFqUHR2eFNhQ19GNk8wc2RRVThtdmxBYVRMa3pzdFdVdWQwc1JHNUVIZlA4NjNsUWRCUnk3S1gxMjdPa2s5VWZzRHY3UdIBgAJBVV95cUxNQ1NYaW45X2h3c3JYV284bVdYd1ltLUdIYklRM1dZck5PMEk0b3R6N2pmYkFoNDJHOHE0U08zd3UxSjZpeW50S3RJSm9LYWtDYVhPSUNFbXk0eUZmUk11a2l3LS05SXdIdGJkUXZEXzk3XzRKUUdKdmpYZ09ZaHNYSXM1MzdTNnF0TFd2UGZzb20yWVlfNkQ4TDdFemVSZEdQZU44NWhIQThOT1hqNFRMWDBRRXhpdXhvNHBiOHRCSzBqanh4aFRyZG56MThfeWFpbE1oZzNMdGxlWDd4WjFQclhHeFNENElid09nQWQxMUk5WDE5cVV4cmgzM3hobjUt?oc=5",
    "data": "2026-12-08T18:03:31+00:00"
-  },
-  {
-   "titulo": "Caos nas rodovias de acesso ao Porto de Santos leva caminhoneiros a ameaçar greve por tempo indeterminado",
-   "fonte": "Diário do Litoral",
-   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPcXhheUZzMTRXS1FGT3RvS1U5OU1faWpZTGs1a2FXT2s0N295Q1F5WFJaVW9PcXM1RnpDb0V2X1RscnRBM1RZS1hZNkU2RFI0UVRDcVJqNnAxZ25Ob1FyR0lqT3VNZnUwTUtRY1FYbExnZWZTb1AyOGlKaS1jTHlCSUFFN0o4MGJpSFFIQzctbTYzYk5ubVFxWndYNm9wZDVoZDNabjlSWlFmRWtCVUpmNEJCMzluTzBESzVURVZMOU5LMkphc1hKZFNmbVByeFFEdUxNN1Bkem93T1lpck1VQnU1MmpVMmxRQm9ZY0JpNXByYWoyN3hxeV9fZWg1QzEt?oc=5",
-   "data": "2026-12-08T18:00:00+00:00"
   },
   {
    "titulo": "Filas quilométricas e buracos na pista fazem sindicato dos caminhoneiros buscar solução com prefeitura de ...",
@@ -193,6 +187,12 @@
    "fonte": "Confederação Nacional Dos Trabalhadores Em Transportes e Logística",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcGxhWW1VXzFaN01SdlZUc2haLVd5ZHFkZEktU05iR2JabWxBYkYxaTJRUW80bS1WTUY2dlZlWVprOVBMbUdfNl9ib0hHaVZYWGZfNVJYUnBUZlpNLXdILTBOZDlRTk8zdS1hb2JTR1I1QlZZdW9HMmdZbmJYdmg4RXk0QnpzdVNrcGlEdFZRMXdiam0xcFpMSDU2MngxbEludXlDVnlTenhsM2s1?oc=5",
    "data": "2026-12-08T06:06:39+00:00"
+  },
+  {
+   "titulo": "Fenda de 50 metros interdita SP-191 na região de Botucatu (SP)",
+   "fonte": "Estradas",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPamNHS3ZFbDJTeXloZVYtMWdyUXpzem9vWnNoMlF0VUI4bXY0ZHlvcDlSQTdwUzZiMVpiZ3lsRnhkYXRpd3BwVmZ2ZHdEZDYybFJyQTA1SlI4Ym16WmNvZFo4aHRHUFpsV1pYU2Y3Rzc1Yl9rYkhkNXNZUFc4bXZidEFRdUVGZG8wQ1ZzRTN3?oc=5",
+   "data": "2026-12-08T03:28:47+00:00"
   },
   {
    "titulo": "Terça-feira terá chuvas e a instabilidade perde a força",
@@ -241,6 +241,12 @@
    "fonte": "THMais",
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbmdoWUVvZUhxYjBTUFFQZVF1T0Y1V1ZfWUtVbU41WFNqYTMzNVZJb0R5UGI4LWRaZEJxdENtcEFIaXcyVVJnTmFnMzBMNnlLYmdoUU9zOXJxaVB2SE5DbWFLeTBJSUVxeExVUldPRjVENFA5akpIcVhqOElfZTF3eVhMeDNVYVdUakl3R25JRzRGSUhacGhrMmw4V3RfV1E3bmN0RUlVeHdtVHY0SDlUVjNybTJfOG9zVEZpMlln?oc=5",
    "data": "2026-12-07T12:38:11+00:00"
+  },
+  {
+   "titulo": "Atenção, motoristas! Chuvas provocam interdições e exigem atenção redobrada em rodovias de SP e MG",
+   "fonte": "Estradas",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPYkxXUDVLdUlVeGFPS2dHUzB1QlZKMy1fRGczYmNFcGp1VGZsRGM1eGl2bzNaMVc4RW1yMFBLMlhhMTRBbWt6OEo4MGVoa3RqWGtqVU15aXRBa2xEdTBoZFhGVWR3OWFXbDdMR3dUaEtfUFNCakxma1BrY3JCcDIzVEJYOE4tS1Y0LS1ORWN3N2tuVlpqUGNZZ1VORW5WTWsyaUtCMEhkN2doM0FyRDBHMTFXUzAydDBFOTdkZ3NB?oc=5",
+   "data": "2026-12-07T12:32:13+00:00"
   },
   {
    "titulo": "DER-RJ deve liberar meia pista da RJ-157 nesta segunda-feira(7)",
