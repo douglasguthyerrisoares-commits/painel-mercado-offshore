@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T03:20:20Z",
+ "atualizado": "2026-12-14T03:50:19Z",
  "busca": "(greve OR paralisação OR paralisacao) (caminhoneiros OR \"transportadores autônomos\" OR CNTA OR Abrava OR CNTTL OR \"Sindicato dos caminhoneiros\") when:14d",
  "itens": [
   {
@@ -43,12 +43,6 @@
    "fonte": "Vertentes das Gerais",
    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOVnlCZ0hWZXdPZGNNTXVlakpHTW1mc3ZuX3dJenItbXBnZktUei1ZWm1DcEY4eG1EMHVPa2N4X0tDbG9VTXFuMkFGMXhWTWVRUTcxeVYtWWJqWXVqUWpCSWN3R09hbUNDVm0xaHVvLWtrU3Q5VlVCaWpBMFdKenNYdXpoS1poSFZ0enVKcVVpd3dZaDFibGp1dlBubUtFRjhBWmJ4TTVCYk9vd2pWWnZNWkZ3SW0yZElDNTZwcjRpbEgteGJNbGw2b1pVRHBTT3J1a1N5NjBBdVBKQnpIc3N1WTVhN0NmZw?oc=5",
    "data": "2026-12-10T21:23:21+00:00"
-  },
-  {
-   "titulo": "Obras na Ponte Internacional de Uruguaiana (BR-290/RS) seguem sem previsão de bloqueio até maio de 2027",
-   "fonte": "Estradas",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQeDNJNmc2OVV3dHJrb3M4a3I0RHlybU9CMXZKMEstcTlqaUJQTVUwN25YcjBOeGVVWkx0Sy1IUTdpOURUZFRLRzNQYXFxQWFUQnhDMThWdXlZWS1Kemxvb1ZDVXdGa29iSy1EQ3dkZzVzUDItMHZ3Z2hJaXVwWnUyZU12Q0lRSlQ1MzhDXzM0ZTk1N1dBemxET2c2b1NPUjFtd1c3aGhqQ2prazBOdVpOSWpCbmRKQWg2VURlcVdSM3lWSXBY?oc=5",
-   "data": "2026-12-10T15:19:12+00:00"
   },
   {
    "titulo": "ANTT leiloa na B3 o controle da Concebra, responsável por 211,6 km das BRs-060 e 153",
@@ -259,6 +253,18 @@
    "fonte": "Brasil do Trecho",
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUG5jTTRsN3B3TG5yVUxwZXJCTElRbTRoVVU3MXplaXFUbHV5VE1wdkhlbDNlUFlLckducE1jakZrb2RUZmRtM2V6TWJzUENwUkJNamxmSElVQmNneHlCblAxXzBrdEJPYmNFZS1uc2ZyQ05waEREYnp5SlByU3ZvN3VEOHNQQQ?oc=5",
    "data": "2026-12-02T13:13:39+00:00"
+  },
+  {
+   "titulo": "Tite confirma Neymar e Danilo nas oitavas de final da Copa do Mundo",
+   "fonte": "ACidade ON",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYXZ4ZnN4c0w3LURCYVdNQnlscThFRHpMX2cyMnF6emVMVUNmQnhVaEFPdk9WcVJNaTQzTDhsN3NXUm9hSjh1NlhQYTBObEVxVV9JZVBZRVlRWnFDLXYtSWQ1UWptbUkxU0g4OXd2LWN4bnRGcExUMF9DcmU4RUxuemxYWnBvZ1duMkUtUjhCRU1XSkI0OUhvYm0wbV95dXpXZktVMVUtQl92R3Q5WGJfeNIBtgFBVV95cUxORkxIcG9jMXNwbFRMeDZVamU5Uzl3dDhQQS1ET1ozVU1wc1RpeExwZU0yN1VPbEdHR0RuSTVCcVpTeGJZNThaQXU5NGFHSlNNZGthd0h5UTRMYmo3ZTQ1OW9DMjVkdUlia0x5cEFlWlAzNG56S1Q1MTdIZzQ3Tm1iN0lNT1dCUzdXbmg3M0dWeEdrYThyYkxTZ3dqemdSNkFQZ041SVBmSXJHQzJTcTVjcmw2WTRvQQ?oc=5",
+   "data": "2026-12-02T08:00:00+00:00"
+  },
+  {
+   "titulo": "Ferroviária contrata novo reforço para o Paulistão 2023",
+   "fonte": "ACidade ON",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRkhzbVBrYVZ4Y25zaUxCWHk0UW9YUHlvbEtjNTljemF5TzltTllCTFBlTE5NSUw0UFdfeUdWcGMtZkhmeDI2ak1ldGh6MGNFREVKWGRvLXBraTJTRkhxZ1UzaDVzQVUwQmxMQzNiYXUtUF91Tm1TWGFNYmhfYlhWVzFFRHZzODV2SXpVbE94VHdiUUlTRVpLWVd1QVFyVl9NblHSAacBQVVfeXFMT3pfQzlvUDRaV1ZCbGpTRkZXRU9YVzJyeTQyZWVmUVE3dkFiOGNtU1dQZVFaYkg0S0NSM1pYVmo3SzlUZ2NzNml0dElqZHozXzUwUzVrQnJKdmFTZXEwX0NzNnRFWW9ZWFRCTXNMV0s3MjdNLXZSWndZTGZ2aHRwdUVkemJhOWI4RUI1WlQ5bjhGQmh2U3RvZ2xXS3UydEs3MHl4eXBTU1U?oc=5",
+   "data": "2026-12-02T08:00:00+00:00"
   },
   {
    "titulo": "Justiça suspende contrato de R$ 2,8 milhões da limpeza urbana em Galinhos",
