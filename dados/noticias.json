@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T05:50:22Z",
+ "atualizado": "2026-12-14T06:20:21Z",
  "busca": "(greve OR paralisação OR paralisacao) (caminhoneiros OR \"transportadores autônomos\" OR CNTA OR Abrava OR CNTTL OR \"Sindicato dos caminhoneiros\") when:14d",
  "itens": [
   {
@@ -117,22 +117,10 @@
    "data": "2026-12-08T14:30:00+00:00"
   },
   {
-   "titulo": "Obras de pavimentação provocam interdições em trechos de rodovias do sudoeste paulista",
-   "fonte": "Estradas",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOT0tVRXNZTUU0a183SVlkalhNWkRvSEVQWUFod3lJSHVXRnotcXAza0JvZHV5VWdqbXRyZjI3bUpFb1dOY0gyX29IZDVMSjBrZDFwUm0zdXBZVWMwRlJuN1VMaEdvYkdtdjk1VElOdG5ISWtpNFFsVWZ6VS1MS3NQVHEydDh6QXdZbGMxSjRadG51bEppRXgyQ1Vod182V1JXOUJCX05yU1hwbU1CWFZMdw?oc=5",
-   "data": "2026-12-08T12:23:35+00:00"
-  },
-  {
    "titulo": "Escala 5x2: Empresas devem cumprir a lei e manter conquistas, destaca CNTTL",
    "fonte": "Confederação Nacional Dos Trabalhadores Em Transportes e Logística",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcGxhWW1VXzFaN01SdlZUc2haLVd5ZHFkZEktU05iR2JabWxBYkYxaTJRUW80bS1WTUY2dlZlWVprOVBMbUdfNl9ib0hHaVZYWGZfNVJYUnBUZlpNLXdILTBOZDlRTk8zdS1hb2JTR1I1QlZZdW9HMmdZbmJYdmg4RXk0QnpzdVNrcGlEdFZRMXdiam0xcFpMSDU2MngxbEludXlDVnlTenhsM2s1?oc=5",
    "data": "2026-12-08T06:06:39+00:00"
-  },
-  {
-   "titulo": "Obras na pista da Rio-Santos (BR-101) alteram o tráfego até este sábado (12)",
-   "fonte": "Estradas",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTUk4QkQtQ2NWUExOSVZqOEhBZ1V2d29QX1VHSEU4VlhSZlhpTlZtN3ZFa3BUR0pMMXZJbDQzcFdMQ3F5UGZaUDZZRFBkWjlSQ01GLXZfRnBrbmtCOHlTdWJEZUFkU2E3QTNBOW01cjFBWjE0ZjY5Z212M09UbmRPaUo5N3pVMFVuWHFjeGFFNWlBNzMtQjBZTjYxR2VCQQ?oc=5",
-   "data": "2026-12-08T03:17:51+00:00"
   },
   {
    "titulo": "Jornal NOVO Notícias Impresso #286 – 7 de dezembro de 2026",
@@ -249,15 +237,15 @@
    "data": "2026-12-02T13:13:39+00:00"
   },
   {
-   "titulo": "Tite confirma Neymar e Danilo nas oitavas de final da Copa do Mundo",
-   "fonte": "ACidade ON",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYXZ4ZnN4c0w3LURCYVdNQnlscThFRHpMX2cyMnF6emVMVUNmQnhVaEFPdk9WcVJNaTQzTDhsN3NXUm9hSjh1NlhQYTBObEVxVV9JZVBZRVlRWnFDLXYtSWQ1UWptbUkxU0g4OXd2LWN4bnRGcExUMF9DcmU4RUxuemxYWnBvZ1duMkUtUjhCRU1XSkI0OUhvYm0wbV95dXpXZktVMVUtQl92R3Q5WGJfeNIBtgFBVV95cUxORkxIcG9jMXNwbFRMeDZVamU5Uzl3dDhQQS1ET1ozVU1wc1RpeExwZU0yN1VPbEdHR0RuSTVCcVpTeGJZNThaQXU5NGFHSlNNZGthd0h5UTRMYmo3ZTQ1OW9DMjVkdUlia0x5cEFlWlAzNG56S1Q1MTdIZzQ3Tm1iN0lNT1dCUzdXbmg3M0dWeEdrYThyYkxTZ3dqemdSNkFQZ041SVBmSXJHQzJTcTVjcmw2WTRvQQ?oc=5",
-   "data": "2026-12-02T08:00:00+00:00"
-  },
-  {
    "titulo": "Ferroviária contrata novo reforço para o Paulistão 2023",
    "fonte": "ACidade ON",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRkhzbVBrYVZ4Y25zaUxCWHk0UW9YUHlvbEtjNTljemF5TzltTllCTFBlTE5NSUw0UFdfeUdWcGMtZkhmeDI2ak1ldGh6MGNFREVKWGRvLXBraTJTRkhxZ1UzaDVzQVUwQmxMQzNiYXUtUF91Tm1TWGFNYmhfYlhWVzFFRHZzODV2SXpVbE94VHdiUUlTRVpLWVd1QVFyVl9NblHSAacBQVVfeXFMT3pfQzlvUDRaV1ZCbGpTRkZXRU9YVzJyeTQyZWVmUVE3dkFiOGNtU1dQZVFaYkg0S0NSM1pYVmo3SzlUZ2NzNml0dElqZHozXzUwUzVrQnJKdmFTZXEwX0NzNnRFWW9ZWFRCTXNMV0s3MjdNLXZSWndZTGZ2aHRwdUVkemJhOWI4RUI1WlQ5bjhGQmh2U3RvZ2xXS3UydEs3MHl4eXBTU1U?oc=5",
+   "data": "2026-12-02T08:00:00+00:00"
+  },
+  {
+   "titulo": "Tite confirma Neymar e Danilo nas oitavas de final da Copa do Mundo",
+   "fonte": "ACidade ON",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYXZ4ZnN4c0w3LURCYVdNQnlscThFRHpMX2cyMnF6emVMVUNmQnhVaEFPdk9WcVJNaTQzTDhsN3NXUm9hSjh1NlhQYTBObEVxVV9JZVBZRVlRWnFDLXYtSWQ1UWptbUkxU0g4OXd2LWN4bnRGcExUMF9DcmU4RUxuemxYWnBvZ1duMkUtUjhCRU1XSkI0OUhvYm0wbV95dXpXZktVMVUtQl92R3Q5WGJfeNIBtgFBVV95cUxORkxIcG9jMXNwbFRMeDZVamU5Uzl3dDhQQS1ET1ozVU1wc1RpeExwZU0yN1VPbEdHR0RuSTVCcVpTeGJZNThaQXU5NGFHSlNNZGthd0h5UTRMYmo3ZTQ1OW9DMjVkdUlia0x5cEFlWlAzNG56S1Q1MTdIZzQ3Tm1iN0lNT1dCUzdXbmg3M0dWeEdrYThyYkxTZ3dqemdSNkFQZ041SVBmSXJHQzJTcTVjcmw2WTRvQQ?oc=5",
    "data": "2026-12-02T08:00:00+00:00"
   },
   {
