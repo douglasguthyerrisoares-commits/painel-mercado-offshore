@@ -1,7 +1,13 @@
 {
- "atualizado": "2026-12-18T13:20:21Z",
+ "atualizado": "2026-12-18T13:50:37Z",
  "busca": "(greve OR paralisação OR paralisacao) (caminhoneiros OR \"transportadores autônomos\" OR CNTA OR Abrava OR CNTTL OR \"Sindicato dos caminhoneiros\") when:14d",
  "itens": [
+  {
+   "titulo": "Polícia procura dois suspeitos de crimes violentos após operação na Grande Natal",
+   "fonte": "NOVO Notícias",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWC1Jb0Q4R0ZTUGdZT1FjTDBBeVRUUW16OElZblpDa2ZWUG05UG9WT2ROaEwzNkZKQnBBMVFUNy15a0t5d0hqXzlCN3hjc0hzTGllUV9BVjdBeU5FWFZ6ck5sUTgzcmxzbk1OeEpIQkl6Ym1PdkFId1ZJOW1jMXZqS3FHeVFLMWd4ZGJRbDd2QzFrazkwUU04bHp1NFVxdXhqaW9pSGlpeVVxN0I0SlE?oc=5",
+   "data": "2026-12-18T13:12:00+00:00"
+  },
   {
    "titulo": "Rio Grande do Norte arrecada mais de 600 toneladas de alimentos em 2026 para combater a fome",
    "fonte": "Natal em Foco",
@@ -55,12 +61,6 @@
    "fonte": "NOVO Notícias",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRm1BLTBiMTdMVlNVRXZWX1VDNGRlYVg5bHJLUzNnZVg5QnlyTldmZ0VKNDlQRmhIbTU0Tmg3dEw0T1JQTi03TVpVX0hGNUpvUEVsM3V0QUNqRVp2bnRSc205dEF2VmVpaFJycXM4ZEo4RDVSNlhDNkxlYmR1T2R6N1dMT09YS3I5TzRDbFBtWXh5NDB5U3VGOGNSaw?oc=5",
    "data": "2026-12-17T16:14:00+00:00"
-  },
-  {
-   "titulo": "CNTTL defende fim da obrigatoriedade de seguros adicionais para pequenos transportadores e MEIs caminhoneiros",
-   "fonte": "Confederação Nacional Dos Trabalhadores Em Transportes e Logística",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQYjh4VWFZZ3dhZUVIZG5NUUJWZGFUMUNXQVJ0b3N5ZXlURTRFMUtHbFBtWlhzZGhheXZOVmctLUR1LXFxU3h5V1U0WUROSHVFLU5uTWJLMGI0NG1DTms5VTE2OVE2T1k3TFVVWUFDNHNxd0hvWXFWa19XanFsNEJjSkY2b1M4WGkwLVN3NGlUUFlyT1hobFJGbnVwcUlIVS15VWYwYlM4MFFzQkpMcjZmWjZsczlmbXRMRkgtMkpKV2Z6aXNJSjlscjN6cUlmeVpK?oc=5",
-   "data": "2026-12-16T22:49:56+00:00"
   },
   {
    "titulo": "INFRAESTRUTURA Natal terá R$ 2,37 milhões em obras em quatro espaços públicos; veja os bairros beneficiados",
@@ -117,12 +117,6 @@
    "data": "2026-12-15T12:41:07+00:00"
   },
   {
-   "titulo": "Janones pretende transferir domicílio eleitoral para Belo Horizonte em 2027",
-   "fonte": "Fala Matão",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMTBUWDZrV0ZRSlE2bXppNDhWNy04UWx6RTlCYjdrR0Z4cVUtYkk3TndWRzdja1FucVJOclotREFRcERaVHFTcG5OUGFZTElrbVNXUHBCdklmaXlTby1ZY3RrN0g0TUVKd2gxbm5scnZ1VkdYUjlraE5jMUd3TUJ5d2RGOEp0X2ZJZmw5Z2tTMkE5TGIyM0tpVk85dG5WTWUwRHlv?oc=5",
-   "data": "2026-12-15T11:57:55+00:00"
-  },
-  {
    "titulo": "Como contratar frete sem cair na multa da ANTT, segundo a TruckMe",
    "fonte": "CorreioWeb",
    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPY25GcnJicXpZcXI1LWcwOG9rcnNxVVFmbXl0dmx1Rmc3Zm5BRFpuX0h6Z1gzcWE2OGFGb3FCSHBrUzNZM0VUc1luV1BCMkJwMHJOYXhiSU1FQ0lCVk9vYk4yWHpZVDJLdk1oU21PdWdkbDRyWUYtaVVEeGRkLUpsQlJsUERfWVItQktvYmVncTFaSDUxZGNBV3hIUlEybnBHcFdoWmRsTXV0ZDd5aDJnTFlpa0I4Y0lISU1nRW5SYlJGbVYxUWI4aGpIbzd4N2U3cWdz?oc=5",
@@ -163,6 +157,12 @@
    "fonte": "Natal em Foco",
    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOYkEtNUlxZEx4amU1VHZjbzV3M29VU2VvSFY5ZUZONnRBc2lHaHpwU2RRc1VoeXpFWVZSV0ZmaUpETGRYS0d2eXFlelBUeGJ3V29FRU1yZ2p4NVVjSVZEMlU0MEZGWXJxbVlCd2FiUEtxUm1YTG8xOEFNMkQ0d25MVjNtNUpqOXFBQktLdHM5bUVvMFgzN2pJcmdxQlRzdlExRHVodzNSSTVfT1VhMzduTjZqc2JjR0Jtam5RYzdvMHZtQjFrTXlSZTlYLXFCQ1U1OFZMLXVKajNwcFZnT3NHaQ?oc=5",
    "data": "2026-12-11T14:47:55+00:00"
+  },
+  {
+   "titulo": "UEPB oferece quase 6 mil vagas pelo Sisu em 2027",
+   "fonte": "Paraíba dia a dia",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQml4RVYyalFJdS1Rd3J6YjRSblI0VDl1c21zcm5xcGR5cGZHS2lOY00zTHpiRVRGTWVfczZRSndmUTdSbm1NZjl3ZnlSeU1SWF9FWXN0dFV0MWdUMjI4QzQ3RHNvanlJY3Q1ckJWVG56aFFDOEdGaTVyMVVlVV9ZZWRiNXJfQQ?oc=5",
+   "data": "2026-12-11T02:39:40+00:00"
   },
   {
    "titulo": "Rio Grande do Norte acumula R$ 1,73 bilhão em despesas não pagas, alta de 21,1% em um ano",
@@ -252,12 +252,6 @@
    "titulo": "Programa gratuito oferece 3 mil vagas para médicos e estudantes de Medicina no Rio Grande do Norte",
    "fonte": "Natal em Foco",
    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxONzdoY2NOanhrOHJpc1RJbkZqSTBjbHhMdFUwdXVxSktxdWhqaFhoZTdIckVGM1U3cTV1dzg3WF9zc2Zfd2hZZzJfWm1Jc0lFbXFDQ0tORFJPTEU1QnE4Z2VhTi1US0haVUdRQzRibkFLLWdhVjN1WlJCWlNfU0NYc2NmMVNBMHRYY0lQRlNaSVlya0ZhRTA2VXNmeTdVNmE3QUZKLWhXYjlfZ0JyVEhDR0x2akdzdmw0THZudGhxZklsU1FobGtzQmhYa3lLRlNhdGZIY1hB?oc=5",
-   "data": "2026-12-07T08:00:00+00:00"
-  },
-  {
-   "titulo": "Acordo cancela greve dos caminhões-tanque que começaria nesta segunda no ES",
-   "fonte": "Folha Vitória",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNVBNU0RfTlpIaTRZbGk3S24xb3RBa3VmaU5Eb3RtbzA4U05ac1BuNEpDdFVKYjllbGRjdmVXcWtsNUFybVA5M2R2cWlNbnFGRzhkOTZIZnliQjNfUTdLb0x4V2hhZ1RCdDZ0ek5GVVVtV2MzY01LQU5KakVzUHhsNUl6SDVQRG55aERNUjRQeWlVX1hRNlZhWDhEdG1adkZET1lkNGdDTXE1VGl6amRTY0pZcmEwbWM?oc=5",
    "data": "2026-12-07T08:00:00+00:00"
   },
   {
