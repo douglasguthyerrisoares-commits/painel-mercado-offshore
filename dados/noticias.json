@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-18T22:20:26Z",
+ "atualizado": "2026-12-18T22:50:25Z",
  "busca": "(greve OR paralisação OR paralisacao) (caminhoneiros OR \"transportadores autônomos\" OR CNTA OR Abrava OR CNTTL OR \"Sindicato dos caminhoneiros\") when:14d",
  "itens": [
   {
@@ -123,6 +123,12 @@
    "data": "2026-12-15T12:41:07+00:00"
   },
   {
+   "titulo": "Janones pretende transferir domicílio eleitoral para Belo Horizonte em 2027",
+   "fonte": "Fala Matão",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMTBUWDZrV0ZRSlE2bXppNDhWNy04UWx6RTlCYjdrR0Z4cVUtYkk3TndWRzdja1FucVJOclotREFRcERaVHFTcG5OUGFZTElrbVNXUHBCdklmaXlTby1ZY3RrN0g0TUVKd2gxbm5scnZ1VkdYUjlraE5jMUd3TUJ5d2RGOEp0X2ZJZmw5Z2tTMkE5TGIyM0tpVk85dG5WTWUwRHlv?oc=5",
+   "data": "2026-12-15T11:57:55+00:00"
+  },
+  {
    "titulo": "Como contratar frete sem cair na multa da ANTT, segundo a TruckMe",
    "fonte": "CorreioWeb",
    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPY25GcnJicXpZcXI1LWcwOG9rcnNxVVFmbXl0dmx1Rmc3Zm5BRFpuX0h6Z1gzcWE2OGFGb3FCSHBrUzNZM0VUc1luV1BCMkJwMHJOYXhiSU1FQ0lCVk9vYk4yWHpZVDJLdk1oU21PdWdkbDRyWUYtaVVEeGRkLUpsQlJsUERfWVItQktvYmVncTFaSDUxZGNBV3hIUlEybnBHcFdoWmRsTXV0ZDd5aDJnTFlpa0I4Y0lISU1nRW5SYlJGbVYxUWI4aGpIbzd4N2U3cWdz?oc=5",
@@ -199,12 +205,6 @@
    "fonte": "NOVO Notícias",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUVZOWlRpajNTbFFhN2lid1preEctcDJWeTFsUm41ZmdHbHdWUDQ5OXRtV3JMTkkxLVhmTERpaFFCMUdaUzMxSnBGSEtvaWo1RFBsS0tTWFd1ejZzdmZlQWowZFlIa3pIZ2pSLVlSWHJtRGZnNmg0RlJDSkZteTV0d2tUWmVyaHlJZWtiTlg1YzBQbmFGUmJ0VW1lY2tMSzRScjBXcjhRLXlxSVE1?oc=5",
    "data": "2026-12-09T11:29:00+00:00"
-  },
-  {
-   "titulo": "57,3% dos caminhoneiros aceitam fretes abaixo do piso mínimo por necessidade, revela pesquisa",
-   "fonte": "Brasil do Trecho",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQU2NGYU56WU0teHR1T25Uc3c3cnlnbzkxbFAyS21MQVdhazFJQUVxUFg4TzY3ZllGbEhoRjlmT3ZVUy12MDJQd18xSlljVmNsSmJTcXhEbGxEaXJGdVlSVHJQY2YtbjB4Uk5NdFZZX1pYUHM0cXBIel90QTFCWXBTcElUX3pGMGhfeTZMMTRlNTcxQUk?oc=5",
-   "data": "2026-12-09T08:00:00+00:00"
   },
   {
    "titulo": "Caminhoneiros Cobram Melhorias Após Tragédia em Rotatória Perigosa",
@@ -295,12 +295,6 @@
    "fonte": "Natal em Foco",
    "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQWEN2X0tjYkQ5QTJBdjl0TjZXSmI5cmdnWVI0cHFVNG1DaWxkMnBXUl9jVV83TS01YldhNUEwdE9fZjJfTmZWdGh3TkFXbkxwT0Nmd2VCbXZ1ZEVCN3JucDFTRG1Ta2ltclY3TG5fbkhhUVhsQ3JxRzkwV3lxUGZ3M3ZiY2VNZHFHTFhwMklWYW42aDBvX0piSW5DaDd5OWFGdW9tMUx3eUZXWC1sbDc1MVRveDZqNGZfbC15VDFRX1NGTGZxYlh2bmRLV3pocS1kY21vQThGUGo3X19PaGhudkQza001QndJSnMwSVNWa2FNVGpsaFRkaVJQY2V5RDFwZ3pzN1ZB?oc=5",
    "data": "2026-12-05T08:00:00+00:00"
-  },
-  {
-   "titulo": "Sindicato dos Rodoviários e empresas voltarão a se reunir em 7/12 sobre escala 5x2",
-   "fonte": "Confederação Nacional Dos Trabalhadores Em Transportes e Logística",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUnpBakJ4M2kzM0hhQ1psaVpMSXJ6THIya1UxOHV4SXhZWm02X0RETFRZX0plRFRnQkh3Q3NpVGZhMk9rLUZPc2hBTzlFWkRBa1p2NHFwUVY5WGVGclBiNG1qcHJOTGtQSDI1M0FvQ2dXeEZSMnBCZWhYakJocVhBb2E2MENkdXhRS1Q5T04zbmd6LUpCd3BOZG5rdkNlUVlhczRIbVRQMi1aNXdfLTlyT0VPM1RlTzhN?oc=5",
-   "data": "2026-12-04T22:22:55+00:00"
   }
  ]
 }
