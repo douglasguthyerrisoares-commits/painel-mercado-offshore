@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-18T06:50:23Z",
+ "atualizado": "2026-12-18T07:20:28Z",
  "busca": "(greve OR paralisação OR paralisacao) (caminhoneiros OR \"transportadores autônomos\" OR CNTA OR Abrava OR CNTTL OR \"Sindicato dos caminhoneiros\") when:14d",
  "itens": [
   {
@@ -43,12 +43,6 @@
    "fonte": "NOVO Notícias",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRm1BLTBiMTdMVlNVRXZWX1VDNGRlYVg5bHJLUzNnZVg5QnlyTldmZ0VKNDlQRmhIbTU0Tmg3dEw0T1JQTi03TVpVX0hGNUpvUEVsM3V0QUNqRVp2bnRSc205dEF2VmVpaFJycXM4ZEo4RDVSNlhDNkxlYmR1T2R6N1dMT09YS3I5TzRDbFBtWXh5NDB5U3VGOGNSaw?oc=5",
    "data": "2026-12-17T16:14:00+00:00"
-  },
-  {
-   "titulo": "CNTTL defende fim da obrigatoriedade de seguros adicionais para pequenos transportadores e MEIs caminhoneiros",
-   "fonte": "Confederação Nacional Dos Trabalhadores Em Transportes e Logística",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQYjh4VWFZZ3dhZUVIZG5NUUJWZGFUMUNXQVJ0b3N5ZXlURTRFMUtHbFBtWlhzZGhheXZOVmctLUR1LXFxU3h5V1U0WUROSHVFLU5uTWJLMGI0NG1DTms5VTE2OVE2T1k3TFVVWUFDNHNxd0hvWXFWa19XanFsNEJjSkY2b1M4WGkwLVN3NGlUUFlyT1hobFJGbnVwcUlIVS15VWYwYlM4MFFzQkpMcjZmWjZsczlmbXRMRkgtMkpKV2Z6aXNJSjlscjN6cUlmeVpK?oc=5",
-   "data": "2026-12-16T22:49:56+00:00"
   },
   {
    "titulo": "INFRAESTRUTURA Natal terá R$ 2,37 milhões em obras em quatro espaços públicos; veja os bairros beneficiados",
@@ -97,12 +91,6 @@
    "fonte": "diaadiaes.com.br",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQjAtekd4OFV6RzlDakNLQ09JbHVoMG0tOC1SV3ZCanAtM2Etcmg3Z242Ykt6RVg0QUUzUkREVmg0MksxeUpKWTlzemQwcWJnZWZOYVp1QnBvWWtBNm1TSHQ1ZENTR0ctNG04YjFVUmtXcmUyRXF4aGRualhUdFFQQ0FSbkRuS2pMN0ZraTlBTlZ6Vk92c1YyT2h4eURvRHVWQTNCT3kyMzVVTE5FM2NiQk1B?oc=5",
    "data": "2026-12-15T12:41:07+00:00"
-  },
-  {
-   "titulo": "Janones pretende transferir domicílio eleitoral para Belo Horizonte em 2027",
-   "fonte": "Fala Matão",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMTBUWDZrV0ZRSlE2bXppNDhWNy04UWx6RTlCYjdrR0Z4cVUtYkk3TndWRzdja1FucVJOclotREFRcERaVHFTcG5OUGFZTElrbVNXUHBCdklmaXlTby1ZY3RrN0g0TUVKd2gxbm5scnZ1VkdYUjlraE5jMUd3TUJ5d2RGOEp0X2ZJZmw5Z2tTMkE5TGIyM0tpVk85dG5WTWUwRHlv?oc=5",
-   "data": "2026-12-15T11:57:55+00:00"
   },
   {
    "titulo": "Como contratar frete sem cair na multa da ANTT, segundo a TruckMe",
@@ -163,6 +151,12 @@
    "fonte": "NOVO Notícias",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMVc4NTg4dmwxZ285X3pZX1FicWViRHV1djFwcWlvOFVzQzh4MkEtWGQxOW9kTEZCbUVwVlA4UVVJWllYclZmbXNBUF9BTUZDb2UyMzJMQ1B5UmFhRHZ5MG1JcWlYTTZDYkdOcTl4WjlpNkFVN09PdG15Qkd5VFdldXlZSm9iOUpGY1JWNmRRYlNrOWY0YU5lTVlxSkZtMjlPUm1lQU9B?oc=5",
    "data": "2026-12-10T11:22:00+00:00"
+  },
+  {
+   "titulo": "Rio Grande do Norte acumula R$ 1,73 bilhão em despesas não pagas, alta de 21,1% em um ano",
+   "fonte": "Natal em Foco",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQNTBCSEF2VkUyYk9Zc3ZmSk5pQllVd3R4d1FiMWtsM2piX2RUY0tGLTIweFpRalpNSGZNa1hYcnJaVF9QelRNLXBwaFdVMmpBM1dYekdyMy1VdHVqR3I3bm9YcVRDekR6QWFqb3BwQUFmQWkwbkpyUXJlemVJNmdpRDJQSEpPQ3J4VHNvaks5QnJrWkhnN0hRb3hldUxCVDkwSjBLa3czRm43enJTN1N5ZVZVWjlhMHg2SW9Da0xDS1JYaXJkeFE?oc=5",
+   "data": "2026-12-10T10:29:46+00:00"
   },
   {
    "titulo": "Primeiro ponto de parada e descanso para motoristas na BR-163 começa a operar em São Gabriel do Oeste",
@@ -249,15 +243,15 @@
    "data": "2026-12-06T08:00:00+00:00"
   },
   {
-   "titulo": "Bombeiros do RN possuem plataforma aérea para incêndios em prédios altos; equipamento passou por contratação de manutenção de R$ 390 mil",
-   "fonte": "Natal em Foco",
-   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQWEN2X0tjYkQ5QTJBdjl0TjZXSmI5cmdnWVI0cHFVNG1DaWxkMnBXUl9jVV83TS01YldhNUEwdE9fZjJfTmZWdGh3TkFXbkxwT0Nmd2VCbXZ1ZEVCN3JucDFTRG1Ta2ltclY3TG5fbkhhUVhsQ3JxRzkwV3lxUGZ3M3ZiY2VNZHFHTFhwMklWYW42aDBvX0piSW5DaDd5OWFGdW9tMUx3eUZXWC1sbDc1MVRveDZqNGZfbC15VDFRX1NGTGZxYlh2bmRLV3pocS1kY21vQThGUGo3X19PaGhudkQza001QndJSnMwSVNWa2FNVGpsaFRkaVJQY2V5RDFwZ3pzN1ZB?oc=5",
-   "data": "2026-12-05T10:28:37+00:00"
-  },
-  {
    "titulo": "Fim da escala 6×1: veja o que muda para caminhoneiros e motoristas de ônibus",
    "fonte": "Estradas",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWDI3ZmZfOTB2TUdFRV9ESk5JMnZMeFNjYUdRUXVhLTdBdjFNaXVHYjdkOGtiLWhnSVBodGFVNWVIQUpjY3N6RkZjZHFqclp4N2x4SUVjeFFmZkMxTmx4NWpycFZaOHJIa1FHc044RE5VMmViZE1MZzNlVUFYeVhydmkxTjFnUHoyaUthRXdqR1lWbUFrX2htanJ1Z0RmTzEwYmc?oc=5",
+   "data": "2026-12-05T08:00:00+00:00"
+  },
+  {
+   "titulo": "Bombeiros do RN possuem plataforma aérea para incêndios em prédios altos; equipamento passou por contratação de manutenção de R$ 390 mil",
+   "fonte": "Natal em Foco",
+   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQWEN2X0tjYkQ5QTJBdjl0TjZXSmI5cmdnWVI0cHFVNG1DaWxkMnBXUl9jVV83TS01YldhNUEwdE9fZjJfTmZWdGh3TkFXbkxwT0Nmd2VCbXZ1ZEVCN3JucDFTRG1Ta2ltclY3TG5fbkhhUVhsQ3JxRzkwV3lxUGZ3M3ZiY2VNZHFHTFhwMklWYW42aDBvX0piSW5DaDd5OWFGdW9tMUx3eUZXWC1sbDc1MVRveDZqNGZfbC15VDFRX1NGTGZxYlh2bmRLV3pocS1kY21vQThGUGo3X19PaGhudkQza001QndJSnMwSVNWa2FNVGpsaFRkaVJQY2V5RDFwZ3pzN1ZB?oc=5",
    "data": "2026-12-05T08:00:00+00:00"
   },
   {
