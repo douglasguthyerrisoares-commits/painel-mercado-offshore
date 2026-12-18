@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-18T01:50:18Z",
+ "atualizado": "2026-12-18T02:08:51Z",
  "busca": "(greve OR paralisação OR paralisacao) (caminhoneiros OR \"transportadores autônomos\" OR CNTA OR Abrava OR CNTTL OR \"Sindicato dos caminhoneiros\") when:14d",
  "itens": [
   {
@@ -37,6 +37,12 @@
    "fonte": "NOVO Notícias",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRm1BLTBiMTdMVlNVRXZWX1VDNGRlYVg5bHJLUzNnZVg5QnlyTldmZ0VKNDlQRmhIbTU0Tmg3dEw0T1JQTi03TVpVX0hGNUpvUEVsM3V0QUNqRVp2bnRSc205dEF2VmVpaFJycXM4ZEo4RDVSNlhDNkxlYmR1T2R6N1dMT09YS3I5TzRDbFBtWXh5NDB5U3VGOGNSaw?oc=5",
    "data": "2026-12-17T16:14:00+00:00"
+  },
+  {
+   "titulo": "CNTTL defende fim da obrigatoriedade de seguros adicionais para pequenos transportadores e MEIs caminhoneiros",
+   "fonte": "Confederação Nacional Dos Trabalhadores Em Transportes e Logística",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQYjh4VWFZZ3dhZUVIZG5NUUJWZGFUMUNXQVJ0b3N5ZXlURTRFMUtHbFBtWlhzZGhheXZOVmctLUR1LXFxU3h5V1U0WUROSHVFLU5uTWJLMGI0NG1DTms5VTE2OVE2T1k3TFVVWUFDNHNxd0hvWXFWa19XanFsNEJjSkY2b1M4WGkwLVN3NGlUUFlyT1hobFJGbnVwcUlIVS15VWYwYlM4MFFzQkpMcjZmWjZsczlmbXRMRkgtMkpKV2Z6aXNJSjlscjN6cUlmeVpK?oc=5",
+   "data": "2026-12-16T22:49:56+00:00"
   },
   {
    "titulo": "INFRAESTRUTURA Natal terá R$ 2,37 milhões em obras em quatro espaços públicos; veja os bairros beneficiados",
@@ -141,6 +147,12 @@
    "data": "2026-12-11T14:47:55+00:00"
   },
   {
+   "titulo": "UEPB oferece quase 6 mil vagas pelo Sisu em 2027",
+   "fonte": "Paraíba dia a dia",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQml4RVYyalFJdS1Rd3J6YjRSblI0VDl1c21zcm5xcGR5cGZHS2lOY00zTHpiRVRGTWVfczZRSndmUTdSbm1NZjl3ZnlSeU1SWF9FWXN0dFV0MWdUMjI4QzQ3RHNvanlJY3Q1ckJWVG56aFFDOEdGaTVyMVVlVV9ZZWRiNXJfQQ?oc=5",
+   "data": "2026-12-11T02:39:40+00:00"
+  },
+  {
    "titulo": "Ponto de Parada e Descanso na BR-040, Carandaí, recebe cerca",
    "fonte": "Vertentes das Gerais",
    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOVnlCZ0hWZXdPZGNNTXVlakpHTW1mc3ZuX3dJenItbXBnZktUei1ZWm1DcEY4eG1EMHVPa2N4X0tDbG9VTXFuMkFGMXhWTWVRUTcxeVYtWWJqWXVqUWpCSWN3R09hbUNDVm0xaHVvLWtrU3Q5VlVCaWpBMFdKenNYdXpoS1poSFZ0enVKcVVpd3dZaDFibGp1dlBubUtFRjhBWmJ4TTVCYk9vd2pWWnZNWkZ3SW0yZElDNTZwcjRpbEgteGJNbGw2b1pVRHBTT3J1a1N5NjBBdVBKQnpIc3N1WTVhN0NmZw?oc=5",
@@ -151,12 +163,6 @@
    "fonte": "NOVO Notícias",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMVc4NTg4dmwxZ285X3pZX1FicWViRHV1djFwcWlvOFVzQzh4MkEtWGQxOW9kTEZCbUVwVlA4UVVJWllYclZmbXNBUF9BTUZDb2UyMzJMQ1B5UmFhRHZ5MG1JcWlYTTZDYkdOcTl4WjlpNkFVN09PdG15Qkd5VFdldXlZSm9iOUpGY1JWNmRRYlNrOWY0YU5lTVlxSkZtMjlPUm1lQU9B?oc=5",
    "data": "2026-12-10T11:22:00+00:00"
-  },
-  {
-   "titulo": "Rio Grande do Norte acumula R$ 1,73 bilhão em despesas não pagas, alta de 21,1% em um ano",
-   "fonte": "Natal em Foco",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQNTBCSEF2VkUyYk9Zc3ZmSk5pQllVd3R4d1FiMWtsM2piX2RUY0tGLTIweFpRalpNSGZNa1hYcnJaVF9QelRNLXBwaFdVMmpBM1dYekdyMy1VdHVqR3I3bm9YcVRDekR6QWFqb3BwQUFmQWkwbkpyUXJlemVJNmdpRDJQSEpPQ3J4VHNvaks5QnJrWkhnN0hRb3hldUxCVDkwSjBLa3czRm43enJTN1N5ZVZVWjlhMHg2SW9Da0xDS1JYaXJkeFE?oc=5",
-   "data": "2026-12-10T10:29:46+00:00"
   },
   {
    "titulo": "Primeiro ponto de parada e descanso para motoristas na BR-163 começa a operar em São Gabriel do Oeste",
@@ -207,22 +213,10 @@
    "data": "2026-12-08T08:00:00+00:00"
   },
   {
-   "titulo": "Terça-feira terá chuvas e a instabilidade perde a força",
-   "fonte": "JORNAL DA REGIÃO",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNOVhvUk55Si1sMkNyT2tudlBaa3FZTW5STnNtelVjXzZqdGN6UFVGYTF6dldTQkt5M1ZxcGZoQ1N6NTI4aUlqUGtJQ0s2eVdkcVQzbXZTRWlkS3dkbnA0bTdjdmE3bUt0cWRvTlVBQ3htc0tmQ003UGtPN0NpMm5POFV4SG9ONFcwellFRXZn?oc=5",
-   "data": "2026-12-07T20:47:31+00:00"
-  },
-  {
    "titulo": "Jornal NOVO Notícias Impresso #286 – 7 de dezembro de 2026",
    "fonte": "NOVO Notícias",
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPOHg3ek5GS08tdlVsb0hHdmpxTTQzdnFsN0ZPTE53MXF0YU4tam1PR2ZxbGo0WVJ4RGpuNmVhd2xrZGRIQ1ptUVVHRmFIaTI2Z1BSQjNjYW9mVlQ2cVBUejd2RWxIbXNDSWwwUGFXeTVJS2FqZUt5YWtkV1E0eDlfNW45NA?oc=5",
    "data": "2026-12-07T18:13:00+00:00"
-  },
-  {
-   "titulo": "Programa gratuito oferece 3 mil vagas para médicos e estudantes de Medicina no Rio Grande do Norte",
-   "fonte": "Natal em Foco",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxONzdoY2NOanhrOHJpc1RJbkZqSTBjbHhMdFUwdXVxSktxdWhqaFhoZTdIckVGM1U3cTV1dzg3WF9zc2Zfd2hZZzJfWm1Jc0lFbXFDQ0tORFJPTEU1QnE4Z2VhTi1US0haVUdRQzRibkFLLWdhVjN1WlJCWlNfU0NYc2NmMVNBMHRYY0lQRlNaSVlya0ZhRTA2VXNmeTdVNmE3QUZKLWhXYjlfZ0JyVEhDR0x2akdzdmw0THZudGhxZklsU1FobGtzQmhYa3lLRlNhdGZIY1hB?oc=5",
-   "data": "2026-12-07T17:35:20+00:00"
   },
   {
    "titulo": "Homem é preso por suspeita de invadir a mesma escola três vezes em Santos",
@@ -243,21 +237,27 @@
    "data": "2026-12-07T08:00:00+00:00"
   },
   {
+   "titulo": "Programa gratuito oferece 3 mil vagas para médicos e estudantes de Medicina no Rio Grande do Norte",
+   "fonte": "Natal em Foco",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxONzdoY2NOanhrOHJpc1RJbkZqSTBjbHhMdFUwdXVxSktxdWhqaFhoZTdIckVGM1U3cTV1dzg3WF9zc2Zfd2hZZzJfWm1Jc0lFbXFDQ0tORFJPTEU1QnE4Z2VhTi1US0haVUdRQzRibkFLLWdhVjN1WlJCWlNfU0NYc2NmMVNBMHRYY0lQRlNaSVlya0ZhRTA2VXNmeTdVNmE3QUZKLWhXYjlfZ0JyVEhDR0x2akdzdmw0THZudGhxZklsU1FobGtzQmhYa3lLRlNhdGZIY1hB?oc=5",
+   "data": "2026-12-07T08:00:00+00:00"
+  },
+  {
    "titulo": "Caminhoneiros recebem óculos de grau em ponto de parada da BR-040 em Carandaí",
    "fonte": "Rádio Itatiaia",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSHplZHR0UjhOaTllQVBUSmg0cURRRGpBLUJQUHdnbVVKTmZFcDV0d1RxRVJ2Y1hRaGdNX1F5RnY1MXpxS2JkYks1bjYyUUxCa1Zoc3VhNmJzMy1YNEVvT2F2VlJMVFp0UVhzbWI4UmVXUGZ3X0s5NHpFOFBfYUN5ZjlIVk1CUlQ0NElkTi1mSWREM1hKazhILWpDQ0RlbmxpWGlvX2s5S3d0TjItUjVNRHJ6ZnlMcjhK?oc=5",
    "data": "2026-12-06T08:00:00+00:00"
   },
   {
-   "titulo": "Fim da escala 6×1: veja o que muda para caminhoneiros e motoristas de ônibus",
-   "fonte": "Estradas",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWDI3ZmZfOTB2TUdFRV9ESk5JMnZMeFNjYUdRUXVhLTdBdjFNaXVHYjdkOGtiLWhnSVBodGFVNWVIQUpjY3N6RkZjZHFqclp4N2x4SUVjeFFmZkMxTmx4NWpycFZaOHJIa1FHc044RE5VMmViZE1MZzNlVUFYeVhydmkxTjFnUHoyaUthRXdqR1lWbUFrX2htanJ1Z0RmTzEwYmc?oc=5",
-   "data": "2026-12-05T08:00:00+00:00"
-  },
-  {
    "titulo": "Bombeiros do RN possuem plataforma aérea para incêndios em prédios altos; equipamento passou por contratação de manutenção de R$ 390 mil",
    "fonte": "Natal em Foco",
    "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQWEN2X0tjYkQ5QTJBdjl0TjZXSmI5cmdnWVI0cHFVNG1DaWxkMnBXUl9jVV83TS01YldhNUEwdE9fZjJfTmZWdGh3TkFXbkxwT0Nmd2VCbXZ1ZEVCN3JucDFTRG1Ta2ltclY3TG5fbkhhUVhsQ3JxRzkwV3lxUGZ3M3ZiY2VNZHFHTFhwMklWYW42aDBvX0piSW5DaDd5OWFGdW9tMUx3eUZXWC1sbDc1MVRveDZqNGZfbC15VDFRX1NGTGZxYlh2bmRLV3pocS1kY21vQThGUGo3X19PaGhudkQza001QndJSnMwSVNWa2FNVGpsaFRkaVJQY2V5RDFwZ3pzN1ZB?oc=5",
+   "data": "2026-12-05T10:28:37+00:00"
+  },
+  {
+   "titulo": "Fim da escala 6×1: veja o que muda para caminhoneiros e motoristas de ônibus",
+   "fonte": "Estradas",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWDI3ZmZfOTB2TUdFRV9ESk5JMnZMeFNjYUdRUXVhLTdBdjFNaXVHYjdkOGtiLWhnSVBodGFVNWVIQUpjY3N6RkZjZHFqclp4N2x4SUVjeFFmZkMxTmx4NWpycFZaOHJIa1FHc044RE5VMmViZE1MZzNlVUFYeVhydmkxTjFnUHoyaUthRXdqR1lWbUFrX2htanJ1Z0RmTzEwYmc?oc=5",
    "data": "2026-12-05T08:00:00+00:00"
   },
   {
