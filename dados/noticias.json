@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-19T00:51:38Z",
+ "atualizado": "2026-12-19T01:20:22Z",
  "busca": "(greve OR paralisação OR paralisacao) (caminhoneiros OR \"transportadores autônomos\" OR CNTA OR Abrava OR CNTTL OR \"Sindicato dos caminhoneiros\") when:14d",
  "itens": [
   {
@@ -25,6 +25,12 @@
    "fonte": "NOVO Notícias",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNM21YYUFIeHFsakpNZzdsa1VoVFV4dlk5QU5GZ1NfN01CMzVXZDFCMUFjSEVCR3gwVTRyN01GNDk4OUZ0UC1xMGNVbXVfd1JVZS1NNVdjR1pMMWdmN2ljWFZLYjctWTh5dUJkYUR3RDFXQzZuZEJhNWtQV2Z6ckdlbGh3OVZyQkdqaDRkaVJSOGVhZ29kbFFlUllUdXZwNUQ1R2kxNjBHV18?oc=5",
    "data": "2026-12-18T11:32:00+00:00"
+  },
+  {
+   "titulo": "Transporte público começa a operar com horários reduzidos",
+   "fonte": "jornalcidade.net.br",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQkRucDltXzh4RmozcnhSWFRJSDZONEJUc3ItQmxwSTJVOW9lSmZrTmt5NC1zS1JEcC1oUEZQWUhlMjZKNEZRdzh6NGxpb2gxQldNc0N4aVAyVk5lUWVzU3JNdlJDNERRU0F0My00X1JMa1NtNGh2MWtReW9qd3hPbno1dWFHRFdjenJIOV9tRC1pTVdzUWpnVFkxU1JkeF9NckE?oc=5",
+   "data": "2026-12-18T11:30:27+00:00"
   },
   {
    "titulo": "Durigan calcula gasto de R$ 60 bilhões com subsídios a combustíveis",
@@ -195,6 +201,12 @@
    "data": "2026-12-09T11:29:00+00:00"
   },
   {
+   "titulo": "57,3% dos caminhoneiros aceitam fretes abaixo do piso mínimo por necessidade, revela pesquisa",
+   "fonte": "Brasil do Trecho",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQU2NGYU56WU0teHR1T25Uc3c3cnlnbzkxbFAyS21MQVdhazFJQUVxUFg4TzY3ZllGbEhoRjlmT3ZVUy12MDJQd18xSlljVmNsSmJTcXhEbGxEaXJGdVlSVHJQY2YtbjB4Uk5NdFZZX1pYUHM0cXBIel90QTFCWXBTcElUX3pGMGhfeTZMMTRlNTcxQUk?oc=5",
+   "data": "2026-12-09T08:00:00+00:00"
+  },
+  {
    "titulo": "Caminhoneiros Cobram Melhorias Após Tragédia em Rotatória Perigosa",
    "fonte": "MT em Foco",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeUEzN0g1ZjFEcVA5dm1XMEFzMkw4dGZULVNNdWV1cVhpTVF3dllLS285QUlIU1BKal9tR1FVdzFnX1FWRjlobUF1WXU4YTdnU0pfcEJKQ2c0WExHa0NsRkYwSHlRN01vcW1PRFRvRlhfRWd4U0R2aElhNkFiZERxbmN6dm04eGkyUzEwNFltQndrY2tjYWU2cmttV2hlTFE1NWhySW9RRk9fR0Qy?oc=5",
@@ -207,15 +219,15 @@
    "data": "2026-12-08T16:32:00+00:00"
   },
   {
-   "titulo": "Greve de caminhoneiros pode afetar o Porto de Santos por tempo indeterminado após categoria denunciar congestionamentos e condições precárias nas vias",
-   "fonte": "Gazeta de São Paulo",
-   "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOOTIwRjlzVWo5N3VPUnZydUtQalduZmZCby1tLTktSHZYQkhFa2xDalVpZFAwZ2thSURMeTN1NmNYTnR1UC04c3EzOFZjS1gwU2xUNm01ZW5BTG1nNnl4RVV1TFVoS3czNnhQY2g2X3lVSUk0TmFIRnRRa3FHc1BwVHRnV1c1OFR4eTRiR19RaFMxc2c5NDVoVjFldk00ZFZZUWhqODE2dWVVaXRHU1BZR05SZ1BnS1JXRzlKdGp0djgxVkV1LVNiM2h0QlhTOUFrS2pNLU81VjkyVzY2WEtTNWc0eFZXODhfQl9VLXFFMlVwZHNoTzN6UHF3ZkFjUmRzR05LbWVVZ2N4a3pvZW5KRjRTX2o?oc=5",
-   "data": "2026-12-08T08:00:00+00:00"
-  },
-  {
    "titulo": "Amigos e familiares de caminhoneiro que morreu na MS-382 protestam por mudanças em rotatória",
    "fonte": "G1",
    "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOYXdCcnllVXA1UGJySU1Jckgwd3RodGxOZTViWFdUcjU3YVVFMWZ1WGVmbGZDNFdzaThoMHJRZEdDZURqQ19CNTNhaXI5a2JLRU9iUHM3VENoUDRsN1V6QUNESHlaejU4RVh4dHhiRTRPd0pxM2FCaHJzWXF2YXFEVlp1MC1wX0h3SVdBemJvOU1qSTFCY1pkSU1BWlE3RWo4elZ0bTFmR3ZCNHRRSVFqUHR2eFNhQ19GNk8wc2RRVThtdmxBYVRMa3pzdFdVdWQwc1JHNUVIZlA4NjNsUWRCUnk3S1gxMjdPa2s5VWZzRHY3UdIBgAJBVV95cUxNQ1NYaW45X2h3c3JYV284bVdYd1ltLUdIYklRM1dZck5PMEk0b3R6N2pmYkFoNDJHOHE0U08zd3UxSjZpeW50S3RJSm9LYWtDYVhPSUNFbXk0eUZmUk11a2l3LS05SXdIdGJkUXZEXzk3XzRKUUdKdmpYZ09ZaHNYSXM1MzdTNnF0TFd2UGZzb20yWVlfNkQ4TDdFemVSZEdQZU44NWhIQThOT1hqNFRMWDBRRXhpdXhvNHBiOHRCSzBqanh4aFRyZG56MThfeWFpbE1oZzNMdGxlWDd4WjFQclhHeFNENElid09nQWQxMUk5WDE5cVV4cmgzM3hobjUt?oc=5",
+   "data": "2026-12-08T08:00:00+00:00"
+  },
+  {
+   "titulo": "Sebrae-RN Sala do Empreendedor de Extremoz conquista Selo Ouro por mais um ano",
+   "fonte": "NOVO Notícias",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZEpfbmtQd2dPa3NrX18wODI5ZGZMcXRrOXdGbUtObUlidmNQTWlyampGVEVxcUltenVMbThTYlpzcXpwRURNUEJ1T0ZlYmZ5bEdndmxYZkNPTWxjWVh3S3lBMEtlb0VKS3U2TnRDdGpHMURYRWl0Z3pDNkN5UThTWlVaZlA0bTBoOFJheU5CS29VNGFfR195bVQzLTNXZw?oc=5",
    "data": "2026-12-08T08:00:00+00:00"
   },
   {
@@ -225,9 +237,9 @@
    "data": "2026-12-08T08:00:00+00:00"
   },
   {
-   "titulo": "Sebrae-RN Sala do Empreendedor de Extremoz conquista Selo Ouro por mais um ano",
-   "fonte": "NOVO Notícias",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZEpfbmtQd2dPa3NrX18wODI5ZGZMcXRrOXdGbUtObUlidmNQTWlyampGVEVxcUltenVMbThTYlpzcXpwRURNUEJ1T0ZlYmZ5bEdndmxYZkNPTWxjWVh3S3lBMEtlb0VKS3U2TnRDdGpHMURYRWl0Z3pDNkN5UThTWlVaZlA0bTBoOFJheU5CS29VNGFfR195bVQzLTNXZw?oc=5",
+   "titulo": "Greve de caminhoneiros pode afetar o Porto de Santos por tempo indeterminado após categoria denunciar congestionamentos e condições precárias nas vias",
+   "fonte": "Gazeta de São Paulo",
+   "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOOTIwRjlzVWo5N3VPUnZydUtQalduZmZCby1tLTktSHZYQkhFa2xDalVpZFAwZ2thSURMeTN1NmNYTnR1UC04c3EzOFZjS1gwU2xUNm01ZW5BTG1nNnl4RVV1TFVoS3czNnhQY2g2X3lVSUk0TmFIRnRRa3FHc1BwVHRnV1c1OFR4eTRiR19RaFMxc2c5NDVoVjFldk00ZFZZUWhqODE2dWVVaXRHU1BZR05SZ1BnS1JXRzlKdGp0djgxVkV1LVNiM2h0QlhTOUFrS2pNLU81VjkyVzY2WEtTNWc0eFZXODhfQl9VLXFFMlVwZHNoTzN6UHF3ZkFjUmRzR05LbWVVZ2N4a3pvZW5KRjRTX2o?oc=5",
    "data": "2026-12-08T08:00:00+00:00"
   },
   {
@@ -246,12 +258,6 @@
    "titulo": "Caminhoneiros ameaçam paralisação devido a congestionamentos no acesso ao Porto de Santos",
    "fonte": "Santa Portal",
    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNUlRSSlZyaldTRmJMcjAwRkRWSlpDNGc1MG5oWlNHcFpwelZIUzdUSmcyMDluRDJKV0pXd29NS3c4UzNyOFk0d0ZyVTRvMERkRHlnT3pmeV9heFJEUlZxWFNpbkdyYkFLOUNoTGgtVzFoUUhqb2p5ekV6TFpMR0VRMzBYa0FmR05lb2FDcVZ1Q0ZuTjJaSzRSa2RPQ3B0V3phYU9uQ0NjeFhRZkpCd2labXBOTWlsa012UmF3eGdKcW5WZEJYeWNwQlhIM0VvV1E?oc=5",
-   "data": "2026-12-07T08:00:00+00:00"
-  },
-  {
-   "titulo": "Escala 5x2: Empresas devem cumprir a lei e manter conquistas, destaca CNTTL",
-   "fonte": "Confederação Nacional Dos Trabalhadores Em Transportes e Logística",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcGxhWW1VXzFaN01SdlZUc2haLVd5ZHFkZEktU05iR2JabWxBYkYxaTJRUW80bS1WTUY2dlZlWVprOVBMbUdfNl9ib0hHaVZYWGZfNVJYUnBUZlpNLXdILTBOZDlRTk8zdS1hb2JTR1I1QlZZdW9HMmdZbmJYdmg4RXk0QnpzdVNrcGlEdFZRMXdiam0xcFpMSDU2MngxbEludXlDVnlTenhsM2s1?oc=5",
    "data": "2026-12-07T08:00:00+00:00"
   },
   {
