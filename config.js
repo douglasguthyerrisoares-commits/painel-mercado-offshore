@@ -133,7 +133,7 @@ window.origemDo = (barco) => (/-\s*ROV\s*$/i.test(String(barco || "").trim()) ? 
 // destino: null     = sem rota (não entra no mapa)
 // ---------------------------------------------------------------------
 window.LOCAIS = [
-  { re: /BPORT/,                       destino: "acu",     confirmado: true,  nota: "Douglas, 30/11/2026" },
+  { re: /\bB[ _-]?PORT\b/,           destino: "acu",     confirmado: true,  nota: "Douglas, 30/11/2026 e 21/12/2026: B_Port fica no Açu" },
   { re: /DOME/,                        destino: "acu",     confirmado: true,  nota: "Douglas, 24/11/2026" },
   { re: /\bACU\b/,                     destino: "acu",     confirmado: true,  nota: "o texto diz Açu" },
   { re: /INTERMOOR/,                   destino: "acu",     confirmado: true,  nota: "Douglas, 30/11/2026" },
