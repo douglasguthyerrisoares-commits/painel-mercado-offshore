@@ -115,7 +115,7 @@ window.PONTOS = {
   // longe: true = destino fora do mapa (viagem de dias): aparece numa caixa no canto e fica fora da consulta de trânsito.
   // trajeto: true = quando há viagem programada, o mapa principal se afasta e desenha o trajeto origem → destino (pedido de Douglas, 30/11/2026: Niterói → Belém).
   belem:   { nome: "Belém (PA)",    lat: -1.4506,  lon: -48.4682, tipo: "destino", longe: true, trajeto: true, precisao: "aproximado (cidade)" },
-  fortaleza: { nome: "Fortaleza (CE)", lat: -3.7319, lon: -38.5267, tipo: "destino", longe: true, trajeto: true, precisao: "aproximado (cidade)" },
+  fortaleza: { nome: "Fortaleza (CE) – Porto do Mucuripe", lat: -3.7190, lon: -38.4750, tipo: "destino", longe: true, trajeto: true, precisao: "aproximado (Porto do Mucuripe)" },
   itajai:  { nome: "Itajaí (SC)",   lat: -26.9047, lon: -48.6553, tipo: "destino", longe: true, precisao: "aproximado (cidade): ponto SC/ITAJAI da Lead Time" },
   caju:    { nome: "Caju (RJ)",     lat: -22.8803, lon: -43.2215, tipo: "destino", precisao: "aproximado (bairro): ponto RJ/CAJU da Lead Time; TRIUNFO não tem endereço lá" },
 };
@@ -141,7 +141,7 @@ window.LOCAIS = [
   { re: /CPVV/,                        destino: "cpvv",    confirmado: true,  nota: "o texto diz CPVV" },
   { re: /IMBETIBA/,                    destino: "macae",   confirmado: true,  nota: "Douglas, 30/11/2026" },
   { re: /PMAC/,                        destino: "macae",   confirmado: true,  nota: "Douglas, 30/11/2026" },
-  { re: /FORTALEZA/,                  destino: "fortaleza", confirmado: true, nota: "o texto diz Fortaleza" },
+  { re: /FORTALEZA|MUCURIPE/,        destino: "fortaleza", confirmado: true, nota: "Douglas, 21/12/2026: Porto do Mucuripe (Fortaleza/CE)" },
   { re: /BELEM/,                       destino: "belem",   confirmado: true,  nota: "o texto diz Belém" },
   { re: /TRIUNFO/,                     destino: "caju",    confirmado: true,  nota: "Douglas, 30/11/2026: Caju - RJ (ponto aproximado do bairro)" },
   { re: /BAKER|BACS/,                  destino: "niteroi", confirmado: true,  nota: "Douglas, 24/11/2026" },
