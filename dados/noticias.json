@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-24T22:20:24Z",
+ "atualizado": "2026-12-24T22:46:01Z",
  "busca": "(greve OR paralisação OR paralisacao) (caminhoneiros OR \"transportadores autônomos\" OR CNTA OR Abrava OR CNTTL OR \"Sindicato dos caminhoneiros\") when:14d",
  "itens": [
   {
@@ -267,12 +267,6 @@
    "data": "2026-12-15T12:42:38+00:00"
   },
   {
-   "titulo": "Como contratar frete sem cair na multa da ANTT, segundo a TruckMe",
-   "fonte": "CorreioWeb",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPY25GcnJicXpZcXI1LWcwOG9rcnNxVVFmbXl0dmx1Rmc3Zm5BRFpuX0h6Z1gzcWE2OGFGb3FCSHBrUzNZM0VUc1luV1BCMkJwMHJOYXhiSU1FQ0lCVk9vYk4yWHpZVDJLdk1oU21PdWdkbDRyWUYtaVVEeGRkLUpsQlJsUERfWVItQktvYmVncTFaSDUxZGNBV3hIUlEybnBHcFdoWmRsTXV0ZDd5aDJnTFlpa0I4Y0lISU1nRW5SYlJGbVYxUWI4aGpIbzd4N2U3cWdz?oc=5",
-   "data": "2026-12-14T17:03:00+00:00"
-  },
-  {
    "titulo": "BR 101 terá academia, pista de corrida e churrasqueira para caminhoneiros no ES",
    "fonte": "A Gazeta",
    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSUZlZ21GbXdLODZDazd1SG9uUEFmUVRaOG1KalVpS2U1cUpQYURGcl91QjVjYkotakVYZERrSGVjTjJlUzZTVklMaTEyQ2doZ1lBYkdNVXp5aU00RjE1aHRuSTZWeElIZzRCQ19zQkJXQ2NUZm9DSlI5S2VNVzNsanZZck1kaEZxa0VMaWgzZXdaNjJrVHNfYnN0WnZCVkwyZ2U1MS01NXNWOWk5Wmp0VVdvalh1bjcyTlo3S0htMDNURFNSTUxqTXBST0FMQQ?oc=5",
@@ -297,12 +291,6 @@
    "data": "2026-12-12T08:00:00+00:00"
   },
   {
-   "titulo": "IMPOSTO Dívida de herança e doação tem 50% de desconto no RN; multas caem 99%",
-   "fonte": "NOVO Notícias",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQVZsZTVFTWtEbmpZS1pfZkVqYU9aenVCc1dMQWdBZjdZWmlNNUloVVp4S0o0R3p1Rk1oVkg0LXROWFNMeExmdXB3cWtKYVVFM0dWS1RmSGdoYmdhWFprNV83TE9tOHVrUHlsdngxbUd6Smp0X0o5NURScVM5UU95RUF2NktPck8xcEJOQUxldy1DUHhncUNrczVaQQ?oc=5",
-   "data": "2026-12-12T08:00:00+00:00"
-  },
-  {
    "titulo": "CULTURA Parada da Diversidade terá shows gratuitos na Ribeira neste sábado (12)",
    "fonte": "NOVO Notícias",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOV25vbDFHaEIxWTMycWk0WndySjVMWWJKQVlIMjNTcWZvRk9iZTcwc0RJMGhFV0dvVlJNLUpnSVRKb2YtS0xSQ09Jejl1Z2VfMkpReF9ROUNWQXlVRGJwZUJhRjhWQ0h0TWZHdEdOMzVpdkI3N0lNQTZmOFNIUVNvOGc4M2VsVjJqSnZZeHFwTENDMjRWeTVlM0RiZHBya0U?oc=5",
@@ -318,6 +306,12 @@
    "titulo": "DIPLOMAÇÃO Lula recebe diploma e promete fazer “o melhor governo da história deste país”; vídeo",
    "fonte": "NOVO Notícias",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOOHcwcTRYNmpKSTBrbUZ3VnNLXzE3aUdYX0Z1Mk9SZnpuYWliQ1pkY1B0anlqZjNXNzZVa2JkeFRhTzZiMmEtREIwek1CUWw3U3hKX1lsa1puOWQxNHlUdEdvaThMS293WkRENi1nUkRqM3dJQ0dBdXF4Y2pjeHRzLTZaMTUtXzQzbjZ5RXlLTjZlcGNxcGdFMnZPWlF4WjFWRkdQWDRIOEg1RmxIMFUw?oc=5",
+   "data": "2026-12-11T08:00:00+00:00"
+  },
+  {
+   "titulo": "Presente Ferreira Costa faz programação para a chegada do Papai Noel em Natal neste sábado (12)",
+   "fonte": "NOVO Notícias",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTGpMNGVZUVE3V2Uyb2dBa3ZZRDNpS1dVZUFBUWtRSGszMS1PN1E5dTJXTTJyVXpFUmNpc1haZVo4MXo3d1FTLS13eWtvYWZ5WWwyV3Z5aS1Nelk0RWhRWnlYVlJlZkFpSllUUFVyMlkzY2J4R3pfdkxxLWJFZE9vTF90TjNaeC1iMl9qX0Z6MjRpSVF0RVM1U3RoTHpVd25iNFQ4cHVLanNmQ1ZRbEJJQjV5TQ?oc=5",
    "data": "2026-12-11T08:00:00+00:00"
   },
   {
