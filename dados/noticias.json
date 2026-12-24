@@ -1,7 +1,13 @@
 {
- "atualizado": "2026-12-24T05:50:42Z",
+ "atualizado": "2026-12-24T06:20:23Z",
  "busca": "(greve OR paralisação OR paralisacao) (caminhoneiros OR \"transportadores autônomos\" OR CNTA OR Abrava OR CNTTL OR \"Sindicato dos caminhoneiros\") when:14d",
  "itens": [
+  {
+   "titulo": "Das margens da BR-365 ao Congresso, a trajetória de André Janones nas redes",
+   "fonte": "Metrópoles",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBXZlBGWkN6eURJdFhjM0Z5eW54aG9WWEhpUnpLY2t5ZVppRE9KR2ZXS1N4bk1jcHY5Z05PQ3liY3FOVXFtaUVJTE15TzN4Rkk3UUVEdDUtRlV2LU5UN1ZmXzhadWdlU2VF?oc=5",
+   "data": "2026-12-24T06:00:00+00:00"
+  },
   {
    "titulo": "Campanha Campanha Natal Invisível adia prazo para tentar ajudar pessoas em situação de rua. Ajude",
    "fonte": "NOVO Notícias",
@@ -36,7 +42,7 @@
    "titulo": "Quem é André Janones? A trajetória do fenômeno das redes sociais na política",
    "fonte": "Capital Política",
    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA5cHdEYjA0SldUU1lyTEppSVZwTnRiZ2lQcXVLbkx5aEVoVVFJS20xallxdkw3UzRjWUZKeF9hbERzTEVyOWtTZUlXUVVCNEJUYWpoRkFkSWp3cHY0bUY4MmtZdjc4SjB2U1RrTjJYTThadEg2RzFfY1liN1ZTZw?oc=5",
-   "data": "2026-12-23T06:11:37+00:00"
+   "data": "2026-12-23T06:11:00+00:00"
   },
   {
    "titulo": "Conheça a história de André Janones, convidado do próximo Metrópoles Talks",
@@ -145,6 +151,12 @@
    "fonte": "NOVO Notícias",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNM21YYUFIeHFsakpNZzdsa1VoVFV4dlk5QU5GZ1NfN01CMzVXZDFCMUFjSEVCR3gwVTRyN01GNDk4OUZ0UC1xMGNVbXVfd1JVZS1NNVdjR1pMMWdmN2ljWFZLYjctWTh5dUJkYUR3RDFXQzZuZEJhNWtQV2Z6ckdlbGh3OVZyQkdqaDRkaVJSOGVhZ29kbFFlUllUdXZwNUQ1R2kxNjBHV18?oc=5",
    "data": "2026-12-18T11:32:00+00:00"
+  },
+  {
+   "titulo": "Transporte público começa a operar com horários reduzidos",
+   "fonte": "jornalcidade.net.br",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQkRucDltXzh4RmozcnhSWFRJSDZONEJUc3ItQmxwSTJVOW9lSmZrTmt5NC1zS1JEcC1oUEZQWUhlMjZKNEZRdzh6NGxpb2gxQldNc0N4aVAyVk5lUWVzU3JNdlJDNERRU0F0My00X1JMa1NtNGh2MWtReW9qd3hPbno1dWFHRFdjenJIOV9tRC1pTVdzUWpnVFkxU1JkeF9NckE?oc=5",
+   "data": "2026-12-18T11:30:27+00:00"
   },
   {
    "titulo": "Durigan calcula gasto de R$ 60 bilhões com subsídios a combustíveis",
@@ -273,15 +285,15 @@
    "data": "2026-12-10T08:00:00+00:00"
   },
   {
-   "titulo": "Rio Grande do Norte acumula R$ 1,73 bilhão em despesas não pagas, alta de 21,1% em um ano",
-   "fonte": "Natal em Foco",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQNTBCSEF2VkUyYk9Zc3ZmSk5pQllVd3R4d1FiMWtsM2piX2RUY0tGLTIweFpRalpNSGZNa1hYcnJaVF9QelRNLXBwaFdVMmpBM1dYekdyMy1VdHVqR3I3bm9YcVRDekR6QWFqb3BwQUFmQWkwbkpyUXJlemVJNmdpRDJQSEpPQ3J4VHNvaks5QnJrWkhnN0hRb3hldUxCVDkwSjBLa3czRm43enJTN1N5ZVZVWjlhMHg2SW9Da0xDS1JYaXJkeFE?oc=5",
-   "data": "2026-12-10T08:00:00+00:00"
-  },
-  {
    "titulo": "Ponto de Parada e Descanso na BR-040, Carandaí, recebe cerca",
    "fonte": "Vertentes das Gerais",
    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOVnlCZ0hWZXdPZGNNTXVlakpHTW1mc3ZuX3dJenItbXBnZktUei1ZWm1DcEY4eG1EMHVPa2N4X0tDbG9VTXFuMkFGMXhWTWVRUTcxeVYtWWJqWXVqUWpCSWN3R09hbUNDVm0xaHVvLWtrU3Q5VlVCaWpBMFdKenNYdXpoS1poSFZ0enVKcVVpd3dZaDFibGp1dlBubUtFRjhBWmJ4TTVCYk9vd2pWWnZNWkZ3SW0yZElDNTZwcjRpbEgteGJNbGw2b1pVRHBTT3J1a1N5NjBBdVBKQnpIc3N1WTVhN0NmZw?oc=5",
+   "data": "2026-12-10T08:00:00+00:00"
+  },
+  {
+   "titulo": "Rio Grande do Norte acumula R$ 1,73 bilhão em despesas não pagas, alta de 21,1% em um ano",
+   "fonte": "Natal em Foco",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQNTBCSEF2VkUyYk9Zc3ZmSk5pQllVd3R4d1FiMWtsM2piX2RUY0tGLTIweFpRalpNSGZNa1hYcnJaVF9QelRNLXBwaFdVMmpBM1dYekdyMy1VdHVqR3I3bm9YcVRDekR6QWFqb3BwQUFmQWkwbkpyUXJlemVJNmdpRDJQSEpPQ3J4VHNvaks5QnJrWkhnN0hRb3hldUxCVDkwSjBLa3czRm43enJTN1N5ZVZVWjlhMHg2SW9Da0xDS1JYaXJkeFE?oc=5",
    "data": "2026-12-10T08:00:00+00:00"
   }
  ]
