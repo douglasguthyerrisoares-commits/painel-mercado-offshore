@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-24T02:20:25Z",
+ "atualizado": "2026-12-24T02:27:36Z",
  "busca": "(greve OR paralisação OR paralisacao) (caminhoneiros OR \"transportadores autônomos\" OR CNTA OR Abrava OR CNTTL OR \"Sindicato dos caminhoneiros\") when:14d",
  "itens": [
   {
@@ -154,6 +154,12 @@
   },
   {
    "titulo": "Durigan calcula gasto de R$ 60 bilhões com subsídios a combustíveis",
+   "fonte": "PAIPEE -",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOa2J4YmRNNnF5NUFvczZraG9qcHB6MXlod3FKWDBZejkzUXdIMC1XMGhQZGJCSXBHWHNlZG9DZ1lwcTVIU2ZfUWE2cXloWEhmTU5idmVuTDlteGtYOTBHRU9UWF9Fb0lLY3piWS1EVEZpcHJYUGVyWEYzNTJybG9TNk14RFRBeElmRllWTzhHTXkxMXBoV19nZ3RVSXFscXJma3c?oc=5",
+   "data": "2026-12-17T19:09:19+00:00"
+  },
+  {
+   "titulo": "Durigan calcula gasto de R$ 60 bilhões com subsídios a combustíveis",
    "fonte": "BossaNews Brasil",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTlNGOXRGQmRUYjdQNVZPbjVMNWgyQUduRUpob3VZQzE0WkJqSFNoNF9rVEIzc1R5SkdKajRIcEZoNE1YQko1SExkZVhVTFVXMVgwZS1iUlhHTzM4dEZWdFMwWEoxd1NpV2RRYUk4cjVzdnRkWnhFdlFxLTJfUjJkWjBjVjBDaUcxdS1Yd2tYRjVDU1dMbWVn?oc=5",
    "data": "2026-12-17T19:05:25+00:00"
@@ -273,6 +279,12 @@
    "data": "2026-12-11T02:39:40+00:00"
   },
   {
+   "titulo": "Rio Grande do Norte acumula R$ 1,73 bilhão em despesas não pagas, alta de 21,1% em um ano",
+   "fonte": "Natal em Foco",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQNTBCSEF2VkUyYk9Zc3ZmSk5pQllVd3R4d1FiMWtsM2piX2RUY0tGLTIweFpRalpNSGZNa1hYcnJaVF9QelRNLXBwaFdVMmpBM1dYekdyMy1VdHVqR3I3bm9YcVRDekR6QWFqb3BwQUFmQWkwbkpyUXJlemVJNmdpRDJQSEpPQ3J4VHNvaks5QnJrWkhnN0hRb3hldUxCVDkwSjBLa3czRm43enJTN1N5ZVZVWjlhMHg2SW9Da0xDS1JYaXJkeFE?oc=5",
+   "data": "2026-12-10T08:00:00+00:00"
+  },
+  {
    "titulo": "OPERAÇÃO PF faz operação contra grupo criminoso no RN e RJ e bloqueia R$ 2,45 milhões",
    "fonte": "NOVO Notícias",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMVc4NTg4dmwxZ285X3pZX1FicWViRHV1djFwcWlvOFVzQzh4MkEtWGQxOW9kTEZCbUVwVlA4UVVJWllYclZmbXNBUF9BTUZDb2UyMzJMQ1B5UmFhRHZ5MG1JcWlYTTZDYkdOcTl4WjlpNkFVN09PdG15Qkd5VFdldXlZSm9iOUpGY1JWNmRRYlNrOWY0YU5lTVlxSkZtMjlPUm1lQU9B?oc=5",
@@ -282,12 +294,6 @@
    "titulo": "Ponto de Parada e Descanso na BR-040, Carandaí, recebe cerca",
    "fonte": "Vertentes das Gerais",
    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOVnlCZ0hWZXdPZGNNTXVlakpHTW1mc3ZuX3dJenItbXBnZktUei1ZWm1DcEY4eG1EMHVPa2N4X0tDbG9VTXFuMkFGMXhWTWVRUTcxeVYtWWJqWXVqUWpCSWN3R09hbUNDVm0xaHVvLWtrU3Q5VlVCaWpBMFdKenNYdXpoS1poSFZ0enVKcVVpd3dZaDFibGp1dlBubUtFRjhBWmJ4TTVCYk9vd2pWWnZNWkZ3SW0yZElDNTZwcjRpbEgteGJNbGw2b1pVRHBTT3J1a1N5NjBBdVBKQnpIc3N1WTVhN0NmZw?oc=5",
-   "data": "2026-12-10T08:00:00+00:00"
-  },
-  {
-   "titulo": "Rio Grande do Norte acumula R$ 1,73 bilhão em despesas não pagas, alta de 21,1% em um ano",
-   "fonte": "Natal em Foco",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQNTBCSEF2VkUyYk9Zc3ZmSk5pQllVd3R4d1FiMWtsM2piX2RUY0tGLTIweFpRalpNSGZNa1hYcnJaVF9QelRNLXBwaFdVMmpBM1dYekdyMy1VdHVqR3I3bm9YcVRDekR6QWFqb3BwQUFmQWkwbkpyUXJlemVJNmdpRDJQSEpPQ3J4VHNvaks5QnJrWkhnN0hRb3hldUxCVDkwSjBLa3czRm43enJTN1N5ZVZVWjlhMHg2SW9Da0xDS1JYaXJkeFE?oc=5",
    "data": "2026-12-10T08:00:00+00:00"
   }
  ]
