@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-25T03:50:38Z",
+ "atualizado": "2026-12-25T04:20:23Z",
  "busca": "(greve OR paralisação OR paralisacao) (caminhoneiros OR \"transportadores autônomos\" OR CNTA OR Abrava OR CNTTL OR \"Sindicato dos caminhoneiros\") when:14d",
  "itens": [
   {
@@ -279,6 +279,12 @@
    "data": "2026-12-15T12:42:38+00:00"
   },
   {
+   "titulo": "Como contratar frete sem cair na multa da ANTT, segundo a TruckMe",
+   "fonte": "CorreioWeb",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPY25GcnJicXpZcXI1LWcwOG9rcnNxVVFmbXl0dmx1Rmc3Zm5BRFpuX0h6Z1gzcWE2OGFGb3FCSHBrUzNZM0VUc1luV1BCMkJwMHJOYXhiSU1FQ0lCVk9vYk4yWHpZVDJLdk1oU21PdWdkbDRyWUYtaVVEeGRkLUpsQlJsUERfWVItQktvYmVncTFaSDUxZGNBV3hIUlEybnBHcFdoWmRsTXV0ZDd5aDJnTFlpa0I4Y0lISU1nRW5SYlJGbVYxUWI4aGpIbzd4N2U3cWdz?oc=5",
+   "data": "2026-12-14T17:03:00+00:00"
+  },
+  {
    "titulo": "BR 101 terá academia, pista de corrida e churrasqueira para caminhoneiros no ES",
    "fonte": "A Gazeta",
    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSUZlZ21GbXdLODZDazd1SG9uUEFmUVRaOG1KalVpS2U1cUpQYURGcl91QjVjYkotakVYZERrSGVjTjJlUzZTVklMaTEyQ2doZ1lBYkdNVXp5aU00RjE1aHRuSTZWeElIZzRCQ19zQkJXQ2NUZm9DSlI5S2VNVzNsanZZck1kaEZxa0VMaWgzZXdaNjJrVHNfYnN0WnZCVkwyZ2U1MS01NXNWOWk5Wmp0VVdvalh1bjcyTlo3S0htMDNURFNSTUxqTXBST0FMQQ?oc=5",
@@ -309,15 +315,15 @@
    "data": "2026-12-12T08:00:00+00:00"
   },
   {
-   "titulo": "CULTURA Parada da Diversidade terá shows gratuitos na Ribeira neste sábado (12)",
-   "fonte": "NOVO Notícias",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOV25vbDFHaEIxWTMycWk0WndySjVMWWJKQVlIMjNTcWZvRk9iZTcwc0RJMGhFV0dvVlJNLUpnSVRKb2YtS0xSQ09Jejl1Z2VfMkpReF9ROUNWQXlVRGJwZUJhRjhWQ0h0TWZHdEdOMzVpdkI3N0lNQTZmOFNIUVNvOGc4M2VsVjJqSnZZeHFwTENDMjRWeTVlM0RiZHBya0U?oc=5",
-   "data": "2026-12-11T15:45:00+00:00"
-  },
-  {
    "titulo": "Rodoviários do Espírito Santo encerram greve e garantem manutenção de direitos",
    "fonte": "Confederação Nacional Dos Trabalhadores Em Transportes e Logística",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVzVaSXhOSjdBQ1RQWFlRSkotZUN2czNWcUpxcGMzVm1Md20yZnV6bjJGc2hjbE95YlNvYXR0ZktPQVJLejQ3ZUJPbDVQUVVCelBGTGlpcFBOUjJsQm5NME90c19tZlRQQWdQSGNZNFNZbnpOZHNCcVV3eTdVWEpoVzVON1p0ZkFJdmU5VVM4d1JNUWZvcW1TR0J6Q1RQNVQybnJ2aUhhQV9wRDRSem1Cd1Rn?oc=5",
+   "data": "2026-12-11T08:00:00+00:00"
+  },
+  {
+   "titulo": "CULTURA Parada da Diversidade terá shows gratuitos na Ribeira neste sábado (12)",
+   "fonte": "NOVO Notícias",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOV25vbDFHaEIxWTMycWk0WndySjVMWWJKQVlIMjNTcWZvRk9iZTcwc0RJMGhFV0dvVlJNLUpnSVRKb2YtS0xSQ09Jejl1Z2VfMkpReF9ROUNWQXlVRGJwZUJhRjhWQ0h0TWZHdEdOMzVpdkI3N0lNQTZmOFNIUVNvOGc4M2VsVjJqSnZZeHFwTENDMjRWeTVlM0RiZHBya0U?oc=5",
    "data": "2026-12-11T08:00:00+00:00"
   },
   {
@@ -336,6 +342,12 @@
    "titulo": "Dinheiro na mão Prefeitura do Natal antecipa pagamento do 13º salário pelo segundo ano consecutivo",
    "fonte": "NOVO Notícias",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZ0dPVnFTUDJYR3NUQzdlWTZTVzVvcmgzd09VSzJITElnNGZtc1NNa0p4MGd4OUtNYm96ZDlWR2JqZ2JKZ3I5NVBTYV8wZV8zSUM1NnladEZmbjFPRDVsYVE2QjVlZEtlbEZvalp5b21xYlZDVEhvbkRmREp5LW04OUFlRk1jV2Y3U0Z0RVZiTDd5MlkxeHp5QkNmWE85eWdfbG1LQlVWOE5Pd1BDWVc5UQ?oc=5",
+   "data": "2026-12-11T08:00:00+00:00"
+  },
+  {
+   "titulo": "Presente Ferreira Costa faz programação para a chegada do Papai Noel em Natal neste sábado (12)",
+   "fonte": "NOVO Notícias",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTGpMNGVZUVE3V2Uyb2dBa3ZZRDNpS1dVZUFBUWtRSGszMS1PN1E5dTJXTTJyVXpFUmNpc1haZVo4MXo3d1FTLS13eWtvYWZ5WWwyV3Z5aS1Nelk0RWhRWnlYVlJlZkFpSllUUFVyMlkzY2J4R3pfdkxxLWJFZE9vTF90TjNaeC1iMl9qX0Z6MjRpSVF0RVM1U3RoTHpVd25iNFQ4cHVLanNmQ1ZRbEJJQjV5TQ?oc=5",
    "data": "2026-12-11T08:00:00+00:00"
   },
   {
