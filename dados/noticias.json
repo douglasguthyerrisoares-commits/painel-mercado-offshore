@@ -1,7 +1,13 @@
 {
- "atualizado": "2026-12-25T15:50:36Z",
+ "atualizado": "2026-12-25T16:20:26Z",
  "busca": "(greve OR paralisação OR paralisacao) (caminhoneiros OR \"transportadores autônomos\" OR CNTA OR Abrava OR CNTTL OR \"Sindicato dos caminhoneiros\") when:14d",
  "itens": [
+  {
+   "titulo": "Brasil: redes sociais superam a televisão como principal fonte de informação política",
+   "fonte": "Prensa Mercosur",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPaENWRHV3Z2ZwREV4S2tLREtRT1Z4SGV4YU5FVXdUSW1VRUYzaUJSWHkzR2V6UnEyX19WVURlQkhYcjNCLW5wdDVybEM3b0dua1hrN2Rhb3JtdUNndUpjc3pvSU5UX2NPWG9uNWRGRFhOZWptSmdRZXF0VDROUmYzRXJPMTRVX2I5Z0VOcDZTS2tIclpLMll4bDZBMEFFcUk1YUU2anlfb1dfdm5oUDZiR1pPNkFJX1pqcTlVVGt2UG4?oc=5",
+   "data": "2026-12-25T15:54:41+00:00"
+  },
   {
    "titulo": "PRF reforça fiscalização em rodovias federais do Rio durante feriado de Natal",
    "fonte": "ItabiraNet",
@@ -37,6 +43,12 @@
    "fonte": "NOVO Notícias",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZURSeWozLU1QRGN2RmtlM0xzSEota3NLaHBOMFotamF2UGxXUGQwekd5Si01TlBFSmNtTVliaUxYYmkwZUxEQk44c3c3V280RkdjU0c5VGJuc19qbl9oendGY0VKRUZvX2FHcnlrdjU3NUJlUDZqWVppcG04emdLcVptZl9fUjhfWkFuVzNSU3pBZw?oc=5",
    "data": "2026-12-24T22:00:00+00:00"
+  },
+  {
+   "titulo": "Conheça a história de André Janones, convidado do próximo Metrópoles Talks",
+   "fonte": "Metrópoles",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBQQ3E2WTRveVV1cnU2ckFfU28wbnZ2Y25WTllWeVhjRkdCejBHMG1PcTVFdUotMFk4TDdibmxoXzZhaWVnTWhURi1PQmdtamlyRm56cnJyQU5DM3NuakZIMkF0Z19kSm9TME1tU2oyaw?oc=5",
+   "data": "2026-12-24T13:59:00+00:00"
   },
   {
    "titulo": "JUSTIÇA Lula assina indulto de Natal e barra benefício para condenados pelo 8 de Janeiro e facções",
@@ -109,12 +121,6 @@
    "fonte": "Capital Política",
    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA5cHdEYjA0SldUU1lyTEppSVZwTnRiZ2lQcXVLbkx5aEVoVVFJS20xallxdkw3UzRjWUZKeF9hbERzTEVyOWtTZUlXUVVCNEJUYWpoRkFkSWp3cHY0bUY4MmtZdjc4SjB2U1RrTjJYTThadEg2RzFfY1liN1ZTZw?oc=5",
    "data": "2026-12-23T06:11:00+00:00"
-  },
-  {
-   "titulo": "Conheça a história de André Janones, convidado do próximo Metrópoles Talks",
-   "fonte": "Metrópoles",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBQQ3E2WTRveVV1cnU2ckFfU28wbnZ2Y25WTllWeVhjRkdCejBHMG1PcTVFdUotMFk4TDdibmxoXzZhaWVnTWhURi1PQmdtamlyRm56cnJyQU5DM3NuakZIMkF0Z19kSm9TME1tU2oyaw?oc=5",
-   "data": "2026-12-23T06:00:00+00:00"
   },
   {
    "titulo": "Caminhoneiros paralisam transporte agrícola e cobram pagamentos do governo Clécio Luís",
