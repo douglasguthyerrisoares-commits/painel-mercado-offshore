@@ -1,7 +1,13 @@
 {
- "atualizado": "2026-12-26T19:20:24Z",
+ "atualizado": "2026-12-26T19:50:26Z",
  "busca": "(greve OR paralisação OR paralisacao) (caminhoneiros OR \"transportadores autônomos\" OR CNTA OR Abrava OR CNTTL OR \"Sindicato dos caminhoneiros\") when:14d",
  "itens": [
+  {
+   "titulo": "Um caminhoneiro dorme na cabine enquanto o colega dirige, mas as horas de sono ficam fora da conta da próxima parada",
+   "fonte": "Crusoé",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5QZWF1Q3czOTMxU0Zab2ZTdGhFN05FTkxVTzFxLS0taXlORHM2UXB2UWg1THVtaGxqeWRNRTAtc29zOG5LNVNRTWtialF1NU9CR3FMU21VZFVfREplWFd4WDY4cl8xclEtMGNxNGNLQmlUQQ?oc=5",
+   "data": "2026-12-26T18:55:00+00:00"
+  },
   {
    "titulo": "Brasil: redes sociais superam a televisão como principal fonte de informação política",
    "fonte": "Prensa Mercosur",
@@ -49,12 +55,6 @@
    "fonte": "NOVO Notícias",
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPX3VZdVhhUl80d0dJVmlIUnlsR0I3UmpKWG9xbXh0bVV4S3RHLXZfNlBTVk91UFN6bVBuVEhkNDBycEIzMHFSZE5jdlZFbEQ5TjdpRVgyX2JnTkZ3VWwyMlJqeENFZjRhcTBnZmdJeTQ0UmdrX19CZVZSaldwQTBoenFqTUN4YUpUTmRCM2IyMzBOS3ZiWkFxcHNfVWhUamZLamMwVnhpcXVQdFVGcVR2MDQ3SzVLWUFDdUkw?oc=5",
    "data": "2026-12-24T13:39:00+00:00"
-  },
-  {
-   "titulo": "SEGURANÇA Operação faz revista em cadeia de Ceará-Mirim e não encontra irregularidades",
-   "fonte": "NOVO Notícias",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWkctU0w4NG85aW5CYUxoMU1Bd2Mydlk4MVp5cXBUaVN6WlpDdnZHdmp1OTV5dUNGbmQ3MjJCR1ZONF81RzItZTd5TnpXWGYyWFlETHgxSnFuNVZ5VXhPRzcwS0IyU2J4bnFCblA1U1k2QjdBM0NwaEE2OVk0WTd4REpIakh2UHdsbTZaRExDazhqSmpmRkZBR2dXMzJ5aUp1SmNicXE5MWo?oc=5",
-   "data": "2026-12-24T13:11:00+00:00"
   },
   {
    "titulo": "INVESTIMENTO Bombeiros do RN recebem 15 novas viaturas e centro de saúde com investimento de R$ 12,7 milhões",
@@ -109,6 +109,18 @@
    "fonte": "NOVO Notícias",
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPV3RJRGV5TkdFOFdsd0JucS1hOXVObUVvUHRPWUlmd1haZjZFcDFHM1MzV1ExZ3R0QVRPSUotRndRZVBSa1dnOTJqUHRoT0hYNTZBd1l3RXdTdm5yWGNwTkxJWXNQU2ZFbDh1T2ZoWVpPMlBWOFFuWWlSWGIwSFFpcHhuT3pwd0ExQU5BUWZRbWM4TkhndVVwQ1RrZlNnSFNncXZvLTB0Nlo5aTJ5Sk9sOXZPOHlibGFzaXg4UVl5Y3F5Zw?oc=5",
    "data": "2026-12-23T19:06:00+00:00"
+  },
+  {
+   "titulo": "Segurança Planalto afirma que segurança para a posse de Lula está garantida. Entenda",
+   "fonte": "NOVO Notícias",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcFBxZlZ6SFFCNkR1NXFrblZxMmlycFg0bHJNY2pDNmNzV3g5a01QX2pPUENaRTd3ZG1KMmJMbk1TdnRqWXRTczh1Z202QTE1azJGSmdTUy1vTFFCaFpsOUJLOTFwQ0NFT3A0YkNXbkxNSFdtd2dOc3hrbVFhSHlDMkJwMjRyeGwtempTTHlubnlRcUxGeVFfNE80Sjh1UTlvY2hWQQ?oc=5",
+   "data": "2026-12-23T19:00:00+00:00"
+  },
+  {
+   "titulo": "PRF inicia Operação Natal com foco em viagens seguras e fiscalização",
+   "fonte": "ItabiraNet",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOM1g2VEFublc0c3dzVER5QkZleUNyMU5PeEdwMFBLdjM1TnRoX1dVWE12b1NubXoydXVhZ05seXdwalV1QUlyN2NiRjhMbl9mZmZ6X0lyV2xNNngzQlloMG9uLThzOFFyM3FIdXJDV19COFdncHpXcE1xeXdzSXk1SEd0RzA4Z184Ym9fVFdpemQweFc5TkE4T2tQOA?oc=5",
+   "data": "2026-12-23T17:01:08+00:00"
   },
   {
    "titulo": "André Janones debate impacto das redes sociais nas eleições no Metrópoles Talks",
@@ -247,6 +259,12 @@
    "fonte": "NOVO Notícias",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWC1Jb0Q4R0ZTUGdZT1FjTDBBeVRUUW16OElZblpDa2ZWUG05UG9WT2ROaEwzNkZKQnBBMVFUNy15a0t5d0hqXzlCN3hjc0hzTGllUV9BVjdBeU5FWFZ6ck5sUTgzcmxzbk1OeEpIQkl6Ym1PdkFId1ZJOW1jMXZqS3FHeVFLMWd4ZGJRbDd2QzFrazkwUU04bHp1NFVxdXhqaW9pSGlpeVVxN0I0SlE?oc=5",
    "data": "2026-12-18T13:12:00+00:00"
+  },
+  {
+   "titulo": "INVESTIGAÇÃO PF cumpre novo mandado em Natal em investigação sobre crime organizado no RN",
+   "fonte": "NOVO Notícias",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNM21YYUFIeHFsakpNZzdsa1VoVFV4dlk5QU5GZ1NfN01CMzVXZDFCMUFjSEVCR3gwVTRyN01GNDk4OUZ0UC1xMGNVbXVfd1JVZS1NNVdjR1pMMWdmN2ljWFZLYjctWTh5dUJkYUR3RDFXQzZuZEJhNWtQV2Z6ckdlbGh3OVZyQkdqaDRkaVJSOGVhZ29kbFFlUllUdXZwNUQ1R2kxNjBHV18?oc=5",
+   "data": "2026-12-18T11:32:00+00:00"
   },
   {
    "titulo": "Pesquisa aponta baixa presença de jovens entre caminhoneiros",
