@@ -3,17 +3,9 @@
  "url": "https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/precos/precos-revenda-e-de-distribuicao-combustiveis/shlp/semanal/semanal-estados-desde-2013.xlsx",
  "estado": "RIO DE JANEIRO",
  "produto": "OLEO DIESEL S10",
- "buscado": "2026-12-29T11:20:48Z",
- "quando": 1798543248.3543432,
+ "buscado": "2026-12-29T17:50:49Z",
+ "quando": 1798566649.532427,
  "serie": [
-  {
-   "inicio": "2025-10-26",
-   "fim": "2025-11-01",
-   "preco": 6.13,
-   "postos": 209,
-   "min": 5.57,
-   "max": 7.39
-  },
   {
    "inicio": "2025-11-02",
    "fim": "2025-11-08",
@@ -485,6 +477,14 @@
    "postos": 183,
    "min": 6.49,
    "max": 7.99
+  },
+  {
+   "inicio": "2026-12-20",
+   "fim": "2026-12-26",
+   "preco": 7.15,
+   "postos": 193,
+   "min": 6.44,
+   "max": 8.19
   }
  ]
 }
