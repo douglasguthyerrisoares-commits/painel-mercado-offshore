@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-30T23:50:25Z",
+ "atualizado": "2026-12-30T23:56:53Z",
  "busca": "(greve OR paralisação OR paralisacao) (caminhoneiros OR \"transportadores autônomos\" OR CNTA OR Abrava OR CNTTL OR \"Sindicato dos caminhoneiros\") when:14d",
  "itens": [
   {
@@ -87,28 +87,10 @@
    "data": "2026-12-28T16:04:23+00:00"
   },
   {
-   "titulo": "Documentário de Bruno Barreto sobre governo Temer estreia no UOL Play",
-   "fonte": "UOL Economia",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTjdKU0RvOXZteElSMmJ5ZXg3NUo0SWlZSURXbVNXYWNpS2UyRWpUSnRvTnIteGRES1RrQjlpZl94anNGM3BNWUhRYWVZQTZ2SklRd1NGZDdBMkZacVdDanBlODdac2FYRDN4bUxwWUJEcWswVTk4WXNiOWlLVDlESVpDZDF2LTJ6NzIySVZRUUhYd3laSFMwLU1hN2FmR1dpU05kOUxlV3ZFclFLMS10OUVoLTAwbXpscHJ3LV9wemVLeTkwZFJnSw?oc=5",
-   "data": "2026-12-28T11:34:19+00:00"
-  },
-  {
-   "titulo": "Alexandre de Moraes determina o imediato desbloqueio de rodovias",
-   "fonte": "Diário da Guanabara",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMC1mc2N2clltb1VETXFEZGtWeHFvZ3RSblUtQ01STTh2aGNzMWw1dk9iNjZDS1FCRzRvODhhQ2ZraFJDc1FYMnN6N2xzTFdkSnV4ajFDNElyYTQ2Rk9zcElsdnl2eWprWlRQUmQ2SHpnY21xV3F5MTYtdHNpSDRWNU5VUmdNMG5QSTF4ZVVBbTBKN0ZfSzRz?oc=5",
-   "data": "2026-12-28T06:40:39+00:00"
-  },
-  {
    "titulo": "O que a Folha pensa: Chile alivia austeridade em meio a crise",
    "fonte": "Folha de S.Paulo",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOeldrby1fc0FCZjJWOFJmLWptSGlheU8wYmxGSl9nUnZMVGN1TTNtUkg3b2Fqckd5aXZ5OWVCaG1VWFlOUGNNdG9YUm1WWGFmRWk0MVZ4Qk9TMnVQVUZJYU5zTjJ0Zk5iUS1NbVB1V0tmYkhic2g2ZGNjMTZQSjQzaEZzdkpNR0tjUmltZEtIV3J6SmNSOTFB?oc=5",
    "data": "2026-12-28T01:00:00+00:00"
-  },
-  {
-   "titulo": "Governo de SC soma quase R$ 20 bilhões de investimentos em quatro anos, cerca do dobro do recorde anterior",
-   "fonte": "NSC Total",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNT2ZCZzA1ei1UYnJpSkZUbWtWMklmYzRHLW5wSUM0N21Wc1phS3U3SlROdG5UWm9ITXYteTlVQWdOUkFYa3BrWWRtU2h5bm5ad1ZtTjVZTlRIWHlodjV5N2JZaDktU2pFcExvZEJ2Y05VbU1fZERGZkZJVjEzY243LW9odndsODdHTy1KUU0zR3pYdElPSXd0S0NxSF9aMW5sWGJJTWFWbEhWc1otM0NuV2Mzc09qR2J4bTZEajd5SjRiQnBNMzhhNnJ0dlBLMTVjZmJGV0llVWNzOFJCYlhZblU1dXFqUHdyaGpDQ25R?oc=5",
-   "data": "2026-12-27T15:10:32+00:00"
   },
   {
    "titulo": "Lubrax+ estreia na rodovia e disputa a parada do caminhoneiro",
@@ -213,6 +195,12 @@
    "data": "2026-12-22T16:51:00+00:00"
   },
   {
+   "titulo": "Informe Publicitário Caderno especial Governo do RN – 21 de dezembro de 2026",
+   "fonte": "NOVO Notícias",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNemxXamthSlMzbGlxTEFNT1l0bk9na3c1dkRsaENIYU11LVM3Q0dZV0dHQUhNaEliN2NiZFNjcTdXb1RLUG4tYkJzV1JCR3BMUnVwZXotcVhlOTJOSmtKU0dCTVl1cmVGVUF3b21qN3FkUUtGdkE2M1NrVkJldXVuQnRsVS1uN3lIckE?oc=5",
+   "data": "2026-12-22T16:41:00+00:00"
+  },
+  {
    "titulo": "Edição Edição NOVO Notícias Impresso #288 – 22 de dezembro de 2026",
    "fonte": "NOVO Notícias",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOV1JnaThQcWxmUzZCc0hYclF3VzN0NTV3Y0xMODJlTGdiUmpoUG1iZ3IxZVZ2dE9QUXhLTDFqZFFhX0c3TjJOZGN1N3lpeUpLVlhHcE5HbVZVSTR3MnFFMUlHa0xfZ2ZBMk9LeHN3dEk1c0ZELTYzVF90QzZhaldjSGR3d0JzQVFLamdyRVJ3?oc=5",
@@ -253,6 +241,12 @@
    "fonte": "Metrópoles",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBWX09iYzdLQUcyY0Z3ZmxfdHlGanpVREJIRGpjRXB0WGREVldmYTV5OE1DVmE4MldLZkdBczRiX0tXNGp3TU9EWldqTTBNX2pwUXl1aWthUVpYWHRtYjJvbGs3a0tSd2kyMk43NGZQay1PMnpLM3VfOHJlNmtJYjA?oc=5",
    "data": "2026-12-22T08:00:00+00:00"
+  },
+  {
+   "titulo": "AtlasIntel aponta Lucas Ribeiro entre os cinco governadores mais aprovados do país",
+   "fonte": "Paraíba Dia a Dia",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVWRXTDhZSy04S1VLMWFNcUwzSjNfOU53azlwbG5nQlBoWmtsUmNiUmtDVzhVa0ZXSHk1UFcwZTN4dWx1ZUU0Sl9OYmhGU0pISkRoOXl3eFFsZWtHV0RNbllRN0FaVzNhbTBUanZkOU5aSEtjMjBxb1ZUbFQzdnRCdlFuNzc5TDhlOEFlV1Y0U3c3REtTdzZmNFdxanhBQXQtakpKNU52ZXBUbkJDaVpfMmdQZw?oc=5",
+   "data": "2026-12-22T04:42:43+00:00"
   },
   {
    "titulo": "Alerta Sesc e Senac devem perder R$ 589 milhões e reduzir serviços em 664 unidades no país",
