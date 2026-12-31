@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-31T00:50:22Z",
+ "atualizado": "2026-12-31T01:20:24Z",
  "busca": "(greve OR paralisação OR paralisacao) (caminhoneiros OR \"transportadores autônomos\" OR CNTA OR Abrava OR CNTTL OR \"Sindicato dos caminhoneiros\") when:14d",
  "itens": [
   {
@@ -87,6 +87,12 @@
    "data": "2026-12-28T16:04:23+00:00"
   },
   {
+   "titulo": "Documentário de Bruno Barreto sobre governo Temer estreia no UOL Play",
+   "fonte": "UOL Economia",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTjdKU0RvOXZteElSMmJ5ZXg3NUo0SWlZSURXbVNXYWNpS2UyRWpUSnRvTnIteGRES1RrQjlpZl94anNGM3BNWUhRYWVZQTZ2SklRd1NGZDdBMkZacVdDanBlODdac2FYRDN4bUxwWUJEcWswVTk4WXNiOWlLVDlESVpDZDF2LTJ6NzIySVZRUUhYd3laSFMwLU1hN2FmR1dpU05kOUxlV3ZFclFLMS10OUVoLTAwbXpscHJ3LV9wemVLeTkwZFJnSw?oc=5",
+   "data": "2026-12-28T11:34:19+00:00"
+  },
+  {
    "titulo": "Alexandre de Moraes determina o imediato desbloqueio de rodovias",
    "fonte": "Diário da Guanabara",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMC1mc2N2clltb1VETXFEZGtWeHFvZ3RSblUtQ01STTh2aGNzMWw1dk9iNjZDS1FCRzRvODhhQ2ZraFJDc1FYMnN6N2xzTFdkSnV4ajFDNElyYTQ2Rk9zcElsdnl2eWprWlRQUmQ2SHpnY21xV3F5MTYtdHNpSDRWNU5VUmdNMG5QSTF4ZVVBbTBKN0ZfSzRz?oc=5",
@@ -121,6 +127,12 @@
    "fonte": "Metrópoles",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBibV8xcnlvNEtpXzkxOUFkUkE2N2tEaXJJVFpFS3ItX1FoekxnSlN4Nnp5bGtQWmJGdFJ3cjBVM21CTXVkX2dVb1dyWVg0ZHh2UUVraEZuZ1hrUnFmMXI1RkhzMGwxVVlqNzNaXw?oc=5",
    "data": "2026-12-25T06:00:00+00:00"
+  },
+  {
+   "titulo": "Direitos Governo publica decreto que regulamenta salário-paternidade",
+   "fonte": "NOVO Notícias",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZURSeWozLU1QRGN2RmtlM0xzSEota3NLaHBOMFotamF2UGxXUGQwekd5Si01TlBFSmNtTVliaUxYYmkwZUxEQk44c3c3V280RkdjU0c5VGJuc19qbl9oendGY0VKRUZvX2FHcnlrdjU3NUJlUDZqWVppcG04emdLcVptZl9fUjhfWkFuVzNSU3pBZw?oc=5",
+   "data": "2026-12-24T22:00:00+00:00"
   },
   {
    "titulo": "Conheça a história de André Janones, convidado do próximo Metrópoles Talks",
@@ -183,12 +195,6 @@
    "data": "2026-12-23T10:37:00+00:00"
   },
   {
-   "titulo": "Quem é André Janones? A trajetória do fenômeno das redes sociais na política",
-   "fonte": "Capital Política",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA5cHdEYjA0SldUU1lyTEppSVZwTnRiZ2lQcXVLbkx5aEVoVVFJS20xallxdkw3UzRjWUZKeF9hbERzTEVyOWtTZUlXUVVCNEJUYWpoRkFkSWp3cHY0bUY4MmtZdjc4SjB2U1RrTjJYTThadEg2RzFfY1liN1ZTZw?oc=5",
-   "data": "2026-12-23T06:11:37+00:00"
-  },
-  {
    "titulo": "Atividade Mais turistas, menos reservas: ocupação de imóveis por temporada cai em Natal",
    "fonte": "NOVO Notícias",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWXJXVmQ4TWVaME1mc1hJN3o1Q2QwMExLTmM2YWlBTFppRWJQcHcyWWRBcVZZdVJaUEl5LXZzaHZBamdsbXBHakxyRGwzejhlamY3NWhKb1hwX2RxXy12aWRPeS1IblhMOVdDOFNTdHJXMTVUV3lNc2NwMk92YVcyWk1tMDM1ME1iUWNocHNlb0k2ZlZsamFybWRDWnRQdkJhM2RoRUlzQQ?oc=5",
@@ -199,12 +205,6 @@
    "fonte": "NOVO Notícias",
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPc193VjhHZDBEZG5CWEdiVHVxZGV1c1JxMjYySU9aY3Bod3pBV1ZGS1JRT3FMSE1NaU5BbndmTUl4a05NNllOby1GSk1jSVRXUTJVS0NsNnRNQi1ucXRzWWRHRzA1Q1dqSFNsdjRLeFlCOGFCenI5OWtCeWJvTGdSdzVuNzlSOUw0ZVl4OE9FcU1PaDdFbnRRcThtQm0yT00tekdkQ0RhVml5RGFWRnBPZF9XalBWX0l5REN4elA4MA?oc=5",
    "data": "2026-12-22T16:51:00+00:00"
-  },
-  {
-   "titulo": "Informe Publicitário Caderno especial Governo do RN – 21 de dezembro de 2026",
-   "fonte": "NOVO Notícias",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNemxXamthSlMzbGlxTEFNT1l0bk9na3c1dkRsaENIYU11LVM3Q0dZV0dHQUhNaEliN2NiZFNjcTdXb1RLUG4tYkJzV1JCR3BMUnVwZXotcVhlOTJOSmtKU0dCTVl1cmVGVUF3b21qN3FkUUtGdkE2M1NrVkJldXVuQnRsVS1uN3lIckE?oc=5",
-   "data": "2026-12-22T16:41:00+00:00"
   },
   {
    "titulo": "Edição Edição NOVO Notícias Impresso #288 – 22 de dezembro de 2026",
