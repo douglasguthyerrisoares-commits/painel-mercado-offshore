@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-31T21:50:22Z",
+ "atualizado": "2026-12-31T22:06:48Z",
  "busca": "(greve OR paralisação OR paralisacao) (caminhoneiros OR \"transportadores autônomos\" OR CNTA OR Abrava OR CNTTL OR \"Sindicato dos caminhoneiros\") when:14d",
  "itens": [
   {
@@ -31,6 +31,12 @@
    "fonte": "Portogente",
    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZmw0M2Y3V2gtYXdwVmJmZ0JhTUtlckVEUmgxX2gtX0VYdlh6UDV2RHV2R1ZYRzFHLTRHWl9tTmoxYVNKVElYNWdVY0RFYUlXRTVxNk5BdFNkVzNjVnZ5ZmJqdjgxZVhLZTA0UEUxS2dWOTZNT1BWb1BSeFNOV0ItWVo0clBwdkJmbG9YWlNROHZMMC12eVdBRUpLR0xybDRvZFFpb2owemJkN2VFb2p4b0pLckhucGI1aFpHY0Y0RzBGdDRBcExHdHpmNUY1VGRUaEE?oc=5",
    "data": "2026-12-31T04:46:36+00:00"
+  },
+  {
+   "titulo": "PF prepara esquema de segurança para posse de Lula",
+   "fonte": "Agência Brasil",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOFlsbzNzQjNaTkJRRmZmd0VTaVhmdUt3QnlGZWpTNks1WnZpWmVUVWwzNDhfOWp5bEdTaDhyU1llYUdTWjBlV2czUFp4SjNfaGNicF9ibUZ5MGcxM21iSllOTzhhb0NDbTl2dEJBOS16bTlCdkpjUjN0OEdDREdzcldVOUlGaFpQRHBva0t1aVhCeFdQSzkyMG1vVFJ3bXZmMlVkUEU4NjFpa2s?oc=5",
+   "data": "2026-12-30T23:44:00+00:00"
   },
   {
    "titulo": "Deputado federal André Janones se diz estrategista digital por acaso e faz das redes sociais e do caos sua sobrevivência na política – Radio Liberdade",
@@ -79,18 +85,6 @@
    "fonte": "Diário Causa Operária",
    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAxN01ZUlBSODItSm5oQXFoY1FqVUxTaFhYRVY2U3ZBT3Vya2s5b1dnWDFaVEZMMmtRcW5QZXF2MlhxUHRzUUhtdUFPUDkyTkR2LWxlaEswd2c?oc=5",
    "data": "2026-12-30T03:00:00+00:00"
-  },
-  {
-   "titulo": "Alexandre de Moraes determina o imediato desbloqueio de rodovias",
-   "fonte": "Diário da Guanabara",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMC1mc2N2clltb1VETXFEZGtWeHFvZ3RSblUtQ01STTh2aGNzMWw1dk9iNjZDS1FCRzRvODhhQ2ZraFJDc1FYMnN6N2xzTFdkSnV4ajFDNElyYTQ2Rk9zcElsdnl2eWprWlRQUmQ2SHpnY21xV3F5MTYtdHNpSDRWNU5VUmdNMG5QSTF4ZVVBbTBKN0ZfSzRz?oc=5",
-   "data": "2026-12-29T23:44:48+00:00"
-  },
-  {
-   "titulo": "Antena 10 FM",
-   "fonte": "Antena 10 FM",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOZUNiMkFwNkJtLUtJUy1tVmJPMjdJYjZaV3NjLWp5RmZMSHRmcXdCR0ZHa3JuTWI5NXFvZnhKWnduakRia3ZhcE9saHp2Sk1yZi1nS09faEQ4ZmE0dFdyTXI0TFc0aEpBVUhuLS1mQjM3QWZadVFUQ0ZXeGVJWW9BcmlPdE1QcVdlRnJVTkE5SndkS3h6NU5IZkFDX0xOUC1DbUwyZUNpNU5ERUdCOHNOWkJnLURwYkVOM05VbG5XR015cERzT3hBTVRYQ3owYkk3ZmozdTlUdmloM2Rra01ock9iaXRvNHM?oc=5",
-   "data": "2026-12-29T09:15:14+00:00"
   },
   {
    "titulo": "'Meu mandato será um ministério da governabilidade', diz André Janones sobre papel no governo Lula em 2027",
@@ -333,15 +327,15 @@
    "data": "2026-12-18T12:45:00+00:00"
   },
   {
-   "titulo": "Caso Master: Mendonça determina o bloqueio de bens de Ibaneis e Rueda",
-   "fonte": "Agência Brasil",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQeTJsRkxuTHBXMDUtUmlsbVFVT29pWkV1cHpVcWhEV3NQcmJXYnpIdW5RQ2pxa3BRa20tREtTeG1qeG51ME1jZHZwVm16N3ZQVjF1em8zSXdkT3c5VllmSVNkQ2J5V21zUjhXWnN6azZrYzdNUzJqTDEtcmFVNjJaZjJnOVFXTVozci02NjU5cks5WUZfUzF5UmRIa0N4MjlUdTlqZnhLekpOb0VUTUZLSjA4aWFjMmt4dkFpaHBwX3BCQlE?oc=5",
-   "data": "2026-12-18T08:00:00+00:00"
-  },
-  {
    "titulo": "DINHEIRO Salário mínimo sobe para R$ 1.743 em 2027",
    "fonte": "NOVO Notícias",
    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE42RjdOV2FNQ1JwQjFIYUhnN1I3Nm1xNkJQeFJhbWdNY3l6T3dBUUlHbnQ5WlItWF8ySzhNTEN4TmFlODVBN01HN0FNVkcxeTUxVTJTcWtseVNqVkpPenhQbEo0cjlUaEpnX1BoZ1FHdmtwdHZpWk5ESw?oc=5",
+   "data": "2026-12-18T08:00:00+00:00"
+  },
+  {
+   "titulo": "Caso Master: Mendonça determina o bloqueio de bens de Ibaneis e Rueda",
+   "fonte": "Agência Brasil",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQeTJsRkxuTHBXMDUtUmlsbVFVT29pWkV1cHpVcWhEV3NQcmJXYnpIdW5RQ2pxa3BRa20tREtTeG1qeG51ME1jZHZwVm16N3ZQVjF1em8zSXdkT3c5VllmSVNkQ2J5V21zUjhXWnN6azZrYzdNUzJqTDEtcmFVNjJaZjJnOVFXTVozci02NjU5cks5WUZfUzF5UmRIa0N4MjlUdTlqZnhLekpOb0VUTUZLSjA4aWFjMmt4dkFpaHBwX3BCQlE?oc=5",
    "data": "2026-12-18T08:00:00+00:00"
   }
  ]
