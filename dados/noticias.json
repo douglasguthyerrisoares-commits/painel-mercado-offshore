@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-31T17:20:26Z",
+ "atualizado": "2026-12-31T17:50:21Z",
  "busca": "(greve OR paralisação OR paralisacao) (caminhoneiros OR \"transportadores autônomos\" OR CNTA OR Abrava OR CNTTL OR \"Sindicato dos caminhoneiros\") when:14d",
  "itens": [
   {
@@ -69,12 +69,6 @@
    "data": "2026-12-30T03:00:00+00:00"
   },
   {
-   "titulo": "Alexandre de Moraes determina o imediato desbloqueio de rodovias",
-   "fonte": "Diário da Guanabara",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMC1mc2N2clltb1VETXFEZGtWeHFvZ3RSblUtQ01STTh2aGNzMWw1dk9iNjZDS1FCRzRvODhhQ2ZraFJDc1FYMnN6N2xzTFdkSnV4ajFDNElyYTQ2Rk9zcElsdnl2eWprWlRQUmQ2SHpnY21xV3F5MTYtdHNpSDRWNU5VUmdNMG5QSTF4ZVVBbTBKN0ZfSzRz?oc=5",
-   "data": "2026-12-29T23:44:48+00:00"
-  },
-  {
    "titulo": "Antena 10 FM",
    "fonte": "Antena 10 FM",
    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOZUNiMkFwNkJtLUtJUy1tVmJPMjdJYjZaV3NjLWp5RmZMSHRmcXdCR0ZHa3JuTWI5NXFvZnhKWnduakRia3ZhcE9saHp2Sk1yZi1nS09faEQ4ZmE0dFdyTXI0TFc0aEpBVUhuLS1mQjM3QWZadVFUQ0ZXeGVJWW9BcmlPdE1QcVdlRnJVTkE5SndkS3h6NU5IZkFDX0xOUC1DbUwyZUNpNU5ERUdCOHNOWkJnLURwYkVOM05VbG5XR015cERzT3hBTVRYQ3owYkk3ZmozdTlUdmloM2Rra01ock9iaXRvNHM?oc=5",
@@ -139,6 +133,12 @@
    "fonte": "Tribuna da Internet",
    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPb0NfQ1dqWGNvUmFndThTWFdQNEhNQzBhNy16UHl6MkVCOXhuZHd0dGQxUnlnbHZHamRXc19YNGpwQlNxSk1hNWIzeVVhNVF4Qmxma0VyeHd3X0t0TWR4RzJjMzI5VHF5aS0zcXdyaDBhN1BMZmJXX0hoUHRwZ05HanRENS1nOUN1VmxNWEpiSE9ITldlM1Rjdi1wZWdNS2lVcVlFeGZrbjZtY0pEMGVVTVFPWUEyVnZhQ1J0eDJUb1h1TXJLemhQUjVGc0ljWVM3eDNmcExkM1dHQ2ZvQVE?oc=5",
    "data": "2026-12-24T16:03:51+00:00"
+  },
+  {
+   "titulo": "Defeso do caranguejo-uçá já está em vigor em dez estados",
+   "fonte": "Agência Brasil",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSUpCNjNjR1VzQ3I5eHNLY0RBMGNsQXNFR2ZEYUNtOHdaTmE1ZW9CVzE3YVlpQXNYQ1E4R25nSHNYLUxNZnA1b3N3dXlLWTdrV0ZaQ2VrcVJVcm9LWVNhUjZGc0dMbENZMlB6VG01VHlCYUlsRGVYb3VMTUhLblNHN3NORE96am5WWHNpUUFwTDI1bjVpc29mMThRU29EUVJmSjNEWXJlSEJaNkhnU3RQWUhBVlYwYlE2S2FtWnpR?oc=5",
+   "data": "2026-12-24T15:39:00+00:00"
   },
   {
    "titulo": "Conheça a história de André Janones, convidado do próximo Metrópoles Talks",
@@ -223,12 +223,6 @@
    "fonte": "Tribunal Regional do Trabalho da 12ª Região",
    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPaDZtZjBpTVFDYS1aYmIzQ1ZQN1RZaWpJajg5TGtscG9pR3ZuZ0FfMlpsM2lPUVgzdUN0S1hxMEhaQzFST0xvMV9qUGhRS2NhZG1fbUVsTjB5N1JPNVkwNldscnVjbm1NSDdkNEoyRFlMZmx1RHhVZXhwVVV6ZmNkTElWSGRvbFMzdlZ6S09aSnZ2NzZEbjhFcDNPUUlDN05nanBzaUtKNjViYnJmeEhzV3FfU0swOGVyT3Bvam5CTFlUbTVlTVE?oc=5",
    "data": "2026-12-22T13:38:00+00:00"
-  },
-  {
-   "titulo": "POLÍCIA Carro de luxo apreendido pela PF some da custódia da Justiça e mulher é presa",
-   "fonte": "NOVO Notícias",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTldCRFFWenFGQkppNU5hQWdtLVNiU1RDaFFzOGVYYzNzNDVhRHZtd3hUVWZrVllGQ0EyV0M0cnZuUUgyU2RhM21rZEZwVTFYTUlyT2d1SXhqVTdvZUtjOS01TFFrZHJzV0NZWEdIYzNjUGNaQll2MWNKMTZ5dml0bW9SbGZKeU9JZW9kM3FpcHVfT1VYQTRZTl9KVVdqTDhqdW1TWmNpMDh0UQ?oc=5",
-   "data": "2026-12-22T13:35:00+00:00"
   },
   {
    "titulo": "Metrópoles Talks: André Janones fala sobre impacto das redes sociais nas urnas",
