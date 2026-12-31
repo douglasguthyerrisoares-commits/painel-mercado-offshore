@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-31T22:50:27Z",
+ "atualizado": "2026-12-31T23:20:20Z",
  "busca": "(greve OR paralisação OR paralisacao) (caminhoneiros OR \"transportadores autônomos\" OR CNTA OR Abrava OR CNTTL OR \"Sindicato dos caminhoneiros\") when:14d",
  "itens": [
   {
@@ -33,16 +33,16 @@
    "data": "2026-12-31T04:46:36+00:00"
   },
   {
-   "titulo": "PF prepara esquema de segurança para posse de Lula",
-   "fonte": "Agência Brasil",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOFlsbzNzQjNaTkJRRmZmd0VTaVhmdUt3QnlGZWpTNks1WnZpWmVUVWwzNDhfOWp5bEdTaDhyU1llYUdTWjBlV2czUFp4SjNfaGNicF9ibUZ5MGcxM21iSllOTzhhb0NDbTl2dEJBOS16bTlCdkpjUjN0OEdDREdzcldVOUlGaFpQRHBva0t1aVhCeFdQSzkyMG1vVFJ3bXZmMlVkUEU4NjFpa2s?oc=5",
-   "data": "2026-12-30T23:44:00+00:00"
-  },
-  {
    "titulo": "Ministério da Cultura destina R$ 9 mi a 16 organizações sociais",
    "fonte": "Agência Brasil",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVmIxQldBZmItUFVoQzhaSUpzRUZwNmZTWnl2WmFYOVFiMTJsSW12T3pyZ2NUeDNYRzd4bUZTczRYNDMwekNrdW5ZVU9IZFplZmRRMnUwQ0F3anI5bjRQVEUwTlNwNXlBVVE3Ml9DMElpV1hjVXBMS2N6MGJSZTNJLUFXOVBqQnBNNk9MWkNGMDNsbWZzM3haSUc3cHA4MzJhUURPN0tqeVhPak0wQjhYekV5LTVDemFH?oc=5",
    "data": "2026-12-30T22:25:00+00:00"
+  },
+  {
+   "titulo": "Protesto em Santarém cobra medidas urgentes contra queimadas e fumaça",
+   "fonte": "Agência Brasil",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQRzE4MmxYZW15UE1MdTI4TzNnbjRXRDBFblN5QjZPbzZEa0YxLTA4emVhVkRPWmROTm9OVnZkRUtVSkhTTkdISzdQS09WOWk5VEpRdHR0UUQzYzd6M3JPbEVTV1pCWTVxdXZ3VnN6UzFLSndPZlB4azhXd2JrMGtQcW95M3ZGaE1rWW5IanlrZVFiVHBvdUV3Yko1RE9pSmdnVV94dFVTNTV1TFpuU3NQa3VONHg5eXdheExQQnJFeE5UUjNubU9IQVlROFI?oc=5",
+   "data": "2026-12-30T20:48:00+00:00"
   },
   {
    "titulo": "Deputado federal André Janones se diz estrategista digital por acaso e faz das redes sociais e do caos sua sobrevivência na política – Radio Liberdade",
@@ -213,6 +213,12 @@
    "data": "2026-12-23T10:37:00+00:00"
   },
   {
+   "titulo": "Atividade Mais turistas, menos reservas: ocupação de imóveis por temporada cai em Natal",
+   "fonte": "NOVO Notícias",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWXJXVmQ4TWVaME1mc1hJN3o1Q2QwMExLTmM2YWlBTFppRWJQcHcyWWRBcVZZdVJaUEl5LXZzaHZBamdsbXBHakxyRGwzejhlamY3NWhKb1hwX2RxXy12aWRPeS1IblhMOVdDOFNTdHJXMTVUV3lNc2NwMk92YVcyWk1tMDM1ME1iUWNocHNlb0k2ZlZsamFybWRDWnRQdkJhM2RoRUlzQQ?oc=5",
+   "data": "2026-12-22T19:00:00+00:00"
+  },
+  {
    "titulo": "LAZER Carreta da Alegria terá passeio gratuito para pessoas com deficiência em Natal nesta terça (22)",
    "fonte": "NOVO Notícias",
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPc193VjhHZDBEZG5CWEdiVHVxZGV1c1JxMjYySU9aY3Bod3pBV1ZGS1JRT3FMSE1NaU5BbndmTUl4a05NNllOby1GSk1jSVRXUTJVS0NsNnRNQi1ucXRzWWRHRzA1Q1dqSFNsdjRLeFlCOGFCenI5OWtCeWJvTGdSdzVuNzlSOUw0ZVl4OE9FcU1PaDdFbnRRcThtQm0yT00tekdkQ0RhVml5RGFWRnBPZF9XalBWX0l5REN4elA4MA?oc=5",
@@ -289,12 +295,6 @@
    "fonte": "Itapira News",
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUGUxclM1TlROQU1XOW1oNDI4ajRjN2cxN25qS1VrSklIajFpcktZQ1hCU2RtUllCdzZEYjl4Nkg1elZScEpXZU80eHdDYmw0cU5BUi0wREp1ODBncUs3OG9BRUFTdVZncTZZOWswNDVNc1VtS2hzS0liUE5IUmNITXRQVnQwS1lnYnR4MzZydzNXU2QzU0tFTXFBckJKSGtzQkE2Z0ZiZXl5dW5NQWdRNl9yTDVRX2RWNVhPR3dR?oc=5",
    "data": "2026-12-21T16:01:28+00:00"
-  },
-  {
-   "titulo": "CULTURA Auto de Natal de Macaíba promete emocionar o público no Solar do Ferreiro Torto nesta terça (22)",
-   "fonte": "NOVO Notícias",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZ2d3bDZaUkFPWUtUUDB5MS1xYTNpUGxyQktuRjdmV01CRGZtZ2RoSjhjWHZpTE84M1VpWW1HX0dEZ2dGdi1Pd0t4Zk54OVRnUWRZQ3ZzSmhoSWlHODJtTFk3V3JiLWJHbUFEMjk2OG9RYnY1aldTeVdlUENrMEx5MWtRVk44cmpwWXhZTEdrVlZ1MFNsQTlrdk93cW5UbjIyRzRhUFRqLW1nS3MyRXNWdmpaZlFUU0sweGIwclRiNTM?oc=5",
-   "data": "2026-12-21T13:44:00+00:00"
   },
   {
    "titulo": "CONSUMO Quase 8 em cada 10 consumidores ainda não terminaram as compras de Natal",
