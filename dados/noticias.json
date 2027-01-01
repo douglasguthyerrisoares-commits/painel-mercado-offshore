@@ -1,5 +1,5 @@
 {
- "atualizado": "2027-01-01T17:20:21Z",
+ "atualizado": "2027-01-01T17:50:20Z",
  "busca": "(greve OR paralisação OR paralisacao) (caminhoneiros OR \"transportadores autônomos\" OR CNTA OR Abrava OR CNTTL OR \"Sindicato dos caminhoneiros\") when:14d",
  "itens": [
   {
@@ -13,12 +13,6 @@
    "fonte": "Brasil do Trecho",
    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1mOW9GRHBjbk9aRm9jdURnaE44WFlaeHcxVHcxLWpCQTM3TWNXS1U0eWp2R2JxWGxnSlZIZ1dEUVBmQlphX0NpVzd5Nno4WUh3bFBpYlJ4N0NySU5vYWx6X2lJaHY3ZmhhMWczZ2lfT1laSzltLVBzbg?oc=5",
    "data": "2027-01-01T09:50:59+00:00"
-  },
-  {
-   "titulo": "Falta uma semana para palestra de André Janones em Brasília",
-   "fonte": "PAIPEE -",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOX3FYWTA5NDlkM0V2VWgzYThhaVI5SlRlQWtwYm5zWWo2NEZPTlJ5dE45U1V2cEUxTk5YZHFNRzVnWXpwSWNIMjh5X3VUYXZKbUNtU2IzTXg4eTlsU3Z3VUtFaVYyOGVPYjB3UVZjSGxiemc1a1VIRUxPLVZaU0hIN29TeFNlcGlxYWZ2akNEX3Y2YVdzSUpqSA?oc=5",
-   "data": "2027-01-01T08:58:40+00:00"
   },
   {
    "titulo": "Encontro com André Janones acontece em uma semana; garanta seu ingresso!",
@@ -115,6 +109,12 @@
    "fonte": "Diário Causa Operária",
    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAxN01ZUlBSODItSm5oQXFoY1FqVUxTaFhYRVY2U3ZBT3Vya2s5b1dnWDFaVEZMMmtRcW5QZXF2MlhxUHRzUUhtdUFPUDkyTkR2LWxlaEswd2c?oc=5",
    "data": "2026-12-30T03:00:00+00:00"
+  },
+  {
+   "titulo": "Alexandre de Moraes determina o imediato desbloqueio de rodovias",
+   "fonte": "Diário da Guanabara",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMC1mc2N2clltb1VETXFEZGtWeHFvZ3RSblUtQ01STTh2aGNzMWw1dk9iNjZDS1FCRzRvODhhQ2ZraFJDc1FYMnN6N2xzTFdkSnV4ajFDNElyYTQ2Rk9zcElsdnl2eWprWlRQUmQ2SHpnY21xV3F5MTYtdHNpSDRWNU5VUmdNMG5QSTF4ZVVBbTBKN0ZfSzRz?oc=5",
+   "data": "2026-12-29T23:44:48+00:00"
   },
   {
    "titulo": "'Meu mandato será um ministério da governabilidade', diz André Janones sobre papel no governo Lula em 2027",
@@ -355,6 +355,12 @@
    "fonte": "NOVO Notícias",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWkd1THZyT1A3cUFLTlVHZ1FSaV9XLVN6OW5MRFM3SVVfS3JqMjZQaVZUalBpX1JHLUZaN1BmOTFORzRtZXZNeFpuM3VVRjVxUC1nOF9jTVZzZTFYMWxTYW9XT0ltY2RqZk9QaDFycFdlVUVuMkp1dXUwX1o0d0w2NzhoaWdZaENWNWoxX1NOb21wWTBtT2M4bU0ycXU1MzB0SVNfaks2T3BMNTg?oc=5",
    "data": "2026-12-18T22:00:00+00:00"
+  },
+  {
+   "titulo": "Oportunidade Receita Federal terá concurso com 146 vagas e salário de R$ 22 mil. Veja edital",
+   "fonte": "NOVO Notícias",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNR1ZfaURjZGZXbkU3bGQzMkJpZV9FektxXzdSaFBRNHdNQjBTTVA0djZjUExoY1o5WEw4alFhc0FOTGNjRlFTSDlEbXI1NG5tLUhtWlZWMVJ5a1NGaWlRMjUzNVRCQk5qNHE1RVcyT2ZHWTNFdi02QlYwaFBqdE5SZFZfdllXSDlYb3dtem9sOVg2UTRvLUxiYWc2QVYxY0lUajhXVVFKQ2hHUQ?oc=5",
+   "data": "2026-12-18T20:01:00+00:00"
   }
  ]
 }
