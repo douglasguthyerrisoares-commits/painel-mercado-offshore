@@ -1,5 +1,5 @@
 {
- "atualizado": "2027-01-01T07:50:19Z",
+ "atualizado": "2027-01-01T08:20:36Z",
  "busca": "(greve OR paralisação OR paralisacao) (caminhoneiros OR \"transportadores autônomos\" OR CNTA OR Abrava OR CNTTL OR \"Sindicato dos caminhoneiros\") when:14d",
  "itens": [
   {
@@ -103,6 +103,12 @@
    "fonte": "Patria Latina",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNUdxakR1OGYwQmVfOE5pN29nUDFnRzhyUHIteDlvTGg2VG5PeVBmQzg2T2JCOW4wa281cVdiOWVBaGdvUnd3QUFfU0gzOWZvcjUxb1dXUkYzem5tSHFSSzdDR2dqN2dNa25ETTBoRHg0QVlRUzgxODRIU3ZkNks2alNUUF9Za3ZTcGVEbzBvUHFNWTVxRm9HaHZB?oc=5",
    "data": "2026-12-28T21:51:58+00:00"
+  },
+  {
+   "titulo": "Endividamento das famílias sobe a 50,1% em outubro e volta ao recorde, aponta Banco Central",
+   "fonte": "gr21.com.br",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONW84LWZPRG5SWkNkZzctSDFzWlFrdGF2Z0tKV1FaeEZfaUJ4M25SdlE0SFNKdDRYbnVkSXYwLTdEU2UxTVN2OHp3SVBycUxxX1VqTlpDTzExZFU3TEdoVXg1UlBxNW5lZVc2eXloSWJnVVNPTVpBQjFjdFdyblZVaElzUGFqOV8wRW4weWxEN0hEa0FmNXJzVWhzRkMxYXJCZXl6U19OVloxOVVZNXc?oc=5",
+   "data": "2026-12-28T16:40:29+00:00"
   },
   {
    "titulo": "CNTTL repudia o ataque militar dos Estados Unidos a Cuba e exige o fim imediato das agressões",
@@ -217,6 +223,12 @@
    "fonte": "NOVO Notícias",
    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMjBSN3BrRUJKVldIUURyQXZRT0xUcGtibFNMUmVFbXlCU3pUZXdPWHpnNlFoNmNxRlh2NThkUG1oVjN4VTRsY0U3VGtFQUtmZ3B2MFNnV1I1bmJacW5jZF94R3JoWWNYdjNIdFJadjR6eXItN3QzVThDdk9zN2hBRDB5bEFNWlltV09IRmZvQk4tR3pQOFEyNHI3Z2FZYnI2QXNOaVJvaEFrSnlld3R4d0lra0RZNXM4dlNyRjR0QWtZUk54R2kxMw?oc=5",
    "data": "2026-12-23T10:37:00+00:00"
+  },
+  {
+   "titulo": "“O povo sabe reconhecer o que Fátima fez pelo RN”, diz Samanda sobre 54% de aprovação da governadora",
+   "fonte": "NOVO Notícias",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbThNZkFTc2FJa0ZyaHFsbTBWcXV1eWFyZU5RZXhUTUNlNHhXUDl3M3ZDdHNsaFRSaUNWblg5SUp3NVBOSFZLbTAxdnJWbEltSDJQdGhoWXFBbUJuVEE3ZDEwNHJmVm90aF9FbzgzRDlFMUhieWkwQVJZdG5JMkFSTkJZajlRaTRQd2JsaFZCQlNtTVlUalppSGl2XzRRck1ZaWp6THBVcUhOUHJIekxfa0htaFh1MFptZ3hHc3MtXy1PME0?oc=5",
+   "data": "2026-12-22T17:30:00+00:00"
   },
   {
    "titulo": "LAZER Carreta da Alegria terá passeio gratuito para pessoas com deficiência em Natal nesta terça (22)",
@@ -337,12 +349,6 @@
    "fonte": "NOVO Notícias",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUThrR0RRX3M4a0F5RV93d1hGNnVaQk4ta0k5dm02YnR0WU9tSUt1emNYRURpSFVuZXJkSlQtMHlqcnVWT2trRTRPV0x5Vkxza0xhdEl5c2lybXBWV0NtOVdrSlJoZm9tTVNSc0lzUDlrZjJ1QkRieFgweWVsSkVYOXNiX0lmVjlQd3ZBRlFHWEU1a2Q3VzZsN2ctVXVCUjBvc2dLMUZINVFuWFE?oc=5",
    "data": "2026-12-18T12:45:00+00:00"
-  },
-  {
-   "titulo": "DINHEIRO Salário mínimo sobe para R$ 1.743 em 2027",
-   "fonte": "NOVO Notícias",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE42RjdOV2FNQ1JwQjFIYUhnN1I3Nm1xNkJQeFJhbWdNY3l6T3dBUUlHbnQ5WlItWF8ySzhNTEN4TmFlODVBN01HN0FNVkcxeTUxVTJTcWtseVNqVkpPenhQbEo0cjlUaEpnX1BoZ1FHdmtwdHZpWk5ESw?oc=5",
-   "data": "2026-12-18T08:00:00+00:00"
   }
  ]
 }
