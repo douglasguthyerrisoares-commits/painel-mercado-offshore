@@ -1,5 +1,5 @@
 {
- "atualizado": "2027-01-01T08:50:19Z",
+ "atualizado": "2027-01-01T09:20:19Z",
  "busca": "(greve OR paralisação OR paralisacao) (caminhoneiros OR \"transportadores autônomos\" OR CNTA OR Abrava OR CNTTL OR \"Sindicato dos caminhoneiros\") when:14d",
  "itens": [
   {
@@ -189,16 +189,16 @@
    "data": "2026-12-24T10:36:00+00:00"
   },
   {
+   "titulo": "Das margens da BR-365 ao Congresso, a trajetória de André Janones nas redes",
+   "fonte": "Metrópoles",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBXZlBGWkN6eURJdFhjM0Z5eW54aG9WWEhpUnpLY2t5ZVppRE9KR2ZXS1N4bk1jcHY5Z05PQ3liY3FOVXFtaUVJTE15TzN4Rkk3UUVEdDUtRlV2LU5UN1ZmXzhadWdlU2VF?oc=5",
+   "data": "2026-12-24T08:00:00+00:00"
+  },
+  {
    "titulo": "Conheça a história de André Janones, convidado do próximo Metrópoles Talks",
    "fonte": "Metrópoles",
    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBQQ3E2WTRveVV1cnU2ckFfU28wbnZ2Y25WTllWeVhjRkdCejBHMG1PcTVFdUotMFk4TDdibmxoXzZhaWVnTWhURi1PQmdtamlyRm56cnJyQU5DM3NuakZIMkF0Z19kSm9TME1tU2oyaw?oc=5",
    "data": "2026-12-24T08:00:00+00:00"
-  },
-  {
-   "titulo": "Das margens da BR-365 ao Congresso, a trajetória de André Janones nas redes",
-   "fonte": "Metrópoles",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBXZlBGWkN6eURJdFhjM0Z5eW54aG9WWEhpUnpLY2t5ZVppRE9KR2ZXS1N4bk1jcHY5Z05PQ3liY3FOVXFtaUVJTE15TzN4Rkk3UUVEdDUtRlV2LU5UN1ZmXzhadWdlU2VF?oc=5",
-   "data": "2026-12-24T06:00:00+00:00"
   },
   {
    "titulo": "Número de buracos grandes nas rodovias brasileiras cresce 51,7% em 2026, aponta CNT",
@@ -333,12 +333,6 @@
    "data": "2026-12-20T20:00:00+00:00"
   },
   {
-   "titulo": "Senado aprova medida provisória com novas regras para o frete rodoviário",
-   "fonte": "www.rdliberdade.com.br",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOLXdncGVlU1ZpU0RNYmtCSl9qYVFqV01GbE50SFhrUGZtdGtGeXhCVThKaTZLbjExb3VpNkZIQVJNSHp0NzhMMnZNQkJPS0RmYnF2WTEzVHM4WVNheENYMEZvQUVnNGZtTXpOMEJ1M1dwdHpoekVVWFp5bDhtUXlNN0tfUl9aSkVpLTZqTWFlQTd6Ym9PS1M5Y3VtQzV6Tkt5VGdyVEZKYw?oc=5",
-   "data": "2026-12-20T00:14:31+00:00"
-  },
-  {
    "titulo": "Investigação Caso Master: Mendonça determina o bloqueio de bens de Ibaneis e Rueda",
    "fonte": "NOVO Notícias",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMjF4UGpjYjh4Q0MyZmoxRmJKYzVDTldhN1FDSjI2M0ZZMW53R0psNjhKTmt4ZkpQSk12T2NZUy1nUUJYTk9NUl9UQnphbk9yenNvNkpTVkNsanlkQ0lVTm4wLVg4THdsY2dUMHcyZF9YRDg3WWgwaUZsU0ZmWC0wQTRoM2d5TU4zbUVaVGNWY0JoZ3hOREtvR0c2dG5uZw?oc=5",
@@ -349,6 +343,12 @@
    "fonte": "NOVO Notícias",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWkd1THZyT1A3cUFLTlVHZ1FSaV9XLVN6OW5MRFM3SVVfS3JqMjZQaVZUalBpX1JHLUZaN1BmOTFORzRtZXZNeFpuM3VVRjVxUC1nOF9jTVZzZTFYMWxTYW9XT0ltY2RqZk9QaDFycFdlVUVuMkp1dXUwX1o0d0w2NzhoaWdZaENWNWoxX1NOb21wWTBtT2M4bU0ycXU1MzB0SVNfaks2T3BMNTg?oc=5",
    "data": "2026-12-18T22:00:00+00:00"
+  },
+  {
+   "titulo": "JUSTIÇA Fachin cobra fim de impasse sobre Deltan Dallagnol e conclusão de julgamento no TSE",
+   "fonte": "NOVO Notícias",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWjByRnJCZ3pLcXFHcjdGX1ZqdnM0a0NCZ3FtaUNLQWdkTE5SZFAwb3hlbWpXYTQ4WHZVeHNwR1cyNGo2bkZxMGlWNXdycWRpNXVSdE8tUkRmalU3eHBsZDQzQXQxQkZpT2FCT01IT1JlS0UzM2NfUzJIY01xdzdKN3RTWFo2eTc5RGVNUXZhZFBLMHZ4QkVUTWZwa1FDSWRXdXJhTGY1aXh3dXA1UDM0Tkt3?oc=5",
+   "data": "2026-12-18T16:18:00+00:00"
   },
   {
    "titulo": "URBANISMO R$ 180 mil em premiação: Natal abre concurso para projeto da orla de Ponta Negra",
