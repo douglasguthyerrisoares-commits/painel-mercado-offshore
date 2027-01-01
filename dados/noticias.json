@@ -1,5 +1,5 @@
 {
- "atualizado": "2027-01-01T10:20:18Z",
+ "atualizado": "2027-01-01T10:50:20Z",
  "busca": "(greve OR paralisação OR paralisacao) (caminhoneiros OR \"transportadores autônomos\" OR CNTA OR Abrava OR CNTTL OR \"Sindicato dos caminhoneiros\") when:14d",
  "itens": [
   {
@@ -133,12 +133,6 @@
    "fonte": "Confederação Nacional Dos Trabalhadores Em Transportes e Logística",
    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQSG5uTUJsTWpMZWFWTGxpa0ZIbTZYZ09PMmdIQU5Ed0FMVFF6SER5TS1VZ0JxazBsRDJMY2dVRE0tLWVEZHVUX0llRDBxQ2VROHJuT05tLUU5V1dqMVR5dVdsWUZHbUNVdk5QM1ljTU5zZDRRSW9ydG9PMTlGQ2NFVW5nNGUwSkdEOHR3bDNmTTBadmwtZUVaeVR5RGRNZ3gyVUhjRjZLSWlFYl9XelRYdng4aGJBT1lvQi1zeWY0UHh6Z1ZjWElB?oc=5",
    "data": "2026-12-28T16:04:23+00:00"
-  },
-  {
-   "titulo": "Documentário de Bruno Barreto sobre governo Temer estreia no UOL Play",
-   "fonte": "UOL Economia",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTjdKU0RvOXZteElSMmJ5ZXg3NUo0SWlZSURXbVNXYWNpS2UyRWpUSnRvTnIteGRES1RrQjlpZl94anNGM3BNWUhRYWVZQTZ2SklRd1NGZDdBMkZacVdDanBlODdac2FYRDN4bUxwWUJEcWswVTk4WXNiOWlLVDlESVpDZDF2LTJ6NzIySVZRUUhYd3laSFMwLU1hN2FmR1dpU05kOUxlV3ZFclFLMS10OUVoLTAwbXpscHJ3LV9wemVLeTkwZFJnSw?oc=5",
-   "data": "2026-12-28T11:34:19+00:00"
   },
   {
    "titulo": "O que a Folha pensa: Chile alivia austeridade em meio a crise",
@@ -315,6 +309,12 @@
    "data": "2026-12-21T16:01:28+00:00"
   },
   {
+   "titulo": "SOLIDARIEDADE Estoque de sangue cai em Mossoró e Hemocentro faz apelo urgente por doações",
+   "fonte": "NOVO Notícias",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWWhuOV9zRERyNFpZbHlNVEY4cEFERXhuN1JaMFc2QVVOakZObW1PaXk0SVFDQ1FIc0F6YWJWSzlaR3FpVW9qeV9nWWQyRU1mODF0dU5XeW5yZHREcU5JZHJTNnpJTmhpTktKdkFHaHMtemFqZFJwaFRwdE1uVlVLWmcyWmJ4MmUyZHE5QnY4dXgyT0hEREctNDZCMEJrZGMxUTg1cHZ2cw?oc=5",
+   "data": "2026-12-21T15:00:00+00:00"
+  },
+  {
    "titulo": "CONSUMO Quase 8 em cada 10 consumidores ainda não terminaram as compras de Natal",
    "fonte": "NOVO Notícias",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOc2E2c2hzNG5jN0tKWkVDUjVWdzRjV1JCX0c1MHdEMUZyRFNQaDFQbm9rUGZURlVKc3R0X0E0V21VLWhjQTVIV1BKbnJxYl9iZlk1bGRFVlVWN1FYYmtIazBNelJ3YTBydHQzNkxBSEdmcm9ZYURWV3RfYmJrVUxXclJXSExTZEpCTW9JNjd1UjJPNUNMU2dvcHVtUG9USjFrV0c0?oc=5",
@@ -333,6 +333,12 @@
    "data": "2026-12-20T20:00:00+00:00"
   },
   {
+   "titulo": "Senado aprova medida provisória com novas regras para o frete rodoviário",
+   "fonte": "www.rdliberdade.com.br",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOLXdncGVlU1ZpU0RNYmtCSl9qYVFqV01GbE50SFhrUGZtdGtGeXhCVThKaTZLbjExb3VpNkZIQVJNSHp0NzhMMnZNQkJPS0RmYnF2WTEzVHM4WVNheENYMEZvQUVnNGZtTXpOMEJ1M1dwdHpoekVVWFp5bDhtUXlNN0tfUl9aSkVpLTZqTWFlQTd6Ym9PS1M5Y3VtQzV6Tkt5VGdyVEZKYw?oc=5",
+   "data": "2026-12-20T00:14:31+00:00"
+  },
+  {
    "titulo": "Investigação Caso Master: Mendonça determina o bloqueio de bens de Ibaneis e Rueda",
    "fonte": "NOVO Notícias",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMjF4UGpjYjh4Q0MyZmoxRmJKYzVDTldhN1FDSjI2M0ZZMW53R0psNjhKTmt4ZkpQSk12T2NZUy1nUUJYTk9NUl9UQnphbk9yenNvNkpTVkNsanlkQ0lVTm4wLVg4THdsY2dUMHcyZF9YRDg3WWgwaUZsU0ZmWC0wQTRoM2d5TU4zbUVaVGNWY0JoZ3hOREtvR0c2dG5uZw?oc=5",
@@ -343,12 +349,6 @@
    "fonte": "NOVO Notícias",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWkd1THZyT1A3cUFLTlVHZ1FSaV9XLVN6OW5MRFM3SVVfS3JqMjZQaVZUalBpX1JHLUZaN1BmOTFORzRtZXZNeFpuM3VVRjVxUC1nOF9jTVZzZTFYMWxTYW9XT0ltY2RqZk9QaDFycFdlVUVuMkp1dXUwX1o0d0w2NzhoaWdZaENWNWoxX1NOb21wWTBtT2M4bU0ycXU1MzB0SVNfaks2T3BMNTg?oc=5",
    "data": "2026-12-18T22:00:00+00:00"
-  },
-  {
-   "titulo": "JUSTIÇA Fachin cobra fim de impasse sobre Deltan Dallagnol e conclusão de julgamento no TSE",
-   "fonte": "NOVO Notícias",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWjByRnJCZ3pLcXFHcjdGX1ZqdnM0a0NCZ3FtaUNLQWdkTE5SZFAwb3hlbWpXYTQ4WHZVeHNwR1cyNGo2bkZxMGlWNXdycWRpNXVSdE8tUkRmalU3eHBsZDQzQXQxQkZpT2FCT01IT1JlS0UzM2NfUzJIY01xdzdKN3RTWFo2eTc5RGVNUXZhZFBLMHZ4QkVUTWZwa1FDSWRXdXJhTGY1aXh3dXA1UDM0Tkt3?oc=5",
-   "data": "2026-12-18T16:18:00+00:00"
   },
   {
    "titulo": "URBANISMO R$ 180 mil em premiação: Natal abre concurso para projeto da orla de Ponta Negra",
